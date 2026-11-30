@@ -25,10 +25,10 @@ export default function SpecialitiesPage() {
     <>
       <PageHero
         eyebrow="Speciality Clinics"
-        title="Expert, focused care for complex conditions"
+        title="Focused Ayurvedic care for specific health concerns"
         crumbs={[{ label: 'Speciality Clinics' }]}
         imageSlot="speciality-clinic"
-        intro="Our speciality clinics are led by senior Ayurvedic consultants with deep expertise in their fields — combining classical treatment with personalised care, for conditions that have often not responded well to conventional medicine."
+        intro="From Parkinson's and migraine to liver health, infertility, arthritis and piles, each speciality clinic at JSS Ayurveda Hospital is run by experienced Ayurvedic doctors, offering classical treatment planned around each patient."
       />
 
       {/* Clinic index */}

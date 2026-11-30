@@ -70,7 +70,7 @@ const structuredData = {
   name: site.legalName,
   alternateName: site.name,
   url: site.url,
-  logo: media.logo,
+  logo: new URL(media.logo, site.url).href,
   image: media.campusFront,
   description: site.description,
   telephone: contact.phones[0].display,

@@ -128,14 +128,14 @@ export default function WellnessPackagesPage() {
             <div>
               <SectionHeading
                 eyebrow="Authentic Ayurvedic Medicines"
-                title="Prepared on-site — from our garden to your treatment"
+                title="Prepared in our own manufacturing unit"
                 intro={
                   <>
                     <p>
-                      We do not purchase medicines from outside suppliers. Every Churna, Kashayam,
-                      Ghritam and Taila used in your treatment is prepared in our own in-house
-                      Ayur-Drug Manufacturing Unit — using herbs grown in our 15-acre on-campus herbal
-                      garden.
+                      The medicines used in your treatment are prepared in our own GMP-certified
+                      Ayurvedic Medicine Manufacturing Unit, which makes more than 53 classical
+                      preparations, from Guggulus and Churnas to medicated oils and ghee, for the
+                      hospital and its patients.
                     </p>
                     <p className="mt-4">
                       When you receive any medicine or oil therapy at JSS, you can be certain of

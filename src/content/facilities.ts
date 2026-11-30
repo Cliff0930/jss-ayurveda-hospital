@@ -43,7 +43,7 @@ export const campusFacilities = [
   },
   {
     title: 'Daily Yoga Hall and Yoga Garden',
-    body: 'Group yoga sessions are held twice daily — at 11:30 AM and 3:30 PM — conducted by trained yoga gurus. Individual yoga sessions are available on request. Yoga is an integral part of every healing program at JSS.',
+    body: 'Every Day Yoga for Body and Mind is open to the general public from 6:30 AM to 7:30 AM. Group yoga sessions are also held at 11:30 AM and 3:30 PM, conducted by trained yoga gurus. Individual yoga sessions are available on request. Yoga is an integral part of every healing program at JSS.',
     icon: 'sun' as IconName,
     stat: '2×',
     statLabel: 'sessions daily',

@@ -20,7 +20,7 @@ export const products = [
   },
   {
     name: 'JSS Ayur-Drug Manufacturing Unit',
-    body: 'All medicines used at JSS Ayurveda Hospital are prepared in our own GMP-certified Ayur-Drug Manufacturing Unit using hand-picked, high-quality herbs from our herbal garden and following exact classical Ayurvedic formulations. This unit ensures purity, authenticity and complete traceability — from plant to preparation to patient.',
+    body: 'Our medicines are prepared in the hospital’s own GMP-certified Ayurvedic Medicine Manufacturing Unit, from hand-picked, high-quality herbs. The unit follows established Ayurvedic pharmaceutical principles and Good Manufacturing Practices, and makes more than 53 classical preparations.',
     icon: 'mortar' as IconName,
   },
 ] as const;
@@ -29,7 +29,7 @@ export const productsPurity = {
   eyebrow: 'In-House Preparation',
   title: 'Purity You Can Trust — Prepared the Way Nature Intended',
   body: [
-    'At JSS Ayurveda Hospital, every Churna, Kashayam, Ghritam, Taila and Avaleha is prepared in our own Ayur-Drug Manufacturing Unit — using herbs grown in our own herbal garden under controlled organic conditions. Nothing is outsourced. Nothing is compromised. Our formulations follow the exact classical Ayurvedic texts — unchanged and uncompromised.',
+    'At JSS Ayurveda Hospital, our medicines are prepared in our own GMP-certified Ayurvedic Medicine Manufacturing Unit. It follows established Ayurvedic pharmaceutical principles and Good Manufacturing Practices to ensure quality, safety and consistency, while preserving the authenticity of classical formulations.',
     'This is why the medicines at JSS Ayurveda Hospital are genuinely effective — because they are authentic. When you take a JSS product, you can be certain of what it contains, where it comes from and why your doctor has prescribed it.',
   ],
 } as const;
@@ -171,23 +171,34 @@ export const physiotherapy = {
   note: 'Physiotherapy is available to in-patients as part of their treatment plan and to out-patients on referral from our consultants. Please contact the hospital for current session timings.',
 } as const;
 
-/** JSS Ayur Pharma — the source page is a stub; this expands it responsibly. */
+/** JSS Ayur Pharma: the hospital's own text for its manufacturing unit (Nov 2026). */
 export const ayurPharma = {
+  title: 'Ayurvedic Medicine Manufacturing Unit',
   intro:
-    'JSS Ayur Pharma is the hospital’s own GMP-certified Ayur-Drug manufacturing unit. Every medicine used in our treatments — and every product we sell — is prepared here from hand-picked, high-quality herbs grown in our 15-acre garden, following the exact formulations of the classical Ayurvedic texts.',
-  pillars: [
-    { title: 'Grown here', body: 'Over 300 medicinal species cultivated on campus and irrigated with treated water.', icon: 'leaf' as IconName },
-    { title: 'Prepared here', body: 'Churnas, Kashayams, Ghritams, Tailas and Avalehas made in our GMP-certified unit.', icon: 'mortar' as IconName },
-    { title: 'Prescribed here', body: 'Dispensed only on the prescription of our BAMS / MD consultants after assessment.', icon: 'stethoscope' as IconName },
-    { title: 'Traceable end to end', body: 'From plant to preparation to patient — full traceability at every stage.', icon: 'shield' as IconName },
+    'The Ayurvedic Medicine Manufacturing Unit of JSS Ayurveda Hospital, Mysuru, is a GMP-certified facility committed to the preparation and supply of authentic classical Ayurvedic medicines.',
+  about: [
+    'The unit follows established Ayurvedic pharmaceutical principles and Good Manufacturing Practices (GMP) to ensure quality, safety and consistency in its formulations.',
+    'With a focus on making traditional Ayurvedic healthcare accessible and affordable, the unit manufactures more than 53 classical Ayurvedic preparations to meet the medicinal requirements of the hospital and its patients.',
   ],
-  formulations: ['Churna (powders)', 'Kashayam (decoctions)', 'Ghritam (medicated ghee)', 'Taila (medicated oils)', 'Avaleha (herbal jams)', 'Lehya & Gulika'],
+  stats: [
+    { value: '53+', label: 'Classical Ayurvedic preparations' },
+    { value: 'GMP', label: 'Certified manufacturing facility' },
+  ],
+  formulations: [
+    { name: 'Guggulus', body: 'Triphala Guggulu, Yogaraja Guggulu and other classical formulations.', icon: 'mortar' as IconName },
+    { name: 'Tailas', body: 'Mahanarayana Taila, Ksheerabala Taila and other medicated oils.', icon: 'drop' as IconName },
+    { name: 'Churnas', body: 'Single-herb powders such as Ashwagandha, Guduchi and Triphala.', icon: 'leaf' as IconName },
+    { name: 'Ghritas', body: 'Traditional medicated ghee preparations.', icon: 'flame' as IconName },
+    { name: 'Lehyas', body: 'Classical Ayurvedic semisolid formulations.', icon: 'lotus' as IconName },
+  ],
+  commitment:
+    "The manufacturing unit strives to preserve the authenticity of classical Ayurvedic formulations while maintaining quality standards throughout the manufacturing process. By providing affordable and quality-assured Ayurvedic medicines, it supports the hospital's commitment to delivering accessible, reliable and patient-centric Ayurvedic healthcare.",
 } as const;
 
 /**
  * Yoga & Naturopathy — added to the main menu in the September 2026 review.
  *
- * Built only from what the hospital already publishes: the twice-daily group
+ * Built only from what the hospital already publishes: the daily group
  * sessions, the yoga hall and garden, and the therapies in the treatment
  * catalogue. Add further naturopathy therapies here once the hospital lists them.
  */
@@ -195,6 +206,7 @@ export const yogaNaturopathy = {
   intro:
     'Yoga and naturopathy are part of every healing program at JSS — daily guided practice, breathwork and natural therapies that work alongside your Ayurvedic treatment and continue to help long after you return home.',
   schedule: [
+    { time: '6:30 AM', label: 'Every Day Yoga for Body and Mind', note: 'Open to the general public · 6:30 AM to 7:30 AM' },
     { time: '11:30 AM', label: 'Group yoga session', note: 'Yoga hall & yoga garden' },
     { time: '3:30 PM', label: 'Group yoga session', note: 'Yoga hall & yoga garden' },
     { time: 'On request', label: 'Individual yoga sessions', note: 'Planned around your therapies' },
@@ -202,7 +214,7 @@ export const yogaNaturopathy = {
   offerings: [
     {
       title: 'Daily guided yoga',
-      body: 'Group sessions twice a day, led by trained yoga teachers and open to every in-patient as part of their program.',
+      body: 'Group sessions twice a day for every in-patient, plus a 6:30 AM session open to the general public, all led by trained yoga teachers.',
       icon: 'sun' as IconName,
     },
     {
@@ -310,7 +322,153 @@ export const hiddenGalleryImages = [
 ];
 
 /**
- * On /staff, qualifications are hidden for this person and everyone listed after
- * them (the non-clinical staff), at the hospital's request.
+ * Names and designations from the hospital's NCISM staff list (Nov 2026), applied
+ * over the WordPress staff table on /staff. Keyed by the name as it appears in
+ * WordPress; people not in the NCISM list are left unchanged.
  */
-export const hideStaffQualificationsFrom = 'Chikkanna Nayaka';
+export const staffUpdates: Record<string, { name?: string; designation: string }> = {
+  'Dr. Anukrishna': { name: 'Dr. Anukrishna P', designation: 'Consultants' },
+  'Dr. Shivananda Gavimath': { name: 'Dr. Shivanand Gavimath', designation: 'Consultants' },
+  'Dr. Sowmya M N': { designation: 'Pathya Incharge' },
+  'Dr. Vaisakh': { name: 'Dr. Vaisakh K', designation: 'Consultants' },
+  'Dr. Shashibindu': { name: 'Dr. Shashi Bindu', designation: 'Consultants' },
+  'Dr. Netra Hubballi': { name: 'Dr. Netra B Hubballi', designation: 'Consultants' },
+  'Dr. Siddaya Aradhyamath': { name: 'Dr. Siddayya Aradhyamath', designation: 'Consultants' },
+  'Dr. Aiyanna P P': { designation: 'Consultants' },
+  'Dr.Usha D T': { name: 'Dr. Usha D T', designation: 'Consultants' },
+  'Dr.Tejaswini K R': { name: 'Dr. Tejaswini K R', designation: 'Consultants' },
+  'Dr.Seetha Devi P': { name: 'Dr. Seetha Devi P', designation: 'Consultants' },
+  'Dr.Manasa S D': { name: 'Dr. Manasa S D', designation: 'Consultants' },
+  'Dr. Chandana S': { designation: 'Resident Surgical Officer' },
+  'Dr. Yashaswini K': { designation: 'Resident Medical Officer' },
+  'Dr. Sahana P': { designation: 'Resident Medical Officer' },
+  'Dr. Anusha Shetty': { designation: 'Resident Medical Officer' },
+  'Dr. Prerana Purushotham': { designation: 'Resident Medical Officer' },
+  'Dr. Athira P N': { designation: 'Resident Medical Officer' },
+  'Chikkanna Nayaka': { designation: 'Medical Record Technician' },
+  'Triveni M': { designation: 'Lab Technician' },
+  'Shivaleela B': { designation: 'Lab Technician' },
+  'Jyothi M S': { designation: 'Matron or Nursing Superintendent' },
+  'Shilpa J S': { designation: 'Nursing Staff' },
+  'Nagamani K': { designation: 'Assistant Matron' },
+  'Chaithra K': { designation: 'Assistant Matron' },
+  'Chiathra A R': { name: 'Chaithra A R', designation: 'Assistant Matron' },
+  'Vanajakshi P': { designation: 'Assistant Matron' },
+  'Vasantha R': { designation: 'Nursing Staff' },
+  'Pavina H C': { designation: 'Nursing Staff' },
+  Mahadevi: { designation: 'Nursing Staff' },
+  'Chennanjappa S': { designation: 'Nursing Staff' },
+  'Dhakshayini T P': { designation: 'Nursing Staff' },
+  'Vimala S': { designation: 'Nursing Staff' },
+  'Preethi N S': { designation: 'Nursing Staff' },
+  'Anusha S': { designation: 'Nursing Staff' },
+  'Sowndarya N': { designation: 'Nursing Staff' },
+  'Kavya K S': { designation: 'Nursing Staff' },
+  'Malathi S': { designation: 'Nursing Staff' },
+  Sushmitha: { designation: 'Nursing Staff' },
+  'Sujatha B': { designation: 'Nursing Staff' },
+  'Sowmya A': { designation: 'Nursing Staff' },
+  'Siddaraju B': { designation: 'Nursing Staff' },
+  'Thejaswini M': { designation: 'Nursing Staff' },
+  'Nayana G': { designation: 'Nursing Staff' },
+  'Meenakshi R': { designation: 'Nursing Staff (PK)' },
+  'Sneha C': { designation: 'Nursing Staff' },
+  'Manjula D': { designation: 'Nursing Staff' },
+  'Rakshitha B': { designation: 'Nursing Staff' },
+  'Shilpa B P': { designation: 'Nursing Staff' },
+  'Anitha N': { designation: 'Nursing Staff' },
+  'Anjida Kowsar': { name: 'Anjida Koushar', designation: 'Nursing Staff' },
+  'Shanthi N R': { designation: 'Nursing Staff' },
+  'Bhagya M': { designation: 'Nursing Staff' },
+  'Sareena K S': { designation: 'Nursing Staff' },
+  'Veena Kumari S S': { name: 'Veenakumari S S', designation: 'Office Superintendent' },
+  'Rani N': { designation: 'Clerks and Accountants' },
+  'Sunil Kumar P S': { name: 'Sunilkumar P S', designation: 'Clerks and Accountants' },
+  'Santhosh Kumar B M': { name: 'Santhoshkumar B M', designation: 'Receptionist cum Telephone Operator' },
+  'Siddalingesha Y C': { designation: 'Registration and Billing Clerks' },
+  'Vasantha Kumara': { designation: 'Registration and Billing Clerks' },
+  Mallikarjunaswamy: { designation: 'Registration and Billing Clerks' },
+  'Sushma G': { designation: 'Registration and Billing Clerks' },
+  'Nagendra P': { designation: 'Store Keeper' },
+  'Shivashankar S R': { designation: 'Lab Attendant' },
+  'Ravi G S': { designation: 'Panchakarma Therapists' },
+  'Manjula N': { designation: 'Panchakarma Therapists' },
+  Veerabhadraswamy: { designation: 'Yoga Demonstrator' },
+  'Guru Prasad': { name: 'Guruprasad', designation: 'Operation Theatre Attendants' },
+  'Mahesha B N': { designation: 'Panchakarma Therapists' },
+  Manjula: { designation: 'Pathya Cooks' },
+  'Madhu Kumar H M': { name: 'Madhukumar H M', designation: 'Operation Theatre Attendants' },
+  'Shruthi S': { designation: 'Panchakarma Therapists' },
+  'Prashanth Babu S': { designation: 'Panchakarma Therapists' },
+  'Lokesh M': { designation: 'Panchakarma Therapists' },
+  'Harisha V D': { designation: 'Operation Theatre Attendants' },
+  'Sowjanya P': { designation: 'Panchakarma Therapists' },
+  'Savitha B': { designation: 'Anushastra Karma Technician' },
+  'Mamatha S': { designation: 'Panchakarma Therapists' },
+  'Roopa S V': { designation: 'Operation Theatre Attendants' },
+  'Asha S': { designation: 'Panchakarma Therapists' },
+  'Harshitha M S': { name: 'Harshita M S', designation: 'Panchakarma Therapists' },
+  'Rajendra Prasad S': { designation: 'Panchakarma Therapists' },
+  'Pradeepa C': { name: 'Pradeep C', designation: 'Panchakarma Therapists' },
+  'Chandan M': { designation: 'Panchakarma Therapists' },
+  'Jyothi M B': { designation: 'Panchakarma Therapists' },
+  'Manoj G': { designation: 'Anushastra Karma Technician' },
+  'Manu S K': { designation: 'Panchakarma Therapists' },
+  'Basavanna S M': { designation: 'Panchakarma Therapists' },
+  'Jeevan H S': { designation: 'Lab Attendant' },
+  'Mahadevaswamy C S': { designation: 'Clerks and Accountants' },
+};
+
+/**
+ * WordPress staff rows not on the NCISM staff list, hidden from /staff until the
+ * hospital confirms whether they have left. Rows stay in WordPress.
+ */
+export const hiddenStaffNames = [
+  'Dr. Greeshma Menon',
+  'Dr. Vidya Narayan',
+  'Dr. Shreeshananda Sharma V',
+  'Dr. Nirmala A R',
+  'Dr. Bhoomika K S',
+  'Dr. Harshitha J C',
+  'Dr. Sanjana D M',
+  'Dr. Hamsa Prabha',
+  'Dr. G P Yashaswini',
+  'Dr. Bharath G R',
+  'Dr. Lavanya N M',
+  'Dr. Preethi V',
+  'Dr. Vyshnavi V Bhaskar',
+  'Dr. Aditya Kashyap H S',
+  'Dr. Sai Sudha C S',
+  'Dr. Rajashekhar Bajantri',
+  'Sagar H G',
+  'Farzana Banu',
+  'Kirthi Kumar N',
+  'Siddarajappa S N',
+  'Renuka Prasad K B',
+  'Sumangala',
+  'Yashodhara S M',
+  'Prasad K M',
+  'Nagamani M',
+  'Nuthana B H',
+  'Sowmya N N',
+  'Ashok P',
+  'Suma T S',
+  'Anusha',
+  'Latha N',
+  'Poornima R',
+  'Mahadevaswamy',
+  'Mahadevaswamy M',
+  'Huchappa A P',
+  'Sujatha M',
+  'Arathi S',
+];
+
+/** People on the NCISM staff list but not yet in the WordPress table, placed after `after`. */
+export const addedStaff = [
+  {
+    after: 'Dr. Veera Vandana',
+    name: 'Dr. Lydia R. Victor',
+    qualification: 'BAMS, EMS, M.Sc., Ph.D. Scholar',
+    designation: 'Deputy Medical Superintendent',
+  },
+];

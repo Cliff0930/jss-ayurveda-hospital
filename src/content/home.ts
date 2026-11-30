@@ -125,7 +125,7 @@ export const services = [
 export const whyUs = [
   {
     title: 'Authentic Ayurvedic Medicines',
-    body: 'All Churnas, Kashayams, Ghritams and Tailas are prepared in our in-house GMP-certified Ayur-Drug Manufacturing Unit, from hand-picked, high-quality herbs grown in our 15-acre herbal garden. Organic, authentic and quality-controlled.',
+    body: 'Our medicines are prepared in our own GMP-certified Ayurvedic Medicine Manufacturing Unit from hand-picked, high-quality herbs. It makes more than 53 classical preparations, following established Ayurvedic pharmaceutical principles.',
   },
   {
     title: 'Qualified Ayurvedic Doctors and Therapists',

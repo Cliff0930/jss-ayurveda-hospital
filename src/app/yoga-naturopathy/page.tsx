@@ -15,7 +15,7 @@ import { getDoctors } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Yoga & Naturopathy',
   description:
-    'Yoga and naturopathy at JSS Ayurveda Hospital, Mysuru — twice-daily guided yoga, pranayama, meditation, individual yoga therapy, mud therapy and acupuncture alongside Ayurvedic treatment.',
+    'Yoga and naturopathy at JSS Ayurveda Hospital, Mysuru — daily guided yoga open to the public, pranayama, meditation, individual yoga therapy, mud therapy and acupuncture alongside Ayurvedic treatment.',
 };
 
 const YOGA_DEPARTMENT = 'yoga';
@@ -45,8 +45,8 @@ export default async function YogaNaturopathyPage() {
             <div>
               <SectionHeading
                 eyebrow="Every day on campus"
-                title="Yoga twice a day, in the hall and the garden"
-                intro="Group sessions are held every day in our yoga hall and yoga garden, led by trained teachers. Individual sessions are planned around your therapy schedule."
+                title="Yoga every day, in the hall and the garden"
+                intro="Every Day Yoga for Body and Mind is open to the general public each morning. In-patients also join group sessions in our yoga hall and yoga garden, led by trained teachers, and individual sessions are planned around your therapy schedule."
               />
 
               <ol className="mt-10 overflow-hidden rounded-card border border-sand-200 bg-white">
@@ -71,7 +71,7 @@ export default async function YogaNaturopathyPage() {
                 <div className="relative aspect-3/2 overflow-hidden rounded-[2rem] shadow-lift">
                   <Image
                     src={archive.yogaDay}
-                    alt="A mass yoga session on the JSS campus on International Day of Yoga 2025"
+                    alt="A mass yoga session on the JSS campus on International Day of Yoga"
                     fill
                     sizes="(min-width: 1024px) 34rem, 90vw"
                     quality={90}
@@ -82,7 +82,7 @@ export default async function YogaNaturopathyPage() {
                   <Icon.sun className="h-6 w-6 text-turmeric-400" aria-hidden />
                   <span className="text-[0.8125rem] leading-tight">
                     <span className="block font-display text-[1.0625rem]">International Day of Yoga</span>
-                    <span className="text-sand-300">Yoga Sangam 2025 on our campus</span>
+                    <span className="text-sand-300">Yoga Sangam on our campus</span>
                   </span>
                 </figcaption>
               </figure>

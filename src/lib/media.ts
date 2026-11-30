@@ -12,7 +12,7 @@ const upload = (path: string) => `${WP_URL}/wp-content/uploads/${path}`;
 
 export const media = {
   // Identity
-  logo: upload('2026/03/JSS_Ayurveda_hospital_Mysuru_logo3.webp'),
+  logo: '/photos/jss-ayurveda-hospital-logo.png',
   logoWhite: upload('2026/03/JSS_Ayurveda_hospital_Mysuru_logo3-white.webp'),
   nabh: upload('2026/07/nabh-accredited-logo.webp'),
   hospitalMark: upload('2026/07/jssah-logo.webp'),

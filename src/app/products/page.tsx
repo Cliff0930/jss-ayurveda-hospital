@@ -110,7 +110,7 @@ export default function ProductsPage() {
           <SectionHeading
             eyebrow="Where it is made"
             title="Our own GMP-certified manufacturing unit"
-            intro="Nothing is outsourced. Every Churna, Kashayam, Ghritam, Taila and Avaleha is prepared on our campus, from herbs grown on our campus."
+            intro="More than 53 classical Ayurvedic preparations, including Guggulus, Tailas, Churnas, Ghritas and Lehyas, are made in our GMP-certified unit for the hospital and its patients."
             align="center"
           />
 

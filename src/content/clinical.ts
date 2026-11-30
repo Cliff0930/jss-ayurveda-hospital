@@ -646,7 +646,7 @@ export const opdRoster: OpdRoom[] = [
     room: 10,
     name: 'Shalya Tantra (Surgery)',
     days: {
-      Mon: ['dr-siddayya-aradhyamath'], Tue: ['dr-ayyanna-p-p'], Wed: ['dr-poornima-jalawadi'],
+      Mon: ['dr-siddayya-aradhyamath'], Tue: ['dr-aiyanna-p-p'], Wed: ['dr-poornima-jalawadi'],
       Fri: ['dr-poornima-p-k-m'], Sat: ['dr-adithya-j-v'],
     },
   },

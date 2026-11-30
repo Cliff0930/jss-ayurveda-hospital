@@ -1,5 +1,5 @@
 import { hiddenDoctorIds } from '@/content/clinical';
-import { hideStaffQualificationsFrom } from '@/content/misc';
+import { addedStaff, hiddenStaffNames, staffUpdates } from '@/content/misc';
 import { timeSince } from '@/lib/utils';
 import { unstable_cache } from 'next/cache';
 
@@ -154,20 +154,24 @@ export const getStaff = cachedPageQuery(WP_SLUGS.staff, 'staff', (page): StaffDa
   const [table] = parseTables(page.content.rendered);
   if (!table) return { members: [], designations: [], updatedAt: page.modified ?? null };
 
-  const members: StaffMember[] = table.rows
-    .map((cells) => ({
-      serial: cells[0] ?? '',
-      name: cells[1] ?? '',
-      qualification: cells[2] ?? '',
-      designation: cells[3] ?? '',
-    }))
-    .filter((member) => member.name.length > 0);
-
-  // The hospital asked for qualifications to be shown only above this person in the list.
-  const cutoff = members.findIndex((member) => member.name === hideStaffQualificationsFrom);
-  if (cutoff >= 0) {
-    for (const member of members.slice(cutoff)) member.qualification = '';
+  const hidden = new Set(hiddenStaffNames);
+  const rows = table.rows.filter((cells) => cells[1] && !hidden.has(cells[1]));
+  for (const { after, ...person } of addedStaff) {
+    const index = rows.findIndex((cells) => cells[1] === after);
+    rows.splice(index < 0 ? rows.length : index + 1, 0, ['', person.name, person.qualification, person.designation]);
   }
+
+  const members: StaffMember[] = rows.map((cells, index) => {
+    const name = cells[1] ?? '';
+    const update = staffUpdates[name];
+    return {
+      serial: String(index + 1),
+      name: update?.name ?? name,
+      // The hospital asked for qualifications to be shown for doctors only.
+      qualification: /^dr\b/i.test(name) ? (cells[2] ?? '') : '',
+      designation: update?.designation ?? cells[3] ?? '',
+    };
+  });
 
   const counts = new Map<string, number>();
   for (const member of members) {

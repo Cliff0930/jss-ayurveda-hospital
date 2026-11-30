@@ -14,7 +14,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'JSS Ayur Pharma',
   description:
-    'JSS Ayur Pharma — the in-house GMP-certified Ayur-Drug manufacturing unit of JSS Ayurveda Hospital, Mysuru. Churnas, Kashayams, Ghritams, Tailas and Avalehas prepared from our own 15-acre herbal garden.',
+    'JSS Ayur Pharma, the GMP-certified Ayurvedic Medicine Manufacturing Unit of JSS Ayurveda Hospital, Mysuru. More than 53 classical preparations: Guggulus, Tailas, Churnas, Ghritas and Lehyas.',
 };
 
 export default function AyurPharmaPage() {
@@ -22,7 +22,7 @@ export default function AyurPharmaPage() {
     <>
       <PageHero
         eyebrow="JSS Ayur Pharma"
-        title="From our garden. To your prescription."
+        title={ayurPharma.title}
         crumbs={[{ label: 'About', href: '/about' }, { label: 'JSS Ayur Pharma' }]}
         image={photo.ayurPharmaBanner}
         intro={ayurPharma.intro}
@@ -31,39 +31,6 @@ export default function AyurPharmaPage() {
           See our products
         </ButtonLink>
       </PageHero>
-
-      <Section tone="cream">
-        <div className="container-page">
-          <SectionHeading
-            eyebrow="How it works"
-            title="Four steps, all on one campus"
-            align="center"
-          />
-
-          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {ayurPharma.pillars.map((pillar, index) => {
-              const Glyph = Icon[pillar.icon];
-              return (
-                <Reveal key={pillar.title} delay={index * 80}>
-                  <article className="relative h-full rounded-card border border-sand-200 bg-white p-7 transition-all duration-400 hover:-translate-y-1 hover:shadow-soft">
-                    <span
-                      aria-hidden
-                      className="absolute right-5 top-5 font-mono text-[0.75rem] tracking-widest text-sand-400"
-                    >
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-jade-800 text-sand-50">
-                      <Glyph className="h-6 w-6" aria-hidden />
-                    </span>
-                    <h3 className="mt-5 text-[1.0625rem] leading-snug">{pillar.title}</h3>
-                    <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-500">{pillar.body}</p>
-                  </article>
-                </Reveal>
-              );
-            })}
-          </div>
-        </div>
-      </Section>
 
       <Section tone="white">
         <div className="container-page">
@@ -76,33 +43,55 @@ export default function AyurPharmaPage() {
 
             <div>
               <SectionHeading
-                eyebrow="What we prepare"
-                title="Classical formulations, unchanged"
-                intro="Our formulations follow the exact methods described in the Charaka Samhita, Sushruta Samhita and Ashtanga Hridaya. Nothing is substituted, nothing is shortened."
+                eyebrow="About the unit"
+                title="Classical medicines, made to GMP standards"
+                intro={ayurPharma.about.map((paragraph) => (
+                  <p key={paragraph} className="mt-4 first:mt-0">
+                    {paragraph}
+                  </p>
+                ))}
               />
 
-              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-                {ayurPharma.formulations.map((formulation, index) => (
-                  <Reveal as="li" key={formulation} delay={index * 60}>
-                    <div className="flex items-center gap-3 rounded-xl border border-sand-200 bg-sand-50 px-4 py-3.5">
-                      <Icon.mortar className="h-4.5 w-4.5 shrink-0 text-turmeric-600" aria-hidden />
-                      <span className="text-[0.875rem] text-ink-700">{formulation}</span>
+              <dl className="mt-8 grid gap-4 sm:grid-cols-2">
+                {ayurPharma.stats.map((stat, index) => (
+                  <Reveal key={stat.label} delay={index * 80}>
+                    <div className="rounded-card border border-sand-200 bg-sand-50 px-6 py-5">
+                      <dt className="sr-only">{stat.label}</dt>
+                      <dd className="font-display text-3xl text-jade-900">{stat.value}</dd>
+                      <dd className="mt-1 text-[0.875rem] text-ink-500">{stat.label}</dd>
                     </div>
                   </Reveal>
                 ))}
-              </ul>
-
-              <Reveal delay={340}>
-                <div className="mt-8 flex flex-wrap gap-3">
-                  <ButtonLink href="/products" arrow>
-                    Explore our products
-                  </ButtonLink>
-                  <ButtonLink href="/contact" variant="ghost">
-                    Enquire about supply
-                  </ButtonLink>
-                </div>
-              </Reveal>
+              </dl>
             </div>
+          </div>
+        </div>
+      </Section>
+
+      <Section tone="cream">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow="What we prepare"
+            title="Range of Ayurvedic Formulations"
+            intro="The manufacturing unit offers a diverse range of classical Ayurvedic dosage forms, including:"
+            align="center"
+          />
+
+          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+            {ayurPharma.formulations.map((formulation, index) => {
+              const Glyph = Icon[formulation.icon];
+              return (
+                <Reveal key={formulation.name} delay={index * 80}>
+                  <article className="h-full rounded-card border border-sand-200 bg-white p-7 transition-all duration-400 hover:-translate-y-1 hover:shadow-soft">
+                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-jade-800 text-sand-50">
+                      <Glyph className="h-6 w-6" aria-hidden />
+                    </span>
+                    <h3 className="mt-5 text-[1.0625rem] leading-snug">{formulation.name}</h3>
+                    <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-500">{formulation.body}</p>
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </Section>
@@ -132,9 +121,9 @@ export default function AyurPharmaPage() {
       </Section>
 
       <CtaBand
-        title="Medicines you can actually trace"
-        intro="Every preparation used at JSS Ayurveda Hospital can be traced from the plant it came from to the patient it was prescribed for."
-        primary={{ label: 'Enquire about products', href: '/contact' }}
+        title="Commitment to Quality and Patient Care"
+        intro={ayurPharma.commitment}
+        primary={{ label: 'Explore our products', href: '/products' }}
         secondary={{ label: 'Our treatments', href: '/wellness-packages#treatments' }}
       />
     </>
