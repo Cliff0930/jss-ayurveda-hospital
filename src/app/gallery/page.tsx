@@ -1,12 +1,9 @@
 import type { Metadata } from 'next';
 
-import { GalleryGrid } from '@/components/gallery/GalleryGrid';
 import { CtaBand } from '@/components/shared/CtaBand';
 import { PageHero } from '@/components/ui/PageHero';
-import { hiddenGalleryImages } from '@/content/misc';
 import { Section } from '@/components/ui/Section';
 import { photo } from '@/lib/media';
-import { getGallery } from '@/lib/wp/queries';
 
 export const metadata: Metadata = {
   title: 'Gallery',
@@ -14,16 +11,12 @@ export const metadata: Metadata = {
     'Life at JSS Ayurveda Hospital, Mysuru — our campus and infrastructure, green surroundings and herbal garden.',
 };
 
-export default async function GalleryPage() {
-  const hidden = new Set(hiddenGalleryImages);
-  const groups = (await getGallery())
-    .map((group) => ({
-      ...group,
-      images: group.images.filter((image) => !hidden.has(image.src.split('/').pop() ?? '')),
-    }))
-    .filter((group) => group.images.length > 0);
-  const total = groups.reduce((sum, group) => sum + group.images.length, 0);
-
+/*
+  The hospital asked for every gallery photo to come down while a new set is
+  prepared. The albums are still on the WordPress Gallery page; restore the
+  GalleryGrid from git history to bring them back.
+*/
+export default function GalleryPage() {
   return (
     <>
       <PageHero
@@ -31,12 +24,14 @@ export default async function GalleryPage() {
         title="Life at JSS Ayurveda Hospital"
         crumbs={[{ label: 'Gallery' }]}
         image={photo.galleryBanner}
-        intro={`Our campus, wards and gardens — ${total} photographs from the hospital.`}
+        intro="Our campus, wards and gardens."
       />
 
       <Section tone="cream">
-        <div className="container-page">
-          <GalleryGrid groups={groups} />
+        <div className="container-page text-center">
+          <p className="mx-auto max-w-xl text-ink-500">
+            New photographs of the hospital are on their way. Please check back soon.
+          </p>
         </div>
       </Section>
 
