@@ -160,6 +160,8 @@ export const footerNav = [
       { label: 'Attendance Analysis', href: '/attendance-analysis' },
       { label: 'Bio-Medical Waste Status', href: '/waste-data' },
       { label: 'FAQs', href: '/faqs' },
+      { label: 'Camps' },
+      { label: 'Newsletter' },
       { label: 'Privacy Policy', href: '/privacy-policy' },
       { label: 'Terms of Use', href: '/terms-of-use' },
     ],
