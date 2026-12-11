@@ -1,4 +1,4 @@
-import { archive, photo } from '@/lib/media';
+import { photo } from '@/lib/media';
 
 /**
  * Long-form department pages (/opd/[slug]), written from the department
@@ -29,8 +29,8 @@ export type DepartmentClinic = {
 export type DepartmentDetail = {
   formalName: string;
   headline: string;
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
   intro: string[];
   groupsEyebrow: string;
   groupsTitle: string;
@@ -49,8 +49,6 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   kayachikitsa: {
     formalName: 'Department of Kayachikitsa',
     headline: 'Internal medicine for body and mind',
-    image: archive.doctorPatient,
-    imageAlt: 'A Kayachikitsa consultant with an in-patient on the ward',
     intro: [
       'Kayachikitsa, the foremost branch of Ashtanga Ayurveda, is the Ayurvedic counterpart of General and Internal Medicine. It covers the complete management of disorders affecting the body and mind through a holistic, individualised approach.',
       'Kaya refers to the body and its metabolic functions, particularly Agni (the digestive fire); Chikitsa means treatment. Ayurveda holds the balance of Vata, Pitta and Kapha, and the proper functioning of Agni, to be fundamental to health. Disturbances in these are important contributors to how disease appears and progresses.',

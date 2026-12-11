@@ -204,8 +204,6 @@ export const archive = {
 
   /** Consultant and nurse reviewing an in-patient on the ward. */
   wardRound: jssamch('2016/08/jssamch_g7-5.jpg'),
-  /** Consultant greeting an in-patient. */
-  doctorPatient: jssamch('2016/08/jssamch_g7-6.jpg'),
   /** Nursing station with staff on duty. */
   nursingStation: jssamch('2016/08/jssamch_g7-71.jpg'),
 
