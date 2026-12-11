@@ -190,55 +190,34 @@ export default function FacilitiesPage() {
         </div>
       </Section>
 
-      {/* Additional facilities + supporting imagery */}
+      {/* Additional facilities */}
       <Section tone="cream">
         <div className="container-page">
-          <div className="grid gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
-            <div>
-              <SectionHeading
-                eyebrow="Everything under one roof"
-                title="You never need to leave the campus"
-                intro="All aspects of your healing — diagnosis, treatment, medicine preparation, food, yoga and rest — are available in one serene, fully equipped space."
-              />
+          <SectionHeading
+            eyebrow="Everything under one roof"
+            title="You never need to leave the campus"
+            intro="All aspects of your healing — diagnosis, treatment, medicine preparation, food, yoga and rest — are available in one serene, fully equipped space."
+            align="center"
+          />
 
-              <ul className="mt-9 grid gap-3 sm:grid-cols-2">
-                {additionalFacilities.map((facility, index) => (
-                  <Reveal as="li" key={facility} delay={index * 50}>
-                    <div className="flex items-start gap-3 rounded-xl border border-sand-200 bg-white px-4 py-3.5">
-                      <Icon.check className="mt-0.5 h-4.5 w-4.5 shrink-0 text-turmeric-600" aria-hidden />
-                      <span className="text-[0.875rem] leading-snug text-ink-700">{facility}</span>
-                    </div>
-                  </Reveal>
-                ))}
-              </ul>
-            </div>
-
-            {/*
-              The Sattvic kitchen has never been photographed, so it is not
-              given a frame here — the two real photographs pair up instead,
-              matched at the same ratio rather than leaving a short tile beside
-              a tall one. The kitchen is still listed in the facilities column
-              on the left, so nothing is lost but the empty box.
-            */}
-            <div className="grid gap-5 sm:grid-cols-2">
-              <Reveal delay={120}>
-                <div className="overflow-hidden rounded-card border border-sand-200">
-                  <AiImage slot="yoga-hall" className="aspect-4/3 w-full" sizes="(min-width: 640px) 22rem, 90vw" showPrompt={false} />
-                </div>
-              </Reveal>
-              <Reveal delay={200}>
-                <div className="relative aspect-4/3 overflow-hidden rounded-card border border-sand-200">
-                  <Image
-                    src={photo.campusPortrait}
-                    alt="Medicinal plants in the hospital's herbal garden"
-                    fill
-                    sizes="(min-width: 640px) 22rem, 90vw"
-                    className="object-cover"
-                  />
-                </div>
-              </Reveal>
-            </div>
-          </div>
+          <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {additionalFacilities.map((facility, index) => {
+              const Glyph = Icon[facility.icon];
+              return (
+                <Reveal as="li" key={facility.title} delay={(index % 4) * 80} className="h-full">
+                  <article className="group flex h-full flex-col rounded-card border border-sand-200 bg-white p-7 transition-all duration-400 hover:-translate-y-1 hover:border-jade-200 hover:shadow-soft">
+                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-jade-50 text-jade-800 transition-colors duration-400 group-hover:bg-jade-800 group-hover:text-sand-50">
+                      <Glyph className="h-6 w-6" aria-hidden />
+                    </span>
+                    <h3 className="mt-5 text-[1.0625rem] leading-snug">{facility.title}</h3>
+                    {facility.detail ? (
+                      <p className="mt-2 text-[0.875rem] leading-relaxed text-ink-500">{facility.detail}</p>
+                    ) : null}
+                  </article>
+                </Reveal>
+              );
+            })}
+          </ul>
         </div>
       </Section>
 

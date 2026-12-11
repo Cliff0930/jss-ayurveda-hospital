@@ -57,16 +57,16 @@ export const campusFacilities = [
   },
 ] as const;
 
-export const additionalFacilities = [
-  'In-House Pharmacy',
-  'Clinical Laboratory — haematology & biochemistry',
-  'ECG',
-  'X-Ray and Radiology',
-  'Two Operation Theatres',
-  'Sathwa — Ayurvedic satvik kitchen',
-  'Wi-Fi across the campus',
-  'Health insurance — cashless with ICICI Lombard, reimbursement with others',
-] as const;
+export const additionalFacilities: { title: string; detail?: string; icon: IconName }[] = [
+  { title: 'In-House Pharmacy', icon: 'mortar' },
+  { title: 'Clinical Laboratory', detail: 'Haematology & biochemistry', icon: 'drop' },
+  { title: 'ECG', icon: 'pulse' },
+  { title: 'X-Ray and Radiology', icon: 'bone' },
+  { title: 'Two Operation Theatres', icon: 'scalpel' },
+  { title: 'Sathwa', detail: 'Ayurvedic satvik kitchen', icon: 'flame' },
+  { title: 'Wi-Fi', detail: 'Across the campus', icon: 'building' },
+  { title: 'Health insurance', detail: 'Cashless with ICICI Lombard, reimbursement with others', icon: 'shield' },
+];
 
 /**
  * Clinical care units, shown as photographs with a caption. The hospital asked
