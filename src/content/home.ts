@@ -76,7 +76,7 @@ export const trustPoints = [
 export const achievements = [
   { value: 25, suffix: ' Lakhs+', label: 'Happy Patients', detail: 'Treated since 1992' },
   { value: 33, suffix: '+', label: 'Years of Experience', detail: 'Started in August 1992' },
-  { value: 44, suffix: '', label: 'Qualified Doctors', detail: 'BAMS, MD & MS consultants' },
+  { value: 48, suffix: '', label: 'Qualified Doctors', detail: 'BAMS, MD & MS consultants' },
 ] as const;
 
 export const services = [

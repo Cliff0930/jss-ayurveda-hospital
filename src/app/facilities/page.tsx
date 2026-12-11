@@ -11,7 +11,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { additionalFacilities, campusFacilities, campusIntro, careUnits, laboratory, rooms } from '@/content/facilities';
 import { imageSlotsById } from '@/lib/image-prompts';
-import { media, photo } from '@/lib/media';
+import { photo } from '@/lib/media';
 
 export const metadata: Metadata = {
   title: 'Facilities & Rooms',
@@ -150,8 +150,8 @@ export default function FacilitiesPage() {
             <Reveal>
               <div className="relative aspect-4/3 overflow-hidden rounded-[2rem] shadow-lift">
                 <Image
-                  src={media.environment2}
-                  alt="The green campus environment at JSS Ayurveda Hospital"
+                  src={photo.campusAerial}
+                  alt="Aerial view of the JSS Ayurveda Hospital campus, Mysuru"
                   fill
                   sizes="(min-width: 1024px) 34rem, 90vw"
                   className="object-cover"
