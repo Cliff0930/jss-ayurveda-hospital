@@ -160,7 +160,7 @@ export default function WellnessPackagesPage() {
         </div>
       </Section>
 
-      <Process />
+      <Process showImage={false} />
 
       <CtaBand
         title="Let our doctors design the right program for you"
