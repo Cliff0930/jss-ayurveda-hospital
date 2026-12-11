@@ -78,13 +78,6 @@ export default async function YogaNaturopathyPage() {
                     className="object-cover"
                   />
                 </div>
-                <figcaption className="absolute -bottom-6 left-6 flex items-center gap-3 rounded-2xl bg-jade-900 px-5 py-4 text-sand-50 shadow-lift">
-                  <Icon.sun className="h-6 w-6 text-turmeric-400" aria-hidden />
-                  <span className="text-[0.8125rem] leading-tight">
-                    <span className="block font-display text-[1.0625rem]">International Day of Yoga</span>
-                    <span className="text-sand-300">Yoga Sangam on our campus</span>
-                  </span>
-                </figcaption>
               </figure>
             </Reveal>
           </div>
