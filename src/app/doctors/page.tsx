@@ -23,7 +23,7 @@ export default async function DoctorsPage() {
         eyebrow="Our Team"
         title="Meet the doctors who will care for you"
         crumbs={[{ label: 'Our Doctors' }]}
-        imageSlot="speciality-clinic"
+        imageSlot="transparency-band"
         intro={
           <>
             {doctors.length} experienced consultants across {departments.length} departments. Every

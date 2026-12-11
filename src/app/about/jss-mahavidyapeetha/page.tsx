@@ -9,7 +9,7 @@ import { PageHero } from '@/components/ui/PageHero';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { mahavidyapeetha } from '@/content/misc';
-import { media, photo } from '@/lib/media';
+import { photo } from '@/lib/media';
 
 export const metadata: Metadata = {
   title: 'About JSS Mahavidyapeetha',
@@ -97,10 +97,10 @@ export default function MahavidyapeethaPage() {
           <Reveal delay={120}>
             <div className="mt-12 overflow-hidden rounded-[2rem] border border-sand-200">
               <Image
-                src={media.visionMission}
-                alt="The vision and mission of JSS Mahavidyapeetha"
-                width={1920}
-                height={661}
+                src={photo.mahavidyapeethaBuilding}
+                alt="The JSS Mahavidyapeetha building in Mysuru"
+                width={2400}
+                height={1340}
                 sizes="100vw"
                 className="h-auto w-full object-cover"
               />

@@ -116,6 +116,7 @@ export const photo = {
   /** A-06 / A-07 — JSS Mahavidyapeetha. */
   legacyBanner: photoFile('a-06-legacy-banner.webp'),
   founderPortrait: photoFile('a-07-founder-portrait-hd.webp'),
+  mahavidyapeethaBuilding: photoFile('a-08-mahavidyapeetha-building.webp'),
 
   /** A-10 / A-11 / A-12 — JSS Ayur Pharma. */
   ayurPharmaBanner: photoFile('a-10-ayur-pharma-banner.webp'),
