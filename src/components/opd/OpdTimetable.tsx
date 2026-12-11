@@ -10,12 +10,14 @@ const dayNames: Record<(typeof opdWeekdays)[number], string> = {
   Sat: 'Saturday',
 };
 
-/** Fallback when a roster id is not on the Doctors page: `dr-beena-m-d` → "Dr Beena M D". */
-const nameFromId = (id: string) =>
-  id
-    .split('-')
-    .map((part) => (part.length <= 2 && part !== 'dr' ? part.toUpperCase() : part[0].toUpperCase() + part.slice(1)))
-    .join(' ');
+/** Fallback when a roster id is not on the Doctors page: `dr-preethi-h-m` → "Dr. Preethi H.M.". */
+const nameFromId = (id: string) => {
+  const [, ...parts] = id.split('-');
+  const words = parts.map((part) => part[0].toUpperCase() + part.slice(1));
+  const initials = words.findIndex((word) => word.length === 1);
+  if (initials === -1) return `Dr. ${words.join(' ')}`;
+  return `Dr. ${words.slice(0, initials).join(' ')} ${words.slice(initials).join('.')}.`;
+};
 
 /**
  * Room-wise consultant roster, Monday to Saturday. Names come from the Doctors

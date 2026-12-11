@@ -558,13 +558,12 @@ export type OpdRoom = {
 
 /**
  * Consultant OPD roster, from the hospital's "Consultants and OPD Days" board
- * (jssamch.org/wp-content/uploads/2026/08/consultant-opd-days.jpg).
+ * (updated copy supplied December 2026).
  *
- * Doctors are referenced by id so names always match the Doctors page.
- * Following the hospital's November 2026 replies:
- *   - Drs. Greeshma Menon, Priyadarshini D J, Pooja P K, Visal S Kumar,
- *     Ramachandar and Hemanth Kumar have left and are omitted; their slots
- *     show as empty, and the casualty OPD shows duty doctors instead.
+ * Doctors are referenced by id so names always match the Doctors page. Ids
+ * with no published doctor (Preethi H M, Ramachandar, Hemanth Kumar) still
+ * appear here, with the name built from the id. Dr. Greeshma Menon is left off
+ * the timetable at Sami's request; her board slots (ENT Wed, Eye Sat) are omitted.
  *   - "Dr. Rinchu R C" is Dr. Rinchu R S, "Dr. Sowmya M.N." is Dr. Sowmya M N,
  *     and "Dr. Lakshmi" is Dr. Lakshmi K. Avaradi.
  * Sundays run on rotation.
@@ -591,7 +590,7 @@ export const opdRoster: OpdRoom[] = [
     name: 'Bala Roga (Paediatrics)',
     days: {
       Mon: ['dr-srihari-s'], Tue: ['dr-vaisakh-k'], Wed: ['dr-puja-m-s'],
-      Thu: ['dr-jyothy-k-b'],
+      Thu: ['dr-jyothy-k-b'], Fri: ['dr-visal-s-kumar'], Sat: ['dr-preethi-h-m'],
     },
   },
   {
@@ -607,7 +606,7 @@ export const opdRoster: OpdRoom[] = [
     name: 'Shalakya Tantra (Eye)',
     days: {
       Mon: ['dr-sandhya-rani-d'], Tue: ['dr-sarbeswar-kar'], Wed: ['dr-chaya-c'],
-      Fri: ['dr-gavimath-shivanand'],
+      Thu: ['dr-pooja-p-k'], Fri: ['dr-gavimath-shivanand'], Sat: ['dr-pooja-p-k'],
     },
   },
   {
@@ -647,7 +646,7 @@ export const opdRoster: OpdRoom[] = [
     name: 'Shalya Tantra (Surgery)',
     days: {
       Mon: ['dr-siddayya-aradhyamath'], Tue: ['dr-aiyanna-p-p'], Wed: ['dr-poornima-jalawadi'],
-      Fri: ['dr-poornima-p-k-m'], Sat: ['dr-adithya-j-v'],
+      Thu: ['dr-priyadarshini-d-j'], Fri: ['dr-poornima-p-k-m'], Sat: ['dr-adithya-j-v'],
     },
   },
   {
@@ -673,7 +672,11 @@ export const opdRoster: OpdRoom[] = [
   {
     room: 13,
     name: 'Atyayika / Casualty OPD',
-    note: 'Duty doctors on every day',
+    days: {
+      Mon: ['dr-ramachandar', 'dr-hemanth-kumar'], Tue: ['dr-ramachandar', 'dr-hemanth-kumar'],
+      Wed: ['dr-ramachandar', 'dr-hemanth-kumar'], Thu: ['dr-ramachandar', 'dr-hemanth-kumar'],
+      Fri: ['dr-ramachandar', 'dr-hemanth-kumar'], Sat: ['dr-ramachandar', 'dr-hemanth-kumar'],
+    },
   },
   {
     room: 14,
