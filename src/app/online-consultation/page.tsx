@@ -26,7 +26,7 @@ export default function OnlineConsultationPage() {
         eyebrow="Online Consultation"
         title="Consult our doctors from home"
         crumbs={[{ label: 'Online Consultation' }]}
-        image={photo.consultation}
+        image={photo.onlineConsultationBanner}
         intro="For patients who cannot visit the hospital in person, our doctors are available for online consultation by audio call."
       />
 
