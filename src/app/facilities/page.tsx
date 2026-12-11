@@ -35,7 +35,7 @@ export default function FacilitiesPage() {
         eyebrow="Facilities & Rooms"
         title="Everything you need for a complete, healing stay"
         crumbs={[{ label: 'Facilities & Rooms' }]}
-        image={photo.heroWardRound}
+        image={photo.galleryTwinRoom}
         intro="Every room at JSS Ayurveda Hospital is designed for quiet, comfort and healing — with natural light, fresh air and a view of the green campus around you."
       >
         <ButtonLink href="/contact" variant="secondary" arrow>

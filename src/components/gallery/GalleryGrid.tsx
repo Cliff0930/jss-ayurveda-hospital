@@ -58,7 +58,7 @@ export function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
       </div>
 
       {/* Masonry-style columns keep mixed aspect ratios from cropping awkwardly */}
-      <div className="columns-2 gap-4 md:columns-3 lg:columns-4 [&>*]:mb-4">
+      <div className="columns-2 gap-4 md:columns-3 [&>*]:mb-4">
         {images.map((image, index) => (
           <Reveal key={image.src} delay={Math.min(index, 10) * 40} className="break-inside-avoid">
             <button
@@ -72,7 +72,7 @@ export function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
                 alt={image.alt}
                 width={image.width ?? 1000}
                 height={image.height ?? 750}
-                sizes="(min-width: 1024px) 20rem, (min-width: 768px) 30vw, 45vw"
+                sizes="(min-width: 1280px) 26rem, (min-width: 768px) 32vw, 45vw"
                 className="h-auto w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
               />
               <span
