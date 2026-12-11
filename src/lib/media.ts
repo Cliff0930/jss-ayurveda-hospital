@@ -115,7 +115,7 @@ export const photo = {
 
   /** A-06 / A-07 — JSS Mahavidyapeetha. */
   legacyBanner: photoFile('a-06-legacy-banner.webp'),
-  founders: photoFile('a-07-founders.webp'),
+  founderPortrait: photoFile('a-07-founder-portrait-hd.webp'),
 
   /** A-10 / A-11 / A-12 — JSS Ayur Pharma. */
   ayurPharmaBanner: photoFile('a-10-ayur-pharma-banner.webp'),
@@ -148,6 +148,12 @@ export const photo = {
 
   /** Y-01 — Gallery banner. */
   galleryBanner: photoFile('y-01-gallery-banner.jpg'),
+  galleryWard: photoFile('g-01-general-ward.webp'),
+  galleryHerbalGarden: photoFile('g-02-herbal-garden-entrance.webp'),
+  galleryPrivateRoom: photoFile('g-03-private-room.webp'),
+  galleryTwinRoom: photoFile('g-04-twin-room.webp'),
+  gallerySpaciousRoom: photoFile('g-06-spacious-room.webp'),
+  galleryOperationTheatre: photoFile('g-05-operation-theatre.webp'),
   /** jssamch.org's Ultra Deluxe photo, upscaled ×4 with Real-ESRGAN. */
   roomUltraDeluxe: photoFile('f-01-ultra-deluxe-hd.webp'),
 

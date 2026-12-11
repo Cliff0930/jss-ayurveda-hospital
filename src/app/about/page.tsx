@@ -12,7 +12,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { Orb, Section, SectionHeading } from '@/components/ui/Section';
 import { trustPoints } from '@/content/home';
 import { aboutStory } from '@/content/misc';
-import { media, photo } from '@/lib/media';
+import { photo } from '@/lib/media';
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -131,26 +131,6 @@ export default function AboutPage() {
               <AiImage slot="campus-aerial" className="aspect-2/1 w-full" sizes="100vw" showPrompt={false} />
             </div>
           </Reveal>
-
-          <div className="mt-6 grid gap-5 sm:grid-cols-3">
-            {[
-              { src: media.environment1, alt: 'The green environment of the hospital campus' },
-              { src: media.campusWard, alt: 'A patient ward at JSS Ayurveda Hospital' },
-              { src: media.campusGarden, alt: 'Gardens on the JSS Ayurveda Hospital campus' },
-            ].map((image, index) => (
-              <Reveal key={image.src} delay={index * 90}>
-                <div className="relative aspect-4/3 overflow-hidden rounded-card">
-                  <Image
-                    src={image.src}
-                    alt={image.alt}
-                    fill
-                    sizes="(min-width: 640px) 24rem, 90vw"
-                    className="object-cover transition-transform duration-700 hover:scale-105"
-                  />
-                </div>
-              </Reveal>
-            ))}
-          </div>
 
           <Reveal delay={260}>
             <div className="mt-10 text-center">

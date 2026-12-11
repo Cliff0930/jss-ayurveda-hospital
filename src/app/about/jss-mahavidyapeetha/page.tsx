@@ -32,12 +32,12 @@ export default function MahavidyapeethaPage() {
         <div className="container-page">
           <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
             <Reveal>
-              <div className="relative aspect-4/3 overflow-hidden rounded-[2rem] shadow-lift">
+              <div className="relative mx-auto aspect-4/5 max-w-md overflow-hidden rounded-[2rem] shadow-lift">
                 <Image
-                  src={photo.founders}
-                  alt="The founders of JSS Mahavidyapeetha"
+                  src={photo.founderPortrait}
+                  alt="His Holiness Jagadguru Dr. Sri Shivarathri Rajendra Mahaswamiji, founder of JSS Mahavidyapeetha"
                   fill
-                  sizes="(min-width: 1024px) 32rem, 90vw"
+                  sizes="(min-width: 1024px) 28rem, 90vw"
                   className="object-cover"
                 />
               </div>
