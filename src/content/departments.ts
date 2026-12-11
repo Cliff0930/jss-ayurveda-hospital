@@ -384,8 +384,8 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   shalyatantra: {
     formalName: 'Department of Shalyatantra',
     headline: 'Ayurvedic surgery and para-surgery, with a modern OT',
-    image: archive.wardRound,
-    imageAlt: 'Shalyatantra consultants on a ward round',
+    image: photo.shalyaConsultation,
+    imageAlt: "A Shalyatantra consultant taking an elderly patient's history in the OPD",
     intro: [
       'Shalyatantra is a well-established surgical department offering comprehensive Ayurvedic surgical care integrated with contemporary surgical principles. It runs dedicated in-patient and out-patient units, supported by a fully equipped Major Operation Theatre where a wide range of major and minor procedures are performed routinely.',
       'The department has extensive expertise in anorectal disorders through Ksharasutra therapy and other classical para-surgical procedures. Major surgery — haemorrhoidectomy, hernia repair, amputations, disarticulations, excisions, fasciotomies and wound debridement — is regularly undertaken, and chronic and complex wounds are managed with Maggot Debridement Therapy as part of routine practice.',
