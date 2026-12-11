@@ -110,6 +110,7 @@ export const photo = {
   /** A-01 / A-02 / A-03 — About Us. */
   aboutBanner: photoFile('a-01-about-banner.webp'),
   campusPortrait: photoFile('a-02-campus-portrait.webp'),
+  hospitalEntrance: photoFile('a-02-hospital-entrance-graded.webp'),
   campusAerial: photoFile('a-03-campus-aerial.webp'),
 
   /** A-06 / A-07 — JSS Mahavidyapeetha. */

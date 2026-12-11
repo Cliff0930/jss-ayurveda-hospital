@@ -73,18 +73,12 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="relative aspect-4/5 overflow-hidden rounded-[2rem] shadow-lift">
                   <Image
-                    src={photo.campusPortrait}
-                    alt="Medicinal plants growing in the herbal garden on the JSS Ayurveda Hospital campus"
+                    src={photo.hospitalEntrance}
+                    alt="The main entrance portico of JSS Ayurveda Hospital, Mysuru"
                     fill
                     sizes="(min-width: 1024px) 32rem, 90vw"
                     className="object-cover"
                   />
-                </div>
-
-                <div className="absolute -bottom-6 -left-4 hidden w-56 rounded-2xl bg-jade-900 p-6 text-sand-50 shadow-lift sm:block">
-                  <Icon.leaf className="h-7 w-7 text-turmeric-400" aria-hidden />
-                  <p className="mt-3 font-display text-3xl">15</p>
-                  <p className="text-[0.8125rem] text-sand-300">acre campus at the Chamundi foothills</p>
                 </div>
               </div>
             </Reveal>
