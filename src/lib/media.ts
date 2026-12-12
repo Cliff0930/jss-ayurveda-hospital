@@ -123,7 +123,7 @@ export const photo = {
   kaumarabhrityaConsultation: photoFile('d-11-kaumarabhritya-consultation.webp'),
 
   /** A-10 / A-11 / A-12 — JSS Ayur Pharma. */
-  ayurPharmaBanner: photoFile('a-10-ayur-pharma-banner.webp'),
+  ayurPharmaBanner: photoFile('a-10-ayur-pharma-herbs.webp'),
   pharmacyUnit: photoFile('a-11-pharmacy-counter-cropped.webp'),
   ingredients1: photoFile('a-12-ingredients-1.webp'),
   ingredients2: photoFile('a-12-ingredients-2.webp'),

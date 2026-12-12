@@ -25,6 +25,7 @@ export default function AyurPharmaPage() {
         title={ayurPharma.title}
         crumbs={[{ label: 'About', href: '/about' }, { label: 'JSS Ayur Pharma' }]}
         image={photo.ayurPharmaBanner}
+        imagePosition="85% center"
         intro={ayurPharma.intro}
       >
         <ButtonLink href="/products" variant="secondary" arrow>
