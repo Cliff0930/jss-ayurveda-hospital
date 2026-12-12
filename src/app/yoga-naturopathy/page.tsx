@@ -15,12 +15,13 @@ import { getDoctors } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Yoga & Naturopathy',
   description:
-    'Yoga and naturopathy at JSS Ayurveda Hospital, Mysuru — daily guided yoga open to the public, pranayama, meditation, individual yoga therapy, mud therapy and acupuncture alongside Ayurvedic treatment.',
+    'Yoga and naturopathy at JSS Ayurveda Hospital, Mysuru — daily yoga open to the public, pranayama, yogic kriya, hydrotherapy, mud and fasting therapy, naturopathic diet and acupuncture.',
 };
 
 const YOGA_DEPARTMENT = 'yoga';
 
 export default async function YogaNaturopathyPage() {
+  const { about, naturopathy, practices, diet, acupuncture } = yogaNaturopathy;
   const { doctors } = await getDoctors();
   const team = doctors.filter((doctor) => doctor.departments.some((d) => d.slug === YOGA_DEPARTMENT));
 
@@ -37,6 +38,28 @@ export default async function YogaNaturopathyPage() {
           Ask about yoga sessions
         </ButtonLink>
       </PageHero>
+
+      {/* About */}
+      <Section tone="white" compact>
+        <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <SectionHeading eyebrow="About the department" title={about.title} />
+          <div className="space-y-5">
+            {about.paragraphs.map((paragraph, index) => (
+              <Reveal key={paragraph} delay={index * 80}>
+                <p
+                  className={
+                    index === 0
+                      ? 'font-display text-[clamp(1.125rem,1rem+0.5vw,1.375rem)] leading-relaxed text-jade-900'
+                      : 'text-[1rem] leading-[1.8] text-ink-500'
+                  }
+                >
+                  {paragraph}
+                </p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </Section>
 
       {/* Daily rhythm */}
       <Section tone="cream">
@@ -109,6 +132,158 @@ export default async function YogaNaturopathyPage() {
               );
             })}
           </div>
+        </div>
+      </Section>
+
+      {/* Naturopathy */}
+      <Section tone="sand" id="naturopathy">
+        <div className="container-page">
+          <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <SectionHeading eyebrow="Naturopathy" title="Healing with and through nature" />
+            <div className="space-y-5">
+              {naturopathy.intro.map((paragraph) => (
+                <p key={paragraph} className="text-[1rem] leading-[1.8] text-ink-500">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          </div>
+
+          <ul className="mt-12 grid gap-5 sm:grid-cols-2">
+            {naturopathy.therapies.map((therapy, index) => {
+              const Glyph = Icon[therapy.icon];
+              return (
+                <Reveal as="li" key={therapy.title} delay={(index % 2) * 80}>
+                  <div className="h-full rounded-card border border-sand-200 bg-white p-7 md:p-8">
+                    <div className="flex items-center gap-4">
+                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-jade-50 text-jade-700">
+                        <Glyph className="h-6 w-6" aria-hidden />
+                      </span>
+                      <h3 className="text-[1.1875rem] leading-snug">{therapy.title}</h3>
+                    </div>
+                    <p className="mt-4 text-[0.9375rem] leading-relaxed text-ink-500">{therapy.body}</p>
+                    <ul className="mt-5 flex flex-wrap gap-2">
+                      {therapy.items.map((item) => (
+                        <li
+                          key={item}
+                          className="rounded-full border border-sand-200 bg-sand-50 px-3.5 py-1.5 text-[0.8125rem] leading-snug text-ink-700"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              );
+            })}
+          </ul>
+        </div>
+      </Section>
+
+      {/* Yoga practices */}
+      <Section tone="white" id="yoga">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow="Yoga therapy"
+            title="Professional yoga treatment in Mysuru"
+            intro="Good health is body and mind working in harmony. Our teachers use yoga as a therapeutic tool within your treatment, through four kinds of practice."
+          />
+          <ul className="mt-12 grid gap-x-14 lg:grid-cols-2">
+            {practices.map((practice, index) => (
+              <Reveal as="li" key={practice.title} delay={(index % 2) * 90}>
+                <div className="border-t border-sand-200 py-8">
+                  <h3 className="text-[1.375rem] leading-snug">{practice.title}</h3>
+                  <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-500">{practice.body}</p>
+                  <ul className="mt-5 space-y-2.5">
+                    {practice.points.map((point) => (
+                      <li key={point} className="flex gap-3 text-[0.9375rem] leading-relaxed text-ink-700">
+                        <Icon.check aria-hidden className="mt-1 h-4 w-4 shrink-0 text-jade-600" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            ))}
+          </ul>
+        </div>
+      </Section>
+
+      {/* Diet */}
+      <Section tone="cream" id="diet">
+        <div className="container-page">
+          <SectionHeading eyebrow="Diet" title="Food that helps the body heal" intro={diet.intro} />
+          <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h3 className="text-[1.1875rem]">What we aim for</h3>
+              <ul className="mt-5 space-y-3">
+                {diet.principles.map((principle) => (
+                  <li key={principle} className="flex gap-3 text-[0.9375rem] leading-relaxed text-ink-700">
+                    <Icon.check aria-hidden className="mt-1 h-4 w-4 shrink-0 text-jade-600" />
+                    {principle}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="text-[1.1875rem]">Typical naturopathic foods</h3>
+              <ul className="mt-5 flex flex-wrap gap-2">
+                {diet.foods.map((food) => (
+                  <li
+                    key={food}
+                    className="rounded-full border border-sand-200 bg-white px-4 py-2 text-[0.875rem] leading-snug text-ink-700"
+                  >
+                    {food}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <Reveal>
+            <blockquote className="mx-auto mt-14 max-w-3xl text-center font-display text-[clamp(1.25rem,1rem+1vw,1.75rem)] italic leading-snug text-jade-900">
+              “{diet.quote}”
+            </blockquote>
+          </Reveal>
+        </div>
+      </Section>
+
+      {/* Acupuncture */}
+      <Section tone="jade-deep" id="acupuncture">
+        <div className="container-page">
+          <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <SectionHeading eyebrow="Acupuncture" title="Fine needles, precise points" tone="light" />
+            <div className="space-y-5">
+              {acupuncture.intro.map((paragraph) => (
+                <p key={paragraph} className="text-[1rem] leading-[1.8] text-sand-300">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          </div>
+
+          <h3 className="mt-14 text-[1.375rem] text-sand-50">Where acupuncture may help</h3>
+          <p className="mt-2.5 max-w-2xl text-[0.9375rem] leading-relaxed text-sand-300">
+            Our doctors will advise whether it suits you, alongside your regular treatment.
+          </p>
+          <ul className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+            {acupuncture.conditions.map((group, index) => (
+              <Reveal as="li" key={group.title} delay={(index % 3) * 80}>
+                <div className="h-full rounded-[1.75rem] border border-sand-50/10 bg-jade-900/60 p-7">
+                  <h4 className="text-[1.0625rem] text-sand-50">{group.title}</h4>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {group.items.map((item) => (
+                      <li
+                        key={item}
+                        className="rounded-full border border-sand-50/15 px-3.5 py-1.5 text-[0.8125rem] text-sand-100"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            ))}
+          </ul>
         </div>
       </Section>
 

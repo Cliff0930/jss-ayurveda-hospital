@@ -243,6 +243,97 @@ export const yogaNaturopathy = {
       icon: 'pulse' as IconName,
     },
   ],
+  about: {
+    title: 'Swasthavritta and Yoga',
+    paragraphs: [
+      'The first aim of Ayurveda is to protect the health of the healthy and to prevent disease.',
+      'Ayurveda sees good health as the foundation for the four goals of life: right conduct (Dharma), prosperity (Artha), fulfilment (Kama) and liberation (Moksha). Swasthavritta sets out the daily rules and routines that maintain it, and corresponds to preventive and community medicine today.',
+      'Yoga, naturopathy, diet and acupuncture put those principles into practice, as care in their own right and alongside your Ayurvedic treatment.',
+    ],
+  },
+  naturopathy: {
+    intro: [
+      'Naturopathy works with nature, and with the body’s own ability to heal. It looks at the person as a whole and aims to address the root cause of an illness, not only its symptoms.',
+      'Your first consultation covers your lifestyle, medical history and emotional state, along with a physical examination. If you already take medicines, tell the doctor, so that your care is planned around them. Counselling on diet, lifestyle and stress helps you understand what lies behind the illness.',
+    ],
+    therapies: [
+      { title: 'Hydrotherapy', body: 'The healing potential of water, used in different forms.', items: ['Immersion bath', 'Spinal bath', 'Hip bath', 'Arm and foot bath', 'Steam bath'], icon: 'drop' as IconName },
+      { title: 'Mud therapy', body: 'Mud, one of the five elements of nature, applied to the body.', items: ['Full-body mud bath', 'Mud packs', 'Fomentations'], icon: 'leaf' as IconName },
+      { title: 'Manual therapy', body: 'Hands-on therapies that support better blood circulation.', items: ['Oil massage', 'Salt glow massage'], icon: 'heart' as IconName },
+      { title: 'Fasting therapy', body: 'Therapeutic fasting that rests the digestive system, planned to suit your condition.', items: ['Specific juices', 'Vegetable soups'], icon: 'clock' as IconName },
+    ],
+  },
+  practices: [
+    {
+      title: 'Yogic Kriya',
+      body: 'Cleansing practices that act mainly on the respiratory and digestive systems.',
+      points: [
+        'Neti (Jala Neti and rubber Neti) clears mucus from the nasal passage so that air flows freely',
+        'Vaman Dhauti cleanses the upper digestive tract',
+        'Laghu Shankha Prakshalana cleanses the digestive tract and colon',
+      ],
+    },
+    {
+      title: 'Yogasana',
+      body: 'Postures that build strength, awareness and stability in body and mind, including asanas chosen for specific conditions.',
+      points: [
+        'Stretches and strengthens the major muscle groups and improves flexibility',
+        'Supports blood circulation, metabolism and the working of the internal organs',
+        'Encourages good posture and spinal alignment',
+        'Relaxes the nervous system and brings calm',
+      ],
+    },
+    {
+      title: 'Pranayama',
+      body: 'Conscious control of the breath, taught correctly so that it becomes a lasting habit.',
+      points: [
+        'Helps shift the nervous system from fight-or-flight to a calmer state',
+        'Supports the breathing capacity of the lungs',
+        'Supports heart health and healthy blood pressure',
+        'Brings mental clarity, inner peace and balance',
+      ],
+    },
+    {
+      title: 'Relaxation',
+      body: 'Yoga Nidra, a guided deep relaxation technique.',
+      points: ['A helpful tool for coping with day-to-day stress', 'Learn it here and continue the practice at home'],
+    },
+  ],
+  diet: {
+    intro:
+      'Our kitchen is geared for nutritional therapy in keeping with naturopathy. The right food, prepared the right way, helps the body in its natural ability to heal.',
+    principles: [
+      'Food as close to its natural state as possible',
+      'Food free of chemical additives and preservatives',
+      'Fresh, whole and organic where possible',
+      'Cooking methods that keep nutrients at their highest',
+    ],
+    foods: [
+      'Fresh raw vegetables and seasonal fruits',
+      'Steamed and cooked vegetables',
+      'Fresh herbs and spices',
+      'Whole grains',
+      'Legumes and pulses',
+      'Milk, curd and buttermilk',
+      'Water, herbal teas and fresh juices',
+    ],
+    quote: 'When diet is wrong, medicine is of no use. When diet is correct, medicine is of no need.',
+  },
+  acupuncture: {
+    intro: [
+      'Acupuncture is a key component of Traditional Chinese Medicine. Very fine needles are inserted through the skin at specific points on the body.',
+      'In the traditional view, illness arises when the flow of energy, known as Qi (Chi), is blocked or out of balance along channels called meridians. Acupuncture aims to clear the blockage and restore the flow.',
+      'In modern terms, the needles are thought to stimulate sensory nerves and prompt the release of endorphins, the body’s natural pain-relieving hormones.',
+    ],
+    conditions: [
+      { title: 'Pain, joints & muscles', items: ['Arthritis', 'Back pain', 'Neck pain', 'Muscle sprain', 'Fibromyalgia', 'Sciatica', 'Headaches', 'Migraine'] },
+      { title: 'Respiratory & ENT', items: ['Asthma', 'Bronchitis', 'Common cold', 'Sinusitis', 'Tonsillitis', 'Allergies', 'Tinnitus', 'Vertigo', 'Throat congestion'] },
+      { title: 'Digestive', items: ['Abdominal pain', 'Constipation', 'Indigestion', 'Irritable bowel syndrome', 'Acidity', 'Gastritis'] },
+      { title: 'Women’s health', items: ['PCOS / PCOD', 'Dysmenorrhoea', 'Irregular periods', 'Premenstrual symptoms', 'Menopausal symptoms'] },
+      { title: 'Mind & sleep', items: ['Stress', 'Anxiety', 'Depression', 'Nervousness', 'Insomnia'] },
+      { title: 'General', items: ['Hypertension', 'Hypothyroidism', 'Chronic fatigue', 'Urinary incontinence'] },
+    ],
+  },
 } as const;
 
 /** Online consultation booking process and fee, as supplied by the hospital. */
