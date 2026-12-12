@@ -60,6 +60,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
         title={detail.headline}
         crumbs={[{ label: 'OPD & Departments', href: '/opd' }, { label: department.name }]}
         image={detail.image}
+        imagePosition={detail.imagePosition}
         intro={`${department.name} · ${department.english}`}
       >
         <div className="flex flex-wrap gap-3">

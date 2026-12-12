@@ -31,6 +31,7 @@ export type DepartmentDetail = {
   headline: string;
   image?: string;
   imageAlt?: string;
+  imagePosition?: string;
   intro: string[];
   groupsEyebrow: string;
   groupsTitle: string;
@@ -469,8 +470,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   kaumarabhritya: {
     formalName: 'Department of PG Studies in Kaumarabhritya (Bala Roga)',
     headline: 'Comprehensive Ayurvedic healthcare for children',
-    image: photo.unitNewbornCare,
-    imageAlt: 'The newborn care unit at JSS Ayurveda Hospital',
+    image: photo.kaumarabhrityaConsultation,
+    imageAlt: 'A consultant with a patient and her attendant in the OPD',
+    imagePosition: '69% 25%',
     intro: [
       'Kaumarabhritya is the Ayurvedic speciality dedicated to child health, providing preventive, promotive and curative care for infants, children and adolescents.',
       'The department combines classical Ayurvedic principles with evidence-based paediatric assessment and diagnostics, with particular emphasis on nutrition, immunity, growth and development, neurodevelopmental disorders and childhood illness.',

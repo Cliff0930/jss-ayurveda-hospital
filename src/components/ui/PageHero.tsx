@@ -23,6 +23,7 @@ export function PageHero({
   intro,
   crumbs = [],
   image,
+  imagePosition,
   imageSlot,
   align = 'left',
   children,
@@ -32,6 +33,7 @@ export function PageHero({
   intro?: ReactNode;
   crumbs?: Crumb[];
   image?: string;
+  imagePosition?: string;
   imageSlot?: string;
   align?: 'left' | 'center';
   children?: ReactNode;
@@ -41,7 +43,7 @@ export function PageHero({
       {/* Background layer */}
       <div aria-hidden className="absolute inset-0 -z-20">
         {image ? (
-          <Image src={image} alt="" fill priority sizes="100vw" quality={90} className="object-cover" />
+          <Image src={image} alt="" fill priority sizes="100vw" quality={90} className="object-cover" style={{ objectPosition: imagePosition }} />
         ) : imageSlot ? (
           <AiImage slot={imageSlot} className="h-full w-full" showPrompt={false} priority />
         ) : null}

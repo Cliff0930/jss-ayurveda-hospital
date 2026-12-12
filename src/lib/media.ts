@@ -119,6 +119,7 @@ export const photo = {
   founderPortrait: photoFile('a-07-founder-portrait-hd.webp'),
   mahavidyapeethaBuilding: photoFile('a-08-mahavidyapeetha-building.webp'),
   shalyaConsultation: photoFile('d-10-shalya-consultation.webp'),
+  kaumarabhrityaConsultation: photoFile('d-11-kaumarabhritya-consultation.webp'),
 
   /** A-10 / A-11 / A-12 — JSS Ayur Pharma. */
   ayurPharmaBanner: photoFile('a-10-ayur-pharma-banner.webp'),
