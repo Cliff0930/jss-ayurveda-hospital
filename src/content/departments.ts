@@ -163,8 +163,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   shalakyatantra: {
     formalName: 'Department of PG Studies in Shalakya Tantra',
     headline: 'Ayurvedic care for the eye, ear, nose, throat and mouth',
-    image: photo.heroEyeClinic,
-    imageAlt: 'An eye examination in the Shalakya Tantra clinic',
+    image: photo.shalakyaEyeExamination,
+    imageAlt: 'A doctor examining a patient’s eye with an ophthalmoscope',
+    imagePosition: '72% 20%',
     intro: [
       'Shalakya Tantra provides preventive, promotive and curative care for diseases of the eyes, ears, nose, throat, oral cavity and related structures of the head and neck.',
       'The department combines classical Ayurvedic principles with appropriate modern clinical examination and diagnostics, for accurate assessment and individualised care — with particular emphasis on eye disorders and visual health, ear and hearing problems, nasal and sinus disorders, throat diseases and oral healthcare.',
