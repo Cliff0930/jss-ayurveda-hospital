@@ -5,6 +5,7 @@ import { CtaBand } from '@/components/shared/CtaBand';
 import { PageHero } from '@/components/ui/PageHero';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
+import { photo } from '@/lib/media';
 import { formatDate } from '@/lib/utils';
 import { getStaff } from '@/lib/wp/queries';
 
@@ -24,7 +25,8 @@ export default async function StaffPage() {
         eyebrow="Transparency"
         title="Our Staff"
         crumbs={[{ label: 'Our Staff' }]}
-        imageSlot="transparency-band"
+        image={photo.staffCorridor}
+        imagePosition="89% center"
         intro="Every person who makes JSS Ayurveda Hospital work — from our Medical Superintendent to our therapists, nurses, pharmacists and support staff. Published in full, and kept current."
       />
 

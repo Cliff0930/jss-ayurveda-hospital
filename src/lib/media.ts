@@ -170,6 +170,9 @@ export const photo = {
   programVasanthaVamana: photoFile('w-06-vasantha-vamana.webp'),
   programMigraineRelief: photoFile('w-07-migraine-relief.webp'),
 
+  /** Staff page hero — AI-generated; shown from behind so nobody is mistaken for real staff. */
+  staffCorridor: photoFile('d-08-staff-corridor-v2.webp'),
+
   /** T-01 / T-04 — Treatments. */
   treatmentsBanner: photoFile('t-01-treatments-banner.webp'),
   panchakarmaBand: photoFile('t-04-panchakarma-band.webp'),
