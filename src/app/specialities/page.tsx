@@ -53,7 +53,8 @@ export default function SpecialitiesPage() {
                         src={clinic.image}
                         alt=""
                         fill
-                        sizes="(min-width: 1024px) 22rem, (min-width: 640px) 45vw, 90vw"
+                        sizes="(min-width: 1024px) 25rem, (min-width: 640px) 47vw, 92vw"
+                        quality={90}
                         className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
                       />
                       <div
@@ -146,7 +147,8 @@ export default function SpecialitiesPage() {
                       src={clinic.image}
                       alt=""
                       fill
-                      sizes="(min-width: 1024px) 34rem, 90vw"
+                      sizes="(min-width: 1024px) 41rem, 102vw"
+                      quality={90}
                       className="object-cover"
                     />
                     <div
