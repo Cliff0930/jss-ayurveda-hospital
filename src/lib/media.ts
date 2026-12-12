@@ -96,6 +96,7 @@ export const photo = {
   heroWardRound: photoFile('h-01-4-ward-round.webp'),
   // Mirrored (Nov 2026) so the therapist and patient sit on the right, clear of banner text.
   heroAbhyanga: photoFile('h-01-5-abhyanga-clean.webp'),
+  heroAbhyangaDroni: photoFile('h-01-8-abhyanga-droni.webp'),
   heroEyeClinic: photoFile('h-01-6-eye-clinic.webp'),
   heroShirodhara: photoFile('h-01-7-shirodhara.webp'),
 
@@ -145,6 +146,20 @@ export const photo = {
 
   /** S-01 — Speciality Clinics (also the Our Doctors banner). */
   specialitiesBanner: photoFile('s-01-specialities-banner.webp'),
+
+  /** S-02 to S-13 — one per speciality clinic, AI-generated (Dec 2026). */
+  clinicParkinsons: photoFile('s-02-parkinsons.webp'),
+  clinicCancerSupportive: photoFile('s-03-cancer-supportive.webp'),
+  clinicHeadacheMigraine: photoFile('s-04-headache-migraine.webp'),
+  clinicLiver: photoFile('s-05-liver.webp'),
+  clinicMaleInfertility: photoFile('s-06-male-infertility.webp'),
+  clinicFemaleInfertility: photoFile('s-07-female-infertility.webp'),
+  clinicPrakruthiWellness: photoFile('s-08-prakruthi-wellness.webp'),
+  clinicPilesFistula: photoFile('s-09-piles-fistula.webp'),
+  clinicArthritis: photoFile('s-10-arthritis.webp'),
+  clinicManasaRoga: photoFile('s-11-manasa-roga.webp'),
+  clinicNeuro: photoFile('s-12-neuro.webp'),
+  clinicMaggotDebridement: photoFile('s-13-maggot-debridement.webp'),
 
   /** T-01 / T-04 — Treatments. */
   treatmentsBanner: photoFile('t-01-treatments-banner.webp'),

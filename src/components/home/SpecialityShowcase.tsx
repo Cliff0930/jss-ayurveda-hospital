@@ -35,7 +35,7 @@ export function SpecialityShowcase() {
                   href={`/specialities#${clinic.slug}`}
                   className="group relative flex h-full flex-col overflow-hidden rounded-card border border-sand-200 bg-white transition-all duration-400 hover:-translate-y-1.5 hover:border-jade-200 hover:shadow-lift"
                 >
-                  <div className="relative aspect-16/10 overflow-hidden">
+                  <div className="relative aspect-3/2 overflow-hidden">
                     <Image
                       src={clinic.image}
                       alt=""

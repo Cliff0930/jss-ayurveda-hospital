@@ -98,6 +98,7 @@ export function Hero() {
                   'object-cover',
                   slideIndex === index && !reducedMotion && 'animate-kenburns',
                 )}
+                style={{ objectPosition: 'position' in slide ? slide.position : undefined }}
               />
             ) : null}
           </div>

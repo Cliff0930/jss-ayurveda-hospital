@@ -48,7 +48,7 @@ export default function SpecialitiesPage() {
               return (
                 <Reveal key={clinic.slug} delay={(index % 3) * 80}>
                   <article className="group flex h-full flex-col overflow-hidden rounded-card border border-sand-200 bg-white transition-all duration-400 hover:-translate-y-1.5 hover:border-jade-200 hover:shadow-lift">
-                    <div className="relative aspect-16/9 overflow-hidden">
+                    <div className="relative aspect-3/2 overflow-hidden">
                       <Image
                         src={clinic.image}
                         alt=""
@@ -58,7 +58,7 @@ export default function SpecialitiesPage() {
                       />
                       <div
                         aria-hidden
-                        className="absolute inset-0 bg-gradient-to-t from-jade-950/70 to-transparent"
+                        className="absolute inset-0 bg-gradient-to-t from-jade-950/25 to-transparent"
                       />
                       <span className="absolute left-4 top-4 grid h-10 w-10 place-items-center rounded-xl bg-sand-50/95 text-jade-800 backdrop-blur">
                         <Glyph className="h-5 w-5" aria-hidden />

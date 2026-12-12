@@ -1,5 +1,5 @@
 import type { IconName } from '@/components/ui/Icons';
-import { media, photo } from '@/lib/media';
+import { photo } from '@/lib/media';
 
 /** OPD departments, transcribed from the WordPress OPD page. */
 export const departments = [
@@ -173,7 +173,7 @@ export const specialities: Speciality[] = [
     summary:
       "Panchakarma and Rasayana-based approach to support neurological function, reduce tremors, improve mobility and enhance quality of life for Parkinson's patients.",
     icon: 'brain' as IconName,
-    image: media.neckTreatment,
+    image: photo.clinicParkinsons,
     treated: { count: '1,000+', label: 'patients recovered' },
     heading: 'Nourishing the Nervous System — Naturally',
     detail: [
@@ -188,7 +188,7 @@ export const specialities: Speciality[] = [
     summary:
       'Holistic Ayurvedic support alongside conventional cancer treatment — improving immunity, minimising side effects of chemo/radiation and enhancing patient quality of life.',
     icon: 'shield' as IconName,
-    image: media.herbs,
+    image: photo.clinicCancerSupportive,
     treated: { count: '700+', label: 'patients recovered' },
     heading: 'Ayurvedic Support Alongside Your Cancer Treatment',
     detail: [
@@ -203,7 +203,7 @@ export const specialities: Speciality[] = [
     summary:
       'Targeted Shirodhara, Nasya and Talam therapies to identify and correct the root cause of chronic headaches and migraines — providing lasting relief rather than temporary suppression.',
     icon: 'head' as IconName,
-    image: media.shirodharaVessel,
+    image: photo.clinicHeadacheMigraine,
     treated: {
       count: '7,400+',
       label: 'patients recovered',
@@ -221,7 +221,7 @@ export const specialities: Speciality[] = [
     summary:
       'Classical Ayurvedic hepatology — Virechana and specialised herbal formulations to cleanse, restore and protect liver function for hepatitis, fatty liver, jaundice and cirrhosis support.',
     icon: 'liver' as IconName,
-    image: media.turmericWide,
+    image: photo.clinicLiver,
     treated: { count: '10,000+', label: 'patients recovered' },
   },
   {
@@ -230,7 +230,7 @@ export const specialities: Speciality[] = [
     summary:
       'Confidential, personalised care for male-factor infertility — improving sperm health, hormonal balance and vitality through classical Vajikarana and Rasayana therapies.',
     icon: 'dna' as IconName,
-    image: media.goldenMilk,
+    image: photo.clinicMaleInfertility,
     heading: 'Restoring Male Fertility — Naturally',
     detail: [
       'Male-factor infertility contributes to nearly half of all infertility cases — low sperm count, poor motility, hormonal imbalance, stress and lifestyle factors are the most common causes. At JSS Ayurveda Hospital, treatment is rooted in Vajikarana — the classical Ayurvedic science of reproductive health.',
@@ -244,7 +244,7 @@ export const specialities: Speciality[] = [
     summary:
       'A gentle, personalised path to natural conception — addressing hormonal imbalance, uterine health and reproductive wellness. We have helped many women conceive naturally after failed conventional treatments.',
     icon: 'baby' as IconName,
-    image: photo.faceMassage,
+    image: photo.clinicFemaleInfertility,
     treated: { count: '1 Lakh+', label: 'patients recovered' },
     heading: 'A Natural, Compassionate Path to Conception',
     detail: [
@@ -260,7 +260,7 @@ export const specialities: Speciality[] = [
       'Know your body type and prevent disease before it starts. Personalised wellness programs based on your unique Prakruti constitution — covering diet, daily routine, yoga and seasonal practices.',
     // Prakruti is the balance of the three doshas.
     icon: 'scale' as IconName,
-    image: media.spices,
+    image: photo.clinicPrakruthiWellness,
     treated: { count: '1 Lakh+', label: 'patients recovered' },
   },
   {
@@ -270,7 +270,7 @@ export const specialities: Speciality[] = [
     summary:
       'Minimally invasive Ayurvedic para-surgical procedures for piles, fissure and fistula — including the classical Kshara Sutra technique, proven safe and effective with a fast recovery time.',
     icon: 'scalpel' as IconName,
-    image: media.oilsAlt,
+    image: photo.clinicPilesFistula,
     treated: { count: '4,000+', label: 'patients recovered' },
   },
   {
@@ -279,7 +279,7 @@ export const specialities: Speciality[] = [
     summary:
       'Panchakarma therapies, herbal medicines and dietary guidance to relieve joint pain, reduce inflammation and restore function for Osteoarthritis, Rheumatoid Arthritis and other inflammatory joint conditions.',
     icon: 'bone' as IconName,
-    image: media.herbalCompress,
+    image: photo.clinicArthritis,
     treated: { count: '2.5 Lakhs+', label: 'patients recovered' },
     heading: 'Relief, Restoration and Renewed Movement',
     detail: [
@@ -294,7 +294,7 @@ export const specialities: Speciality[] = [
     // OPD roster: "Kayachikitsa 2 (Skin & Manasa Roga)", room 6.
     department: 'Department of Kayachikitsa',
     icon: 'lotus' as IconName,
-    image: media.shirodhara,
+    image: photo.clinicManasaRoga,
   },
   {
     slug: 'neuro',
@@ -304,7 +304,7 @@ export const specialities: Speciality[] = [
     summary:
       'Integrated Ayurvedic management and rehabilitation for stroke, paraparesis, IVDP with radiculopathy, motor neuron disease, multiple sclerosis, GBS and other neurological conditions.',
     icon: 'brain' as IconName,
-    image: media.backMassage,
+    image: photo.clinicNeuro,
     heading: 'Integrated Rehabilitation for Neurological Conditions',
     detail: [
       "The Department of Panchakarma's Neuro Speciality Clinic provides comprehensive, integrated Ayurvedic management for a wide range of neurological conditions — stroke, quadriparesis, paraparesis, post-laminectomy cases with neurological deficits, cervical and lumbar IVDP with radiculopathy, sensory neuropathy, motor neuron disease (MND), Parkinson's disease, hypoxic encephalopathy, multiple sclerosis, Guillain–Barré syndrome (GBS) and more.",
@@ -318,7 +318,7 @@ export const specialities: Speciality[] = [
     summary:
       'A safe, natural way to clean chronic and non-healing wounds — diabetic foot ulcers, pressure sores and other wounds where routine wound care has not been enough.',
     icon: 'leaf' as IconName,
-    image: media.greenery,
+    image: photo.clinicMaggotDebridement,
     heading: 'Helping Non-Healing Wounds Heal',
     detail: [
       'Maggot Debridement Therapy (MDT) is a safe and natural method for cleaning difficult or non-healing wounds. Specially grown, medically sterilised maggots are placed on the wound, where they remove dead or infected tissue while leaving healthy tissue largely untouched.',

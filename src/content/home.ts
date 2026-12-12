@@ -39,9 +39,10 @@ export const heroSlides = [
     caption: 'NABH-accredited infrastructure across the hospital',
   },
   {
-    image: photo.heroAbhyanga,
+    image: photo.heroAbhyangaDroni,
+    position: '82% center',
     title: 'Abhyanga, performed the classical way',
-    caption: 'Trained therapists working on a traditional wooden Droni',
+    caption: 'Warm herbal oil massage on a traditional wooden Droni',
   },
   {
     image: photo.heroShirodhara,
