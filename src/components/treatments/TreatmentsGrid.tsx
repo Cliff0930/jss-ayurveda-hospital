@@ -46,7 +46,7 @@ export function TreatmentsGrid() {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search a therapy or a condition — e.g. “Shirodhara” or “insomnia”…"
-            className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 outline-none transition placeholder:text-sand-500 focus:border-jade-300"
+            className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 transition placeholder:text-sand-500 focus:border-jade-300"
           />
         </label>
 

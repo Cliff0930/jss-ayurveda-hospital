@@ -180,9 +180,10 @@ export function Footer() {
             <Link href="/terms-of-use" className="inline-block py-1 transition hover:text-sand-100">
               Terms of Use
             </Link>
-            <Link href="/sitemap.xml" className="inline-block py-1 transition hover:text-sand-100">
+            {/* Plain anchor: next/link would prefetch this XML file as a page and log a 404. */}
+            <a href="/sitemap.xml" className="inline-block py-1 transition hover:text-sand-100">
               Sitemap
-            </Link>
+            </a>
           </div>
         </div>
       </div>

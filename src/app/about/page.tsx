@@ -17,7 +17,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'JSS Ayurveda Hospital, Mysuru — started in 1992, 25 lakh+ patients treated, NABH accredited, set on a 15-acre campus at the foothills of the Chamundi Hills with over 300 species of medicinal herbs and 26 therapy rooms.',
+    'JSS Ayurveda Hospital, Mysuru: NABH accredited, started in 1992, 25 lakh+ patients treated, on a 15-acre campus at the foothills of the Chamundi Hills.',
 };
 
 export default function AboutPage() {

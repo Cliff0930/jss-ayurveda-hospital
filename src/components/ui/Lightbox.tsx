@@ -2,7 +2,9 @@
 
 import Image from 'next/image';
 import { useCallback, useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 
+import { useDialogFocus } from '@/lib/use-dialog-focus';
 import { cn } from '@/lib/utils';
 
 import { Icon } from './Icons';
@@ -13,8 +15,7 @@ export type LightboxImage = { src: string; alt: string; caption?: string };
  * Accessible image lightbox with keyboard navigation.
  *
  * Rendered as a fixed overlay rather than a <dialog> so the backdrop blur and
- * transitions work consistently across browsers. Focus is trapped by rendering
- * the close button first and returning focus on unmount.
+ * transitions work consistently across browsers.
  */
 export function Lightbox({
   images,
@@ -28,6 +29,7 @@ export function Lightbox({
   onNavigate: (next: number) => void;
 }) {
   const isOpen = index !== null;
+  const dialogRef = useDialogFocus<HTMLDivElement>(isOpen);
 
   const go = useCallback(
     (delta: number) => {
@@ -40,7 +42,6 @@ export function Lightbox({
   useEffect(() => {
     if (!isOpen) return;
 
-    const previouslyFocused = document.activeElement as HTMLElement | null;
     const { overflow } = document.body.style;
     document.body.style.overflow = 'hidden';
 
@@ -54,7 +55,6 @@ export function Lightbox({
     return () => {
       window.removeEventListener('keydown', onKey);
       document.body.style.overflow = overflow;
-      previouslyFocused?.focus?.();
     };
   }, [isOpen, onClose, go]);
 
@@ -62,8 +62,10 @@ export function Lightbox({
   const image = images[index];
   if (!image) return null;
 
-  return (
+  // Portalled to the body: sections isolate, so the fixed header would cover the close button.
+  return createPortal(
     <div
+      ref={dialogRef}
       role="dialog"
       aria-modal="true"
       aria-label={image.caption ?? image.alt ?? 'Image viewer'}
@@ -111,7 +113,8 @@ export function Lightbox({
 
         {images.length > 1 ? <NavButton side="right" onClick={() => go(1)} /> : null}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

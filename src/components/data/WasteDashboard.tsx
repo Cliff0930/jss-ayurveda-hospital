@@ -109,7 +109,7 @@ export function WasteDashboard({ data }: { data: WasteData }) {
                     )}
                   >
                     {entry.label}
-                    <span className="ml-1.5 opacity-60">
+                    <span className="ml-1.5 opacity-80">
                       {entry.rows.length} {entry.rows.length === 1 ? 'mo' : 'mos'}
                     </span>
                   </button>
@@ -122,7 +122,7 @@ export function WasteDashboard({ data }: { data: WasteData }) {
 
       {/* Headline figures */}
       <Reveal>
-        <dl className="grid gap-4 sm:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-3">
           <StatTile
             label="Latest month reported"
             value={latest.month}
@@ -143,7 +143,7 @@ export function WasteDashboard({ data }: { data: WasteData }) {
             detail="Statutory colour-coded categories"
             icon="recycle"
           />
-        </dl>
+        </div>
       </Reveal>
 
       {/* Chart */}
@@ -259,7 +259,7 @@ export function WasteDashboard({ data }: { data: WasteData }) {
             <p className="text-[0.8125rem] text-ink-500">All weights in {data.unit}</p>
           </div>
 
-          <div className="scroll-slim overflow-x-auto">
+          <div role="region" aria-label="Waste figures table, scrolls sideways" tabIndex={0} className="scroll-slim overflow-x-auto">
             <table className="w-full min-w-[36rem] border-collapse text-left">
               <caption className="sr-only">
                 Bio-medical waste disposed each month of {year.label} by colour-coded category, in

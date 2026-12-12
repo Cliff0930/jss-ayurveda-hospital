@@ -91,7 +91,7 @@ export function EnquiryForm() {
           <select
             name="subject"
             defaultValue={SUBJECTS[0]}
-            className="h-12 w-full cursor-pointer appearance-none rounded-xl border border-sand-200 bg-white pl-4 pr-11 text-[0.9375rem] text-jade-900 outline-none transition focus:border-jade-400"
+            className="h-12 w-full cursor-pointer appearance-none rounded-xl border border-sand-200 bg-white pl-4 pr-11 text-[0.9375rem] text-jade-900 transition focus:border-jade-400"
           >
             {SUBJECTS.map((subject) => (
               <option key={subject}>{subject}</option>
@@ -112,7 +112,7 @@ export function EnquiryForm() {
           name="message"
           rows={5}
           placeholder="Tell us about your condition, your preferred dates, or anything you would like us to know."
-          className="w-full resize-y rounded-xl border border-sand-200 bg-white px-4 py-3 text-[0.9375rem] leading-relaxed text-jade-900 outline-none transition placeholder:text-sand-500 focus:border-jade-400"
+          className="w-full resize-y rounded-xl border border-sand-200 bg-white px-4 py-3 text-[0.9375rem] leading-relaxed text-jade-900 transition placeholder:text-sand-500 focus:border-jade-400"
         />
       </label>
 
@@ -178,7 +178,7 @@ function Field({
         required={required}
         placeholder={placeholder}
         autoComplete={autoComplete}
-        className="h-12 w-full rounded-xl border border-sand-200 bg-white px-4 text-[0.9375rem] text-jade-900 outline-none transition placeholder:text-sand-500 focus:border-jade-400"
+        className="h-12 w-full rounded-xl border border-sand-200 bg-white px-4 text-[0.9375rem] text-jade-900 transition placeholder:text-sand-500 focus:border-jade-400"
       />
     </label>
   );

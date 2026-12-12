@@ -58,7 +58,7 @@ export function StaffDirectory({ data }: { data: StaffData }) {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search by name, qualification or designation…"
-              className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 outline-none transition placeholder:text-sand-500 focus:border-jade-300"
+              className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 transition placeholder:text-sand-500 focus:border-jade-300"
             />
           </label>
 
@@ -67,7 +67,7 @@ export function StaffDirectory({ data }: { data: StaffData }) {
             <select
               value={designation}
               onChange={(event) => setDesignation(event.target.value)}
-              className="h-12 w-full cursor-pointer appearance-none rounded-full border border-sand-200 bg-white pl-5 pr-11 text-[0.9375rem] text-jade-900 outline-none transition focus:border-jade-300 lg:w-64"
+              className="h-12 w-full cursor-pointer appearance-none rounded-full border border-sand-200 bg-white pl-5 pr-11 text-[0.9375rem] text-jade-900 transition focus:border-jade-300 lg:w-64"
             >
               <option value="all">All designations ({data.members.length})</option>
               {data.designations.map((item) => (
@@ -139,7 +139,7 @@ export function StaffDirectory({ data }: { data: StaffData }) {
         </div>
       ) : (
         <div className="overflow-hidden rounded-card border border-sand-200 bg-white">
-          <div className="scroll-slim overflow-x-auto">
+          <div role="region" aria-label="Staff table, scrolls sideways" tabIndex={0} className="scroll-slim overflow-x-auto">
             <table className="w-full min-w-[42rem] border-collapse text-left">
               <caption className="sr-only">Staff of JSS Ayurveda Hospital with qualification and designation</caption>
               <thead>

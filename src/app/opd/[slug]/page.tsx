@@ -16,6 +16,22 @@ import { contact } from '@/lib/site';
 
 type Params = { slug: string };
 
+/** Search snippets, kept under 160 characters. The visible intro comes from `departments`. */
+const departmentMeta: Record<string, string> = {
+  kayachikitsa:
+    'Kayachikitsa (General Medicine) at JSS Ayurveda Hospital, Mysuru: Ayurvedic care for joint, digestive, skin, liver, lifestyle and neurological conditions.',
+  panchakarma:
+    'Panchakarma at JSS Ayurveda Hospital, Mysuru: classical detoxification and restorative therapies under medical supervision, plus a Neuro Speciality Clinic.',
+  shalakyatantra:
+    'Shalakyatantra (ENT and Ophthalmology) at JSS Ayurveda Hospital, Mysuru: Ayurvedic care for the eyes, ears, nose, throat and mouth.',
+  'prasooti-streeroga':
+    "Obstetrics and gynaecology at JSS Ayurveda Hospital, Mysuru: Ayurvedic women's care through adolescence, pregnancy, childbirth and menopause.",
+  shalyatantra:
+    'Shalyatantra (Surgery) at JSS Ayurveda Hospital, Mysuru: Ksharasutra for piles and fistula, wound care and para-surgery, with a Major Operation Theatre.',
+  kaumarabhritya:
+    'Kaumarabhritya (Paediatrics) at JSS Ayurveda Hospital, Mysuru: Ayurvedic care for children, including development, immunity and monthly Swarnaprashana.',
+};
+
 const withPages = departments.filter((department) => department.slug in departmentDetails);
 
 export function generateStaticParams(): Params[] {
@@ -31,8 +47,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!department || !detail) return {};
 
   return {
-    title: `${department.name} — ${department.english}`,
-    description: `${detail.formalName} at JSS Ayurveda Hospital, Mysuru. ${department.body}`,
+    title: { absolute: `${department.name} | JSS Ayurveda Hospital, Mysuru` },
+    description: departmentMeta[slug],
   };
 }
 
@@ -162,7 +178,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
               {detail.groups.map((group, index) => (
                 <Reveal as="li" key={group.title} delay={index * 80} className="bg-sand-50">
                   <div className="flex h-full flex-col justify-between gap-12 p-7 transition-colors duration-400 hover:bg-white">
-                    <span className="font-display text-[2.75rem] leading-none text-turmeric-400">{numeral(index)}</span>
+                    <span aria-hidden className="font-display text-[2.75rem] leading-none text-turmeric-400">{numeral(index)}</span>
                     <div>
                       <h3 className="text-[1.375rem] leading-tight">{group.title}</h3>
                       {group.classical ? (
@@ -178,7 +194,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
               {detail.groups.map((group, index) => (
                 <Reveal as="li" key={group.title} delay={(index % 2) * 90}>
                   <div className="grid grid-cols-[3.25rem_1fr] gap-x-4 border-t border-sand-200 py-8">
-                    <span className="font-display text-[1.75rem] leading-none text-turmeric-500">{numeral(index)}</span>
+                    <span aria-hidden className="font-display text-[1.75rem] leading-none text-turmeric-500">{numeral(index)}</span>
                     <div>
                       <h3 className="text-[1.1875rem] leading-snug">
                         {group.title}

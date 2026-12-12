@@ -48,7 +48,7 @@ export async function DoctorsPreview() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((doctor, index) => (
             <Reveal key={doctor.id + doctor.name} delay={index * 80}>
-              <Link href="/doctors" className="block h-full" aria-label={`See all doctors — ${doctor.name}`}>
+              <Link href="/doctors" className="block h-full">
                 <DoctorCard doctor={doctor} className="h-full hover:-translate-y-1.5 hover:shadow-lift" />
               </Link>
             </Reveal>

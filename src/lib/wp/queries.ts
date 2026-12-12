@@ -449,14 +449,18 @@ export type LegalPage = { title: string; html: string; updatedAt: string | null 
 /**
  * Extracts just the readable prose from an Elementor page: text-editor widgets
  * carry the body copy, everything else is layout scaffolding.
+ *
+ * Elementor drops the inner `elementor-widget-container` div when its optimised
+ * markup is on, so this anchors on the widget type, which both outputs carry.
+ * The banner's one-line subtitle is a text widget too; the heading test skips it.
  */
 function extractProse(html: string): string {
-  const blocks = [...html.matchAll(/<div class="elementor-widget-container">([\s\S]*?)<\/div>\s*<\/div>/gi)]
-    .map((m) => m[1])
-    .filter((block) => /<(p|ul|ol|h[2-6])\b/i.test(block));
+  const blocks = [...html.matchAll(/data-widget_type="text-editor\.default"[^>]*>([\s\S]*?)<\/div>/gi)]
+    .map((m) => m[1].replace(/<div class="elementor-widget-container">/i, '').trim())
+    .filter((block) => /<h[2-6]\b/i.test(block));
 
-  const unique = [...new Set(blocks.map((block) => block.trim()))];
-  return unique.join('\n');
+  // The CMS starts its sections at h3; on this page they sit directly under the h1.
+  return blocks.join('\n').replace(/<(\/?)h3\b/gi, '<$1h2');
 }
 
 export function getLegalPage(slug: string) {

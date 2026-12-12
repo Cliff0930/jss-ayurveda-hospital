@@ -12,7 +12,7 @@ import { getWasteData } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Bio-Medical Waste Data',
   description:
-    'Monthly bio-medical waste disposal figures for JSS Ayurveda Hospital, Mysuru — segregated by statutory yellow, red, blue and black categories and published in full.',
+    'Monthly bio-medical waste figures for JSS Ayurveda Hospital, Mysuru, segregated into the statutory yellow, red, blue and black categories.',
 };
 
 export default async function WasteDataPage() {

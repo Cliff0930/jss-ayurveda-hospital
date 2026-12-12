@@ -2,10 +2,12 @@
 
 import Image from 'next/image';
 import { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icons';
 import { Reveal } from '@/components/ui/Reveal';
+import { useDialogFocus } from '@/lib/use-dialog-focus';
 import type { DoctorDepartment } from '@/lib/wp/queries';
 import type { DoctorRecord } from '@/lib/wp/parse';
 import { consultantOpdDays, priorAppointmentNote } from '@/content/clinical';
@@ -59,7 +61,7 @@ export function DoctorsExplorer({
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search by name or department…"
-              className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 outline-none transition placeholder:text-sand-500 focus:border-jade-300"
+              className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 transition placeholder:text-sand-500 focus:border-jade-300"
             />
           </label>
 
@@ -166,7 +168,6 @@ function DoctorTile({
     <button
       type="button"
       onClick={onSelect}
-      aria-label={`View profile of ${doctor.name}`}
       className="group flex h-full w-full flex-col overflow-hidden rounded-card border border-sand-200 bg-white text-left transition-all duration-400 hover:-translate-y-1.5 hover:border-jade-200 hover:shadow-lift"
     >
       <div className="relative aspect-4/5 overflow-hidden bg-jade-50">
@@ -181,7 +182,7 @@ function DoctorTile({
             className="object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
           />
         ) : (
-          <span className="grid h-full w-full place-items-center font-display text-4xl text-jade-300">
+          <span className="grid h-full w-full place-items-center font-display text-4xl text-jade-700">
             {initials(doctor.name)}
           </span>
         )}
@@ -218,6 +219,8 @@ function DoctorTile({
 }
 
 function DoctorDialog({ doctor, onClose }: { doctor: DoctorRecord | null; onClose: () => void }) {
+  const dialogRef = useDialogFocus<HTMLDivElement>(Boolean(doctor));
+
   useEffect(() => {
     if (!doctor) return;
 
@@ -239,8 +242,10 @@ function DoctorDialog({ doctor, onClose }: { doctor: DoctorRecord | null; onClos
 
   const departmentLink = doctor.departments.map((d) => departmentHref(d.slug)).find(Boolean) ?? null;
 
-  return (
+  // Portalled to the body: sections isolate, so the fixed header would cover the close button.
+  return createPortal(
     <div
+      ref={dialogRef}
       role="dialog"
       aria-modal="true"
       aria-labelledby="doctor-dialog-title"
@@ -272,7 +277,7 @@ function DoctorDialog({ doctor, onClose }: { doctor: DoctorRecord | null; onClos
                 className="object-cover object-top"
               />
             ) : (
-              <span className="grid h-full w-full place-items-center font-display text-5xl text-jade-400">
+              <span className="grid h-full w-full place-items-center font-display text-5xl text-jade-700">
                 {initials(doctor.name)}
               </span>
             )}
@@ -314,7 +319,8 @@ function DoctorDialog({ doctor, onClose }: { doctor: DoctorRecord | null; onClos
           </div>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

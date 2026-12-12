@@ -9,7 +9,8 @@ import { formatNumber } from '@/lib/utils';
  *
  * Uses requestAnimationFrame with an ease-out curve rather than a timer, so the
  * number lands exactly on `value` regardless of frame rate, and respects
- * `prefers-reduced-motion` by rendering the final value immediately.
+ * `prefers-reduced-motion`. The server renders the final value, so crawlers and
+ * visitors without JavaScript never read "0".
  */
 export function Counter({
   value,
@@ -25,7 +26,7 @@ export function Counter({
   suffix?: string;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [display, setDisplay] = useState(0);
+  const [display, setDisplay] = useState(value);
 
   useEffect(() => {
     const node = ref.current;
@@ -34,10 +35,7 @@ export function Counter({
     const reduced =
       typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    if (reduced || typeof IntersectionObserver === 'undefined') {
-      setDisplay(value);
-      return;
-    }
+    if (reduced || typeof IntersectionObserver === 'undefined') return;
 
     let frame = 0;
 

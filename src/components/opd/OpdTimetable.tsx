@@ -28,7 +28,12 @@ export function OpdTimetable({ names, className }: { names: Map<string, string>;
 
   return (
     <div className={className}>
-      <div className="overflow-x-auto rounded-card border border-sand-200 bg-white">
+      <div
+        role="region"
+        aria-label="Consultant OPD timetable, scrolls sideways"
+        tabIndex={0}
+        className="overflow-x-auto rounded-card border border-sand-200 bg-white"
+      >
         <table className="w-full min-w-[60rem] border-collapse text-left text-[0.8125rem] leading-snug">
           <caption className="sr-only">Consultant OPD days by room, Monday to Saturday</caption>
           <thead>

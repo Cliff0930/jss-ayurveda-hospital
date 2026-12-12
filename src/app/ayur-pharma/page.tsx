@@ -14,7 +14,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'JSS Ayur Pharma',
   description:
-    'JSS Ayur Pharma, the GMP-certified Ayurvedic Medicine Manufacturing Unit of JSS Ayurveda Hospital, Mysuru. More than 53 classical preparations: Guggulus, Tailas, Churnas, Ghritas and Lehyas.',
+    'JSS Ayur Pharma, the GMP-certified medicine manufacturing unit of JSS Ayurveda Hospital, Mysuru, makes more than 53 classical Ayurvedic preparations.',
 };
 
 export default function AyurPharmaPage() {
@@ -55,12 +55,14 @@ export default function AyurPharmaPage() {
 
               <dl className="mt-8 grid gap-4 sm:grid-cols-2">
                 {ayurPharma.stats.map((stat, index) => (
-                  <Reveal key={stat.label} delay={index * 80}>
-                    <div className="rounded-card border border-sand-200 bg-sand-50 px-6 py-5">
-                      <dt className="sr-only">{stat.label}</dt>
-                      <dd className="font-display text-3xl text-jade-900">{stat.value}</dd>
-                      <dd className="mt-1 text-[0.875rem] text-ink-500">{stat.label}</dd>
-                    </div>
+                  <Reveal
+                    key={stat.label}
+                    delay={index * 80}
+                    className="rounded-card border border-sand-200 bg-sand-50 px-6 py-5"
+                  >
+                    <dt className="sr-only">{stat.label}</dt>
+                    <dd className="font-display text-3xl text-jade-900">{stat.value}</dd>
+                    <dd aria-hidden className="mt-1 text-[0.875rem] text-ink-500">{stat.label}</dd>
                   </Reveal>
                 ))}
               </dl>

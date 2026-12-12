@@ -87,7 +87,7 @@ export async function POST(request: Request) {
     }
   } else if (process.env.NODE_ENV === 'production') {
     // Never tell a patient "sent" when the enquiry has nowhere to go.
-    console.error('[enquiry] ENQUIRY_WEBHOOK_URL is not set — enquiry not delivered:', enquiry);
+    console.error('[enquiry] ENQUIRY_WEBHOOK_URL is not set — enquiry not delivered');
     return NextResponse.json(
       {
         ok: false,

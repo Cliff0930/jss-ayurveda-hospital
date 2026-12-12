@@ -22,13 +22,20 @@ const jakarta = Plus_Jakarta_Sans({
   variable: '--font-jakarta',
 });
 
+/** Refreshes static pages daily, so the footer year never freezes at build time. */
+export const revalidate = 86400;
+
+const shareImage = '/photos/og-hospital-front.jpg';
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name}, ${site.city} — Authentic Ayurvedic Care Since ${site.established}`,
+    default: `${site.name}, ${site.city} — Ayurvedic Care Since ${site.established}`,
     template: `%s | ${site.name}, ${site.city}`,
   },
   description: site.description,
+  // './' resolves against each page's own path, giving every page a self-canonical.
+  alternates: { canonical: './' },
   applicationName: site.name,
   keywords: [
     'Ayurveda hospital Mysuru',
@@ -42,19 +49,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: site.url,
+    url: './',
     siteName: site.name,
-    title: `${site.name}, ${site.city}`,
-    description: site.description,
-    images: [{ url: media.campusFront, width: 1172, height: 497, alt: site.name }],
+    images: [{ url: shareImage, width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${site.name}, ${site.city}`,
-    description: site.description,
-    images: [media.campusFront],
+    images: [shareImage],
   },
-  icons: { icon: media.favicon, apple: media.favicon },
   robots: isIndexable ? { index: true, follow: true } : { index: false, follow: false },
 };
 
@@ -71,9 +73,9 @@ const structuredData = {
   alternateName: site.name,
   url: site.url,
   logo: new URL(media.logo, site.url).href,
-  image: media.campusFront,
+  image: new URL(shareImage, site.url).href,
   description: site.description,
-  telephone: contact.phones[0].display,
+  telephone: contact.phones[0].href.replace('tel:', ''),
   email: contact.email,
   foundingDate: String(site.established),
   medicalSpecialty: 'Ayurvedic Medicine',
@@ -116,6 +118,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
+
+        <noscript>
+          <style>{'.reveal{opacity:1!important;transform:none!important}'}</style>
+        </noscript>
 
         <Header />
         <main id="main">{children}</main>

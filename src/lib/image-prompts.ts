@@ -28,6 +28,8 @@ export type ImageSlot = {
   id: string;
   /** Short human label for the brief. */
   label: string;
+  /** What the filled photo actually shows, read aloud by screen readers. */
+  alt?: string;
   /** Where it appears, for the brief. */
   usedOn: string;
   width: number;
@@ -64,6 +66,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'campus-aerial',
     label: 'Campus aerial at the foothills',
+    alt: 'Aerial view of the red-walled hospital buildings surrounded by trees at the foot of the hills',
     usedOn: 'About / campus band, Facilities',
     width: 2400,
     height: 1200,
@@ -84,6 +87,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'pharmacy-unit',
     label: 'Ayur-Drug manufacturing unit',
+    alt: 'A pharmacist serving two visitors at the hospital pharmacy counter, with shelves of medicines behind',
     usedOn: 'Products, JSS Ayur Pharma',
     width: 1600,
     height: 1000,
@@ -104,6 +108,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'consultation-room',
     label: 'Doctor consultation / Prakruti assessment',
+    alt: 'Doctors in white coats talking with a patient at the bedside during a ward round',
     usedOn: 'OPD, How it works',
     width: 1400,
     height: 1000,
@@ -166,6 +171,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'room-ultra-deluxe',
     label: 'Ultra deluxe suite',
+    alt: 'Spacious patient room with a large bed, seating, wardrobe and two curtained windows',
     usedOn: 'Facilities / accommodation',
     width: 1200,
     height: 900,
@@ -176,6 +182,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'physiotherapy-suite',
     label: 'Physiotherapy department',
+    alt: 'Patients using a treadmill and hand-exercise equipment in the physiotherapy department',
     usedOn: 'Physiotherapy',
     width: 1600,
     height: 1000,
@@ -186,6 +193,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'products-range',
     label: 'JSS product range still life',
+    alt: 'Turmeric root and turmeric powder',
     usedOn: 'Products / hero',
     width: 1400,
     height: 1000,
@@ -216,6 +224,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'cta-band',
     label: 'Closing call-to-action band',
+    alt: 'The hospital building and its green campus',
     usedOn: 'Global CTA before footer',
     width: 2400,
     height: 900,
@@ -226,6 +235,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'transparency-band',
     label: 'Transparency / records band',
+    alt: 'Hospital doctors in white coats standing together on the entrance steps',
     usedOn: 'Staff, Attendance, Waste data headers',
     width: 2000,
     height: 800,
@@ -244,6 +254,7 @@ export const imageSlots: ImageSlot[] = [
   {
     id: 'legacy-portrait',
     label: 'Institutional legacy',
+    alt: 'Portraits of three Jagadgurus of the JSS Mahavidyapeetha lineage',
     usedOn: 'About JSS Mahavidyapeetha',
     width: 1600,
     height: 1000,

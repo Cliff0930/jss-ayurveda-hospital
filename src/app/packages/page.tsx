@@ -14,7 +14,7 @@ import { getPackagePosters } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Department-wise Packages',
   description:
-    'Specialised treatment packages designed by each department at JSS Ayurveda Hospital, Mysuru — Kayachikitsa, Panchakarma, Shalyatantra, Shalakyatantra, Prasoothi & Streeroga, Swasthavritta and more.',
+    'Treatment packages designed by each department at JSS Ayurveda Hospital, Mysuru, including Panchakarma, Shalyatantra, Shalakyatantra and child care.',
 };
 
 export default async function PackagesPage() {

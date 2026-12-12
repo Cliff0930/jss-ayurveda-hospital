@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 
 import { CopyButton } from '@/components/ui/CopyButton';
 import { PageHero } from '@/components/ui/PageHero';
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
  * prompt. Not linked from the site navigation and excluded in robots.ts.
  */
 export default function ImageBriefPage() {
+  if (process.env.NODE_ENV === 'production') notFound();
+
   const filled = imageSlots.filter((slot) => slot.src).length;
 
   return (

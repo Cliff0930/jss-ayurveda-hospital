@@ -17,7 +17,7 @@ import { getDoctors } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'OPD & Departments',
   description:
-    'Seven Ayurvedic departments at JSS Ayurveda Hospital, Mysuru — Kayachikitsa, Panchakarma, Shalakyatantra, Swasthavritta, Prasoothi & Streeroga, Shalyatantra and Kaumarabhritya. OPD 8:00 AM to 4:30 PM.',
+    'Seven Ayurvedic OPD departments at JSS Ayurveda Hospital, Mysuru, from Kayachikitsa and Panchakarma to Shalyatantra. Monday to Saturday, 8:00 AM to 4:30 PM.',
 };
 
 export default async function OpdPage() {
@@ -58,8 +58,7 @@ export default async function OpdPage() {
             <div>
               <dl className="grid gap-px overflow-hidden rounded-card border border-sand-200 bg-sand-200 sm:grid-cols-2">
                 {contact.hours.map((entry, index) => (
-                  <Reveal key={entry.days} delay={index * 80}>
-                    <div className="h-full bg-sand-50 p-5 md:p-6">
+                  <Reveal key={entry.days} delay={index * 80} className="h-full bg-sand-50 p-5 md:p-6">
                       <dt className="flex items-center gap-2 text-[0.8125rem] font-semibold uppercase tracking-[0.1em] text-sand-700">
                         <Icon.calendar className="h-4 w-4 text-turmeric-600" aria-hidden />
                         {entry.days}
@@ -70,7 +69,6 @@ export default async function OpdPage() {
                         </span>
                         <span className="mt-1 block text-[0.8125rem] text-ink-500">{entry.note}</span>
                       </dd>
-                    </div>
                   </Reveal>
                 ))}
               </dl>
@@ -80,7 +78,7 @@ export default async function OpdPage() {
                   <Icon.clock className="mt-0.5 h-5 w-5 shrink-0 text-turmeric-600" aria-hidden />
                   <span>
                     Beyond their OPD days, our consultants are also available on prior appointment —{' '}
-                    <a href={contact.phones[0].href} className="font-semibold underline-offset-4 hover:underline">
+                    <a href={contact.phones[0].href} className="inline-block py-1 font-semibold underline-offset-4 hover:underline">
                       call {contact.phones[0].display}
                     </a>{' '}
                     to book.

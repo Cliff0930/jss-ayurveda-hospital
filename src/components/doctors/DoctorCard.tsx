@@ -20,7 +20,7 @@ export function DoctorCard({
   return (
     <Wrapper
       {...(onSelect
-        ? { type: 'button' as const, onClick: onSelect, 'aria-label': `View profile of ${doctor.name}` }
+        ? { type: 'button' as const, onClick: onSelect }
         : {})}
       className={cn(
         'group relative flex w-full flex-col overflow-hidden rounded-card border border-sand-200 bg-white text-left transition-all duration-400',
@@ -40,7 +40,7 @@ export function DoctorCard({
             className="object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
           />
         ) : (
-          <span className="grid h-full w-full place-items-center font-display text-4xl text-jade-300">
+          <span className="grid h-full w-full place-items-center font-display text-4xl text-jade-700">
             {initials(doctor.name)}
           </span>
         )}

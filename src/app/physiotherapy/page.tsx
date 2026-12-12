@@ -13,7 +13,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'Physiotherapy',
   description:
-    'Physiotherapy and rehabilitation at JSS Ayurveda Hospital, Mysuru — neuro-rehabilitation, orthopaedic recovery, post-operative care and geriatric mobility, alongside classical Ayurvedic treatment.',
+    'Physiotherapy at JSS Ayurveda Hospital, Mysuru: neuro and orthopaedic rehabilitation, post-operative recovery and geriatric mobility care.',
 };
 
 export default function PhysiotherapyPage() {

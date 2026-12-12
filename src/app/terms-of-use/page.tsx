@@ -4,7 +4,6 @@ import { notFound } from 'next/navigation';
 import { CtaBand } from '@/components/shared/CtaBand';
 import { PageHero } from '@/components/ui/PageHero';
 import { Section } from '@/components/ui/Section';
-import { formatDate } from '@/lib/utils';
 import { getLegalPage, WP_SLUGS } from '@/lib/wp/queries';
 
 export const metadata: Metadata = {
@@ -14,9 +13,10 @@ export const metadata: Metadata = {
 
 export default async function TermsOfUsePage() {
   const page = await getLegalPage(WP_SLUGS.terms);
+  // An empty legal page must fail loudly, not publish a blank policy.
   if (!page) notFound();
+  if (!page.html) throw new Error('Terms of Use has no readable text in WordPress');
 
-  const updated = formatDate(page.updatedAt);
 
   return (
     <>
@@ -24,7 +24,6 @@ export default async function TermsOfUsePage() {
         eyebrow="Legal"
         title={page.title}
         crumbs={[{ label: 'Terms of Use' }]}
-        intro={updated ? `Last updated ${updated}` : undefined}
       />
 
       <Section tone="cream">

@@ -14,7 +14,7 @@ import { cn } from '@/lib/utils';
 export const metadata: Metadata = {
   title: 'Pricing Plans',
   description:
-    'Transparent, all-inclusive Ayurvedic treatment pricing at JSS Ayurveda Hospital, Mysuru — Rejuvenate programs from ₹5,500 per day and Panchakarma programs from ₹21,000.',
+    'All-inclusive Ayurvedic treatment pricing at JSS Ayurveda Hospital, Mysuru. Rejuvenate programs from ₹5,500 per day, Panchakarma from ₹21,000.',
 };
 
 export default function PricingPage() {
@@ -153,7 +153,7 @@ export default function PricingPage() {
           <Reveal delay={400}>
             <p className="mt-8 text-center text-[0.8125rem] text-sand-700">
               Looking for detailed, ward-wise rates per program?{' '}
-              <a href="/wellness-packages" className="font-semibold text-jade-800 underline underline-offset-4">
+              <a href="/wellness-packages" className="inline-block py-1 font-semibold text-jade-800 underline underline-offset-4">
                 See the full tariff matrix
               </a>
               .

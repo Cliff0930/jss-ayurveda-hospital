@@ -15,7 +15,7 @@ import { media } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'Our Products',
   description:
-    'Authentic Ayurvedic products from JSS Ayurveda Hospital, Mysuru — Immune Booster Kit, Hitayu Kit for post-Covid recovery and Immuno Kidz, prepared in our own GMP-certified Ayur-Drug Manufacturing Unit.',
+    'Ayurvedic products from JSS Ayurveda Hospital, Mysuru: Immune Booster Kit, Hitayu Kit for post-Covid recovery and Immuno Kidz, made in our GMP-certified unit.',
 };
 
 export default function ProductsPage() {

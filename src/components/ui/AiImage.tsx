@@ -46,7 +46,7 @@ export function AiImage({
       <div className={cn('relative overflow-hidden', className)}>
         <Image
           src={config.src}
-          alt={config.label}
+          alt={config.alt ?? config.label}
           fill
           sizes={sizes}
           priority={priority}

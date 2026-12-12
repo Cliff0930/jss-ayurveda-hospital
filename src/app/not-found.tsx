@@ -1,8 +1,11 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icons';
 import { mainNav } from '@/lib/site';
+
+export const metadata: Metadata = { title: 'Page not found', robots: { index: false }, alternates: { canonical: null } };
 
 export default function NotFound() {
   return (
@@ -38,9 +41,9 @@ export default function NotFound() {
         </div>
 
         <nav aria-label="Popular pages" className="mt-14">
-          <p className="text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-sand-400/70">
+          <h2 className="text-[0.75rem] font-sans font-semibold uppercase tracking-[0.16em] text-sand-400/70">
             Or try one of these
-          </p>
+          </h2>
           <ul className="mt-5 flex flex-wrap justify-center gap-2">
             {mainNav
               .flatMap((item) => (item.children?.length ? item.children : [{ label: item.label, href: item.href }]))

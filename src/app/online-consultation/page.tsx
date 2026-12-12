@@ -12,7 +12,7 @@ import { contact } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Online Consultation',
   description:
-    'Consult a JSS Ayurveda Hospital, Mysuru doctor from home by audio call. Fee ₹550, including OPD card, doctor allotment and your doctor’s contact details. Call +91 91487 59349 or 0821-2548231 to book.',
+    'Consult a JSS Ayurveda Hospital, Mysuru doctor from home by audio call for ₹550. Call +91 91487 59349 or 0821-2548231 to book your slot.',
 };
 
 const bookingNumbers = [contact.mobiles[0], contact.phones[0]];

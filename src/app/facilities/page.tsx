@@ -16,7 +16,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'Facilities & Rooms',
   description:
-    'Accommodation and facilities at JSS Ayurveda Hospital, Mysuru — general, standard and semi special wards, special and Deluxe / Ultra Deluxe rooms, 26 therapy rooms, yoga hall, 15-acre herbal garden, pharmacy, in-house clinical laboratory, ECG and two operation theatres.',
+    'Wards and rooms at JSS Ayurveda Hospital, Mysuru, from General Ward to Ultra Deluxe, with 26 therapy rooms, a yoga hall, pharmacy, laboratory and two OTs.',
 };
 
 /**

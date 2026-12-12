@@ -1,13 +1,14 @@
 'use client';
 
 import Image from 'next/image';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 
 import { Icon } from '@/components/ui/Icons';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { videoStories, type VideoStory } from '@/content/home';
+import { useDialogFocus } from '@/lib/use-dialog-focus';
 
 /**
  * "Watch Our Stories" — patients describing their treatment in their own words.
@@ -104,8 +105,7 @@ export function VideoStories() {
  * the fixed header paint over the video.
  */
 function StoryDialog({ story, onClose }: { story: VideoStory; onClose: () => void }) {
-  const closeRef = useRef<HTMLButtonElement>(null);
-  const [mounted, setMounted] = useState(false);
+  const dialogRef = useDialogFocus<HTMLDivElement>(true);
 
   const handleKey = useCallback(
     (event: KeyboardEvent) => {
@@ -115,12 +115,10 @@ function StoryDialog({ story, onClose }: { story: VideoStory; onClose: () => voi
   );
 
   useEffect(() => {
-    setMounted(true);
     document.addEventListener('keydown', handleKey);
     // The page behind must not scroll while the dialog owns the screen.
     const { overflow } = document.body.style;
     document.body.style.overflow = 'hidden';
-    closeRef.current?.focus();
 
     return () => {
       document.removeEventListener('keydown', handleKey);
@@ -128,10 +126,9 @@ function StoryDialog({ story, onClose }: { story: VideoStory; onClose: () => voi
     };
   }, [handleKey]);
 
-  if (!mounted) return null;
-
   return createPortal(
     <div
+      ref={dialogRef}
       role="dialog"
       aria-modal="true"
       aria-label={`Video testimonial from ${story.name}`}
@@ -139,7 +136,6 @@ function StoryDialog({ story, onClose }: { story: VideoStory; onClose: () => voi
       onClick={onClose}
     >
       <button
-        ref={closeRef}
         type="button"
         onClick={onClose}
         aria-label="Close video"

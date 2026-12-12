@@ -15,7 +15,7 @@ import { getDoctors } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Yoga & Naturopathy',
   description:
-    'Yoga and naturopathy at JSS Ayurveda Hospital, Mysuru — daily yoga open to the public, pranayama, yogic kriya, hydrotherapy, mud and fasting therapy, naturopathic diet and acupuncture.',
+    'Yoga and naturopathy at JSS Ayurveda Hospital, Mysuru: daily yoga open to the public, pranayama, hydrotherapy, mud therapy, diet and acupuncture.',
 };
 
 const YOGA_DEPARTMENT = 'yoga';

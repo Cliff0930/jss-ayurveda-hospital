@@ -14,7 +14,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'About JSS Mahavidyapeetha',
   description:
-    'JSS Mahavidyapeetha — started in 1954 by His Holiness Jagadguru Dr. Sri Shivarathri Rajendra Mahaswamiji, the parent organisation of JSS Ayurveda Hospital, with 300+ institutions across India and abroad.',
+    'JSS Mahavidyapeetha, formally established in 1954, is the parent organisation of JSS Ayurveda Hospital, with 300+ institutions across India and abroad.',
 };
 
 export default function MahavidyapeethaPage() {
@@ -71,13 +71,11 @@ export default function MahavidyapeethaPage() {
           <p className="eyebrow eyebrow-center mx-auto text-turmeric-300">The Mahavidyapeetha at a glance</p>
           <dl className="mt-10 grid gap-10 sm:grid-cols-3">
             {mahavidyapeetha.stats.map((stat, index) => (
-              <Reveal key={stat.label} delay={index * 100}>
-                <div className="text-center">
+              <Reveal key={stat.label} delay={index * 100} className="text-center">
                   <dt className="font-display text-[clamp(2.6rem,1.8rem+2.4vw,3.6rem)] leading-none text-sand-50">
                     <Counter value={stat.value} suffix={stat.suffix} />
                   </dt>
                   <dd className="mt-3 font-display text-lg text-turmeric-300">{stat.label}</dd>
-                </div>
               </Reveal>
             ))}
           </dl>

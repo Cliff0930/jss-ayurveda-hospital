@@ -10,7 +10,7 @@ import { getDoctors } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Our Doctors',
   description:
-    'Meet the Ayurvedic consultants of JSS Ayurveda Hospital, Mysuru — specialists across every department including Kayachikitsa, Panchakarma, Shalyatantra and Kaumarabhritya, with OPD days and appointments.',
+    'Meet the Ayurvedic consultants of JSS Ayurveda Hospital, Mysuru, across every department, with their designations, experience and OPD days.',
 };
 
 export default async function DoctorsPage() {

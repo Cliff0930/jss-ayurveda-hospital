@@ -94,7 +94,7 @@ export function AttendanceExplorer({
 
       {/* Month summary */}
       <Reveal delay={100}>
-        <dl className="grid gap-4 sm:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-3">
           <StatTile
             icon="users"
             label="Staff on record"
@@ -113,7 +113,7 @@ export function AttendanceExplorer({
             value={formatNumber(selected.totalLeave)}
             detail="CL / EL / C.Off / HO / GH / ML / OOD"
           />
-        </dl>
+        </div>
       </Reveal>
 
       {/* Toolbar */}
@@ -133,7 +133,7 @@ export function AttendanceExplorer({
                 resetPage();
               }}
               placeholder={`Search within ${selected.label}…`}
-              className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 outline-none transition placeholder:text-sand-500 focus:border-jade-300"
+              className="h-12 w-full rounded-full border border-sand-200 bg-white pl-12 pr-4 text-[0.9375rem] text-jade-900 transition placeholder:text-sand-500 focus:border-jade-300"
             />
           </label>
 
@@ -145,7 +145,7 @@ export function AttendanceExplorer({
                 setDesignation(event.target.value);
                 resetPage();
               }}
-              className="h-12 w-full cursor-pointer appearance-none rounded-full border border-sand-200 bg-white pl-5 pr-11 text-[0.9375rem] text-jade-900 outline-none transition focus:border-jade-300 lg:w-72"
+              className="h-12 w-full cursor-pointer appearance-none rounded-full border border-sand-200 bg-white pl-5 pr-11 text-[0.9375rem] text-jade-900 transition focus:border-jade-300 lg:w-72"
             >
               <option value="all">All designations</option>
               {designations.map((item) => (
@@ -185,7 +185,7 @@ export function AttendanceExplorer({
         </div>
       ) : (
         <div className="overflow-hidden rounded-card border border-sand-200 bg-white">
-          <div className="scroll-slim overflow-x-auto">
+          <div role="region" aria-label="Attendance register table, scrolls sideways" tabIndex={0} className="scroll-slim overflow-x-auto">
             <table className="w-full min-w-[54rem] border-collapse text-left">
               <caption className="sr-only">
                 Attendance register for {selected.label}: days present, working days, weekly off, leave and loss of pay

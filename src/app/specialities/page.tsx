@@ -15,7 +15,7 @@ import { photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'Speciality Clinics',
   description:
-    "Dedicated Ayurvedic clinics at JSS Ayurveda Hospital, Mysuru — Parkinson's, cancer support, migraine, liver, male and female infertility, piles & fistula, arthritis, Prakruthi wellness, Manasa Roga, neuro, maggot debridement therapy, Swarnaprashana and Agnikarma.",
+    "Ayurvedic speciality clinics in Mysuru for Parkinson's, cancer support, migraine, liver, infertility, piles and fistula, arthritis, neuro care and more.",
 };
 
 /** Clinics that have long-form detail copy get their own deep-dive section. */
@@ -49,7 +49,10 @@ export default function SpecialitiesPage() {
 
               return (
                 <Reveal key={clinic.slug} delay={(index % 3) * 80}>
-                  <article className="group flex h-full flex-col overflow-hidden rounded-card border border-sand-200 bg-white transition-all duration-400 hover:-translate-y-1.5 hover:border-jade-200 hover:shadow-lift">
+                  {/* Clinics without a deep dive take the anchor here, so homepage links still land. */}
+                  <article
+                    id={hasDetail ? undefined : clinic.slug}
+                    className="group flex h-full flex-col overflow-hidden rounded-card border border-sand-200 bg-white transition-all duration-400 hover:-translate-y-1.5 hover:border-jade-200 hover:shadow-lift">
                     <div className="relative aspect-3/2 overflow-hidden">
                       <Image
                         src={clinic.image}

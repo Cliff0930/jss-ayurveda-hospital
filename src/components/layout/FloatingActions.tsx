@@ -24,10 +24,11 @@ export function FloatingActions() {
   }, []);
 
   return (
-    <div
+    <aside
+      aria-label="Contact shortcuts"
       className={cn(
         'no-print fixed bottom-5 right-5 z-40 flex flex-col items-end gap-3 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]',
-        visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-6 opacity-0',
+        visible ? 'translate-y-0 opacity-100' : 'pointer-events-none invisible translate-y-6 opacity-0',
       )}
     >
       <a
@@ -56,6 +57,6 @@ export function FloatingActions() {
           {contact.phones[0].display}
         </span>
       </a>
-    </div>
+    </aside>
   );
 }

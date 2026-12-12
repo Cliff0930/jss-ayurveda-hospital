@@ -11,7 +11,7 @@ import { getAttendance } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'Attendance Analysis',
   description:
-    'Monthly staff attendance records for JSS Ayurveda Hospital, Mysuru — days present, working days, weekly off, leave and loss of pay, published for every member of staff.',
+    'Monthly staff attendance records of JSS Ayurveda Hospital, Mysuru: days present, working days, weekly offs, approved leave and loss of pay.',
 };
 
 export default async function AttendanceAnalysisPage({

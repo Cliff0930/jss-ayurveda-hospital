@@ -27,10 +27,12 @@ export function Header() {
   }, []);
 
   // Any navigation closes every menu.
-  useEffect(() => {
+  const [menuPath, setMenuPath] = useState(pathname);
+  if (menuPath !== pathname) {
+    setMenuPath(pathname);
     setOpenMenu(null);
     setMobileOpen(false);
-  }, [pathname]);
+  }
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : '';
@@ -67,10 +69,11 @@ export function Header() {
   return (
     <>
       {/* Utility bar — hidden once the user starts scrolling to reclaim height */}
-      <div
+      <aside
+        aria-label="Contact details"
         className={cn(
           'fixed inset-x-0 top-0 z-50 hidden overflow-hidden border-b border-sand-50/10 bg-jade-950 text-sand-300 transition-[height,opacity] duration-400 xl:block',
-          scrolled ? 'h-0 opacity-0' : 'h-10 opacity-100',
+          scrolled ? 'invisible h-0 opacity-0' : 'h-10 opacity-100',
         )}
       >
         <div className="container-page flex h-10 items-center justify-between gap-6 text-[0.78rem]">
@@ -79,14 +82,14 @@ export function Header() {
               <Icon.pin className="h-3.5 w-3.5 text-turmeric-400" aria-hidden />
               {contact.addressOneLine}
             </span>
-            <a href={contact.phones[0].href} className="inline-flex items-center gap-2 transition hover:text-turmeric-300">
+            <a href={contact.phones[0].href} className="inline-flex items-center gap-2 py-1.5 transition hover:text-turmeric-300">
               <Icon.phone className="h-3.5 w-3.5 text-turmeric-400" aria-hidden />
               {contact.phones[0].display}
             </a>
           </div>
 
           <div className="flex items-center gap-4">
-            <a href={`mailto:${contact.email}`} className="inline-flex items-center gap-2 transition hover:text-turmeric-300">
+            <a href={`mailto:${contact.email}`} className="inline-flex items-center gap-2 py-1.5 transition hover:text-turmeric-300">
               <Icon.mail className="h-3.5 w-3.5 text-turmeric-400" aria-hidden />
               {contact.email}
             </a>
@@ -101,7 +104,7 @@ export function Header() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={item.label}
-                    className="transition hover:text-turmeric-300"
+                    className="-mx-1 p-1 transition hover:text-turmeric-300"
                   >
                     <Glyph className="h-4 w-4" />
                   </a>
@@ -110,7 +113,7 @@ export function Header() {
             </div>
           </div>
         </div>
-      </div>
+      </aside>
 
       <header
         className={cn(
@@ -241,12 +244,18 @@ export function Header() {
                     if (hasChildren) setOpenMenu(item.label);
                   }}
                   onMouseLeave={scheduleClose}
+                  onFocus={() => {
+                    cancelClose();
+                    setOpenMenu(hasChildren ? item.label : null);
+                  }}
+                  onBlur={(event) => {
+                    if (!event.currentTarget.contains(event.relatedTarget)) setOpenMenu(null);
+                  }}
                 >
                   <Link
                     href={item.href}
                     aria-expanded={hasChildren ? openMenu === item.label : undefined}
                     aria-haspopup={hasChildren || undefined}
-                    onFocus={() => hasChildren && setOpenMenu(item.label)}
                     className={cn(
                       'relative inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 text-[0.9375rem] font-medium transition-colors duration-200',
                       scrolled ? 'text-jade-900' : 'text-sand-100',

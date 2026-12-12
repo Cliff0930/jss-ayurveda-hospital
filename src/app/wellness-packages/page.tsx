@@ -17,7 +17,7 @@ import { media, photo } from '@/lib/media';
 export const metadata: Metadata = {
   title: 'Packages & Treatments',
   description:
-    'Ayurvedic wellness packages and over 30 classical treatments at JSS Ayurveda Hospital, Mysuru — Panchakarma, Rasayana, stress management, Shirodhara, Abhyanga, Nasya, Kizhi and more, with ward-wise tariffs.',
+    'Ayurvedic wellness packages and over 30 classical treatments in Mysuru: Panchakarma, Rasayana, Shirodhara, Abhyanga and more, with ward-wise tariffs.',
 };
 
 export default function WellnessPackagesPage() {
