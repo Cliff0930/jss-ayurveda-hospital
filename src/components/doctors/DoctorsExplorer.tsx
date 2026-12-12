@@ -176,7 +176,8 @@ function DoctorTile({
             src={doctor.image}
             alt={doctor.name}
             fill
-            sizes="(min-width: 1280px) 18rem, (min-width: 640px) 30vw, 90vw"
+            /* Landscape portraits cropped to a tall card, so they render ~1.4× wider than the card. */
+            sizes="(min-width: 1280px) 25rem, (min-width: 1024px) 42vw, (min-width: 640px) 62vw, 122vw"
             /* Source portraits are already over-compressed — don't re-crush them. */
             quality={90}
             className="object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
@@ -272,7 +273,7 @@ function DoctorDialog({ doctor, onClose }: { doctor: DoctorRecord | null; onClos
                 src={doctor.image}
                 alt={doctor.name}
                 fill
-                sizes="15rem"
+                sizes="(min-width: 640px) 30rem, 122vw"
                 quality={90}
                 className="object-cover object-top"
               />
