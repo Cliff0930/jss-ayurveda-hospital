@@ -24,6 +24,7 @@ export function PageHero({
   crumbs = [],
   image,
   imagePosition,
+  brightImage = false,
   imageSlot,
   align = 'left',
   children,
@@ -34,6 +35,8 @@ export function PageHero({
   crumbs?: Crumb[];
   image?: string;
   imagePosition?: string;
+  /** Keeps the heavier phone overlay on tablets, where the text runs across the photo. */
+  brightImage?: boolean;
   imageSlot?: string;
   align?: 'left' | 'center';
   children?: ReactNode;
@@ -58,7 +61,12 @@ export function PageHero({
       */}
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(10_31_24/0.86)_0%,rgb(10_31_24/0.66)_55%,rgb(10_31_24/0.82)_100%)] md:bg-[linear-gradient(105deg,rgb(10_31_24/0.9)_0%,rgb(10_31_24/0.68)_38%,rgb(10_31_24/0.32)_68%,rgb(10_31_24/0.12)_100%)]"
+        className={cn(
+          'absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(10_31_24/0.86)_0%,rgb(10_31_24/0.66)_55%,rgb(10_31_24/0.82)_100%)]',
+          brightImage
+            ? 'xl:bg-[linear-gradient(105deg,rgb(10_31_24/0.9)_0%,rgb(10_31_24/0.68)_38%,rgb(10_31_24/0.32)_68%,rgb(10_31_24/0.12)_100%)]'
+            : 'md:bg-[linear-gradient(105deg,rgb(10_31_24/0.9)_0%,rgb(10_31_24/0.68)_38%,rgb(10_31_24/0.32)_68%,rgb(10_31_24/0.12)_100%)]',
+        )}
       />
       <Orb className="-top-28 right-[-6rem] h-96 w-96" color="turmeric" />
 

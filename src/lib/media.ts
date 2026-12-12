@@ -130,6 +130,8 @@ export const photo = {
   swasthavrittaConsultation: photoFile('d-13-swasthavritta-consultation.webp'),
   /** Shalakyatantra hero — AI-generated. */
   shalakyaEyeExamination: photoFile('d-14-shalakya-eye-examination.webp'),
+  /** Facilities hero — AI-generated; not one of the hospital's actual rooms. */
+  facilitiesRoomHero: photoFile('f-13-private-room-hero.webp'),
   /** Visha Chikitsa hero — AI-generated. */
   vishaChikitsaConsultation: photoFile('d-15-visha-chikitsa-examination.webp'),
 
