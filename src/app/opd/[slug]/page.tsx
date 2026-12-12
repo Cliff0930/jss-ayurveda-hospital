@@ -30,6 +30,8 @@ const departmentMeta: Record<string, string> = {
     'Shalyatantra (Surgery) at JSS Ayurveda Hospital, Mysuru: Ksharasutra for piles and fistula, wound care and para-surgery, with a Major Operation Theatre.',
   kaumarabhritya:
     'Kaumarabhritya (Paediatrics) at JSS Ayurveda Hospital, Mysuru: Ayurvedic care for children, including development, immunity and monthly Swarnaprashana.',
+  swasthavritta:
+    'Swasthavritta and Yoga at JSS Ayurveda Hospital, Mysuru: preventive Ayurvedic care with naturopathy, hydrotherapy, yoga, diet guidance and acupuncture.',
 };
 
 const withPages = departments.filter((department) => department.slug in departmentDetails);
@@ -124,6 +126,11 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
                   </Reveal>
                 ))}
               </div>
+              {detail.related ? (
+                <ButtonLink href={detail.related.href} variant="ghost" size="sm" arrow className="-ml-4 mt-6">
+                  {detail.related.label}
+                </ButtonLink>
+              ) : null}
             </div>
 
             <Reveal delay={160}>
@@ -171,7 +178,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
       {/* Services / conditions */}
       <Section tone="white" id="services">
         <div className="container-page">
-          <SectionHeading eyebrow={detail.groupsEyebrow} title={detail.groupsTitle} />
+          <SectionHeading eyebrow={detail.groupsEyebrow} title={detail.groupsTitle} intro={detail.groupsIntro} />
 
           {namesOnly ? (
             <ol className="mt-14 grid gap-px overflow-hidden rounded-[2rem] border border-sand-200 bg-sand-200 sm:grid-cols-2 lg:grid-cols-5">
@@ -252,7 +259,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
               }
             >
               <div>
-                <SectionHeading eyebrow="Procedures" title={detail.procedures.title} intro={detail.procedures.intro} />
+                <SectionHeading eyebrow={detail.procedures.eyebrow ?? 'Procedures'} title={detail.procedures.title} intro={detail.procedures.intro} />
                 {detail.procedures.image ? (
                   <Reveal delay={120}>
                     <div className="relative mt-10 aspect-3/2 overflow-hidden rounded-[2rem] shadow-lift lg:sticky lg:top-[calc(var(--header-height)+2rem)]">
@@ -272,7 +279,9 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
                 className={
                   detail.procedures.image
                     ? 'grid gap-4 sm:grid-cols-2'
-                    : 'mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
+                    : detail.procedures.items.some((item) => item.points)
+                      ? 'mt-12 grid gap-4 sm:grid-cols-2'
+                      : 'mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
                 }
               >
                 {detail.procedures.items.map((item, index) => (
@@ -287,6 +296,16 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
                       </div>
                       {item.body ? (
                         <p className="mt-3 text-[0.875rem] leading-relaxed text-ink-500">{item.body}</p>
+                      ) : null}
+                      {item.points ? (
+                        <ul className="mt-4 space-y-2.5">
+                          {item.points.map((point) => (
+                            <li key={point} className="flex gap-3 text-[0.875rem] leading-relaxed text-ink-700">
+                              <Icon.check aria-hidden className="mt-1 h-4 w-4 shrink-0 text-jade-600" />
+                              {point}
+                            </li>
+                          ))}
+                        </ul>
                       ) : null}
                     </div>
                   </Reveal>
@@ -303,7 +322,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
           <Orb className="-left-40 bottom-0 h-[28rem] w-[28rem]" color="turmeric" />
           <div className="container-page">
             <SectionHeading
-              eyebrow="Clinics & OPDs"
+              eyebrow={detail.clinics.eyebrow ?? 'Clinics & OPDs'}
               title={detail.clinics.title}
               intro={detail.clinics.intro}
               tone="light"
@@ -313,7 +332,7 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
               className={
                 detail.clinics.items.length === 1
                   ? 'mt-12'
-                  : detail.clinics.items.length === 3
+                  : detail.clinics.items.length % 3 === 0
                     ? 'mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3'
                     : 'mt-12 grid gap-5 md:grid-cols-2'
               }
@@ -322,7 +341,9 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
                 <Reveal key={clinic.name} delay={index * 90}>
                   <article className="flex h-full flex-col rounded-[1.75rem] border border-sand-50/10 bg-jade-900/60 p-7 backdrop-blur md:p-8">
                     <h3 className="text-[1.25rem] leading-snug text-sand-50">{clinic.name}</h3>
-                    <p className="mt-3 text-[0.9375rem] leading-relaxed text-sand-300">{clinic.body}</p>
+                    {clinic.body ? (
+                      <p className="mt-3 text-[0.9375rem] leading-relaxed text-sand-300">{clinic.body}</p>
+                    ) : null}
 
                     {clinic.items ? (
                       <ul className="mt-6 flex flex-wrap gap-2">

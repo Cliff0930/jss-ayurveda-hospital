@@ -6,8 +6,8 @@ import { photo } from '@/lib/media';
  * write-ups the hospital sent in November 2026. Keyed by the slug used in
  * `departments` (src/content/clinical.ts), which keeps the short OPD card copy.
  *
- * Swasthavritta has no write-up yet, so it has no page and its OPD card does
- * not link anywhere.
+ * Swasthavritta comes from the hospital's "Swasthavritta and Yoga" document
+ * (December 2026), with its medical claims softened.
  */
 
 export type DepartmentGroup = {
@@ -21,7 +21,7 @@ export type DepartmentGroup = {
 
 export type DepartmentClinic = {
   name: string;
-  body: string;
+  body?: string;
   /** Consultant, day, time, venue — shown as a small definition list. */
   facts?: { label: string; value: string }[];
   items?: string[];
@@ -34,17 +34,20 @@ export type DepartmentDetail = {
   imageAlt?: string;
   imagePosition?: string;
   intro: string[];
+  related?: { label: string; href: string };
   groupsEyebrow: string;
   groupsTitle: string;
+  groupsIntro?: string;
   groups: DepartmentGroup[];
   procedures?: {
+    eyebrow?: string;
     title: string;
     intro?: string;
     image?: { src: string; alt: string };
-    items: { name: string; body?: string }[];
+    items: { name: string; body?: string; points?: string[] }[];
   };
   signatureProcedure?: { slug: SignatureProcedureSlug; eyebrow: string; title: string; intro: string };
-  clinics?: { title: string; intro?: string; items: DepartmentClinic[] };
+  clinics?: { eyebrow?: string; title: string; intro?: string; items: DepartmentClinic[] };
   closing?: { quote: string; translation?: string; body?: string };
 };
 
@@ -587,6 +590,100 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
         "Supporting every child's journey towards better health, optimal growth and development, and a better quality of life.",
     },
   },
+  swasthavritta: {
+    formalName: 'Department of Swasthavritta & Yoga',
+    headline: 'Staying well, the Ayurvedic way',
+    image: photo.pranayamaHero,
+    imagePosition: '71% 15%',
+    intro: [
+      'The first aim of Ayurveda is to protect the health of healthy people and to prevent disease. Swasthavritta is the branch devoted to it.',
+      'Ayurveda regards health as the foundation for the four goals of life: right conduct (Dharma), prosperity (Artha), fulfilment (Kama) and liberation (Moksha). Swasthavritta sets out the rules and routines that maintain that health. Modern medicine knows the same field as preventive and social medicine, or community medicine.',
+      'The department puts these principles into practice through naturopathy, yoga, diet and acupuncture. Care begins with a consultation covering your lifestyle, medical history and emotional state, along with a physical examination. If you already take medicines, tell the doctor, so that your care is planned around them.',
+    ],
+    related: { label: 'Yoga timings and sessions', href: '/yoga-naturopathy' },
+    groupsEyebrow: 'Naturopathy & diet',
+    groupsTitle: 'Natural therapies and food that support healing',
+    groupsIntro:
+      'Naturopathy works with nature, and with the body’s own ability to heal. It looks at the person as a whole and aims to address the root cause of an illness, not only its symptoms.',
+    groups: [
+      { title: 'Hydrotherapy', items: ['Immersion bath', 'Spinal bath', 'Hip bath', 'Arm and foot bath', 'Steam bath'], note: 'The healing potential of water, used in different forms.' },
+      { title: 'Mud therapy', items: ['Full-body mud bath', 'Mud packs', 'Fomentations'], note: 'Mud, one of the five elements of nature, applied to the body.' },
+      { title: 'Manual therapy', items: ['Oil massage', 'Salt glow massage'], note: 'Hands-on therapies that support better blood circulation.' },
+      { title: 'Fasting therapy', items: ['Specific juices', 'Vegetable soups'], note: 'Therapeutic fasting that rests the digestive system, planned to suit your condition.' },
+      {
+        title: 'Naturopathic diet',
+        items: [
+          'Fresh raw vegetables and seasonal fruits',
+          'Steamed and cooked vegetables',
+          'Fresh herbs and spices',
+          'Whole grains',
+          'Legumes and pulses',
+          'Milk, curd and buttermilk',
+          'Water, herbal teas and fresh juices',
+        ],
+        note: 'Food as close to its natural state as possible, free of chemical additives and preservatives, and cooked in ways that keep its nutrients.',
+      },
+    ],
+    procedures: {
+      eyebrow: 'Yoga therapy',
+      title: 'Yoga practices',
+      intro: 'Yoga used as a therapeutic tool within your treatment, taught so that you can continue the practice at home.',
+      items: [
+        {
+          name: 'Yogic Kriya',
+          body: 'Cleansing practices that act mainly on the respiratory and digestive systems.',
+          points: [
+            'Neti (Jala Neti and rubber Neti) clears mucus from the nasal passage so that air flows freely',
+            'Vaman Dhauti cleanses the upper digestive tract',
+            'Laghu Shankha Prakshalana cleanses the digestive tract and colon',
+          ],
+        },
+        {
+          name: 'Yogasana',
+          body: 'Postures that build strength, awareness and stability in body and mind, including asanas chosen for specific conditions.',
+          points: [
+            'Stretches and strengthens the major muscle groups and improves flexibility',
+            'Supports blood circulation, metabolism and the working of the internal organs',
+            'Encourages good posture and spinal alignment',
+            'Relaxes the nervous system and brings calm',
+          ],
+        },
+        {
+          name: 'Pranayama',
+          body: 'Conscious control of the breath, taught correctly so that it becomes a lasting habit.',
+          points: [
+            'Helps shift the nervous system from fight-or-flight to a calmer state',
+            'Supports the breathing capacity of the lungs',
+            'Supports heart health and healthy blood pressure',
+            'Brings mental clarity, inner peace and balance',
+          ],
+        },
+        {
+          name: 'Relaxation',
+          body: 'Yoga Nidra, a guided deep relaxation technique.',
+          points: ['A helpful tool for coping with day-to-day stress', 'Learn it here and continue the practice at home'],
+        },
+      ],
+    },
+    clinics: {
+      eyebrow: 'Acupuncture',
+      title: 'Where acupuncture may help',
+      intro:
+        'Acupuncture, a key component of Traditional Chinese Medicine, uses very fine needles inserted through the skin at specific points on the body. In the traditional view it restores the flow of energy, known as Qi (Chi). In modern terms, the needles are thought to stimulate sensory nerves and prompt the release of endorphins, the body’s natural pain-relieving hormones. Our doctors will advise whether it suits you, alongside your regular treatment.',
+      items: [
+        { name: 'Pain, joints & muscles', items: ['Arthritis', 'Back pain', 'Neck pain', 'Muscle sprain', 'Fibromyalgia', 'Sciatica', 'Headaches', 'Migraine'] },
+        { name: 'Respiratory & ENT', items: ['Asthma', 'Bronchitis', 'Common cold', 'Sinusitis', 'Tonsillitis', 'Allergies', 'Tinnitus', 'Vertigo', 'Throat congestion'] },
+        { name: 'Digestive', items: ['Abdominal pain', 'Constipation', 'Indigestion', 'Irritable bowel syndrome', 'Acidity', 'Gastritis'] },
+        { name: 'Women’s health', items: ['PCOS / PCOD', 'Dysmenorrhoea', 'Irregular periods', 'Premenstrual symptoms', 'Menopausal symptoms'] },
+        { name: 'Mind & sleep', items: ['Stress', 'Anxiety', 'Depression', 'Nervousness', 'Insomnia'] },
+        { name: 'General', items: ['Hypertension', 'Hypothyroidism', 'Chronic fatigue', 'Urinary incontinence'] },
+      ],
+    },
+    closing: {
+      quote: 'Protect the health of the healthy, and prevent disease.',
+      translation: 'The first aim of Ayurveda',
+    },
+  },
 };
 
 /** WordPress doctor-department slugs that differ from the OPD department slugs. */
@@ -596,17 +693,13 @@ const doctorDepartmentAliases: Record<string, string> = {
   swasthavritha: 'swasthavritta',
 };
 
-const opdCardSlugs = ['swasthavritta'];
-
 /**
- * Where a doctor's "View department" link goes: the department page, its card
- * on /opd when it has no page yet, the Yoga & Naturopathy page, or nowhere for non-OPD departments
- * (Agada Tantra, Dravyaguna, Roganidana, Hospital Administration).
+ * Where a doctor's "View department" link goes: the department page, the
+ * Yoga & Naturopathy page, or nowhere for non-OPD departments (Agada Tantra, Dravyaguna, Roganidana, Hospital Administration).
  */
 export function departmentHref(doctorDepartmentSlug: string): string | null {
   const slug = doctorDepartmentAliases[doctorDepartmentSlug] ?? doctorDepartmentSlug;
   if (slug in departmentDetails) return `/opd/${slug}`;
-  if (opdCardSlugs.includes(slug)) return `/opd#${slug}`;
   if (slug === 'yoga') return '/yoga-naturopathy';
   return null;
 }

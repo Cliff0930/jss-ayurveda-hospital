@@ -109,7 +109,7 @@ export function WasteDashboard({ data }: { data: WasteData }) {
                     )}
                   >
                     {entry.label}
-                    <span className="ml-1.5 opacity-80">
+                    <span className="ml-1.5">
                       {entry.rows.length} {entry.rows.length === 1 ? 'mo' : 'mos'}
                     </span>
                   </button>
