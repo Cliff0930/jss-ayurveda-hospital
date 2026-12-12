@@ -52,6 +52,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   kayachikitsa: {
     formalName: 'Department of Kayachikitsa',
     headline: 'Internal medicine for body and mind',
+    image: photo.kayachikitsaConsultation,
+    imageAlt: 'A doctor listening to a patient’s chest with a stethoscope',
+    imagePosition: '66% top',
     intro: [
       'Kayachikitsa, the foremost branch of Ashtanga Ayurveda, is the Ayurvedic counterpart of General and Internal Medicine. It covers the complete management of disorders affecting the body and mind through a holistic, individualised approach.',
       'Kaya refers to the body and its metabolic functions, particularly Agni (the digestive fire); Chikitsa means treatment. Ayurveda holds the balance of Vata, Pitta and Kapha, and the proper functioning of Agni, to be fundamental to health. Disturbances in these are important contributors to how disease appears and progresses.',
@@ -293,8 +296,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   'prasooti-streeroga': {
     formalName: 'Department of PG Studies in Prasuti Tantra & Stree Roga',
     headline: "Women's health at every stage of life",
-    image: photo.specialitiesBanner,
-    imageAlt: 'Consultants reviewing a patient at JSS Ayurveda Hospital',
+    image: photo.prasootiConsultation,
+    imageAlt: 'A pregnant woman with her mother having her blood pressure checked by a doctor',
+    imagePosition: '67% top',
     intro: [
       'Prasuti Tantra is the Ayurvedic science of pregnancy, childbirth and maternal care; Stree Roga covers diseases of the female reproductive system.',
       "The department offers comprehensive Ayurvedic and evidence-based care for women from adolescence through the reproductive years, pregnancy, childbirth and menopause — integrating classical principles with modern diagnostics and treatment to support reproductive health, well-being and quality of life.",

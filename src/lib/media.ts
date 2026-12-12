@@ -119,6 +119,9 @@ export const photo = {
   legacyBanner: photoFile('a-06-legacy-banner.webp'),
   founderPortrait: photoFile('a-07-founder-portrait-hd.webp'),
   mahavidyapeethaBuilding: photoFile('a-08-mahavidyapeetha-building.webp'),
+  /** AI-generated; the doctor is turned away so nobody passes for a real consultant. */
+  kayachikitsaConsultation: photoFile('d-09-kayachikitsa-consultation.webp'),
+  prasootiConsultation: photoFile('d-12-prasooti-consultation.webp'),
   shalyaConsultation: photoFile('d-10-shalya-consultation.webp'),
   kaumarabhrityaConsultation: photoFile('d-11-kaumarabhritya-consultation.webp'),
 
@@ -160,6 +163,8 @@ export const photo = {
   clinicManasaRoga: photoFile('s-11-manasa-roga-hd.webp'),
   clinicNeuro: photoFile('s-12-neuro-hd.webp'),
   clinicMaggotDebridement: photoFile('s-13-maggot-debridement-hd.webp'),
+  /** Left side darkened in the file: a white coat sits behind the heading. */
+  specialitiesHero: photoFile('s-14-specialities-hero.webp'),
 
   /** W-01 to W-07 — wellness programs, AI-generated (Dec 2026). */
   programPanchakarma: photoFile('w-01-panchakarma.webp'),
