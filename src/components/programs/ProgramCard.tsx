@@ -24,19 +24,21 @@ export function ProgramCard({ program, index }: { program: WellnessProgram; inde
       className="overflow-hidden rounded-[2rem] border border-sand-200 bg-white shadow-soft"
     >
       <div className={cn('grid lg:grid-cols-2', flip && 'lg:[direction:rtl]')}>
-        <div className="relative min-h-[16rem] lg:min-h-full">
+        <div className="relative min-h-[16rem] lg:min-h-full lg:[direction:ltr]">
           <Image
             src={program.image}
             alt=""
             fill
-            sizes="(min-width: 1024px) 40rem, 100vw"
+            sizes="(min-width: 1024px) 75rem, 100vw"
+            quality={90}
             className="object-cover"
+            style={{ objectPosition: program.imagePosition }}
           />
           <div
             aria-hidden
             className="absolute inset-0 bg-gradient-to-t from-jade-950/70 via-jade-950/10 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-jade-950/20"
           />
-          <span className="absolute left-6 top-6 inline-flex items-center gap-1.5 rounded-full bg-turmeric-400/95 px-3 py-1.5 text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-jade-950">
+          <span className="absolute left-6 bottom-6 inline-flex items-center gap-1.5 rounded-full bg-turmeric-400/95 px-3 py-1.5 text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-jade-950">
             <Icon.clock className="h-3 w-3" aria-hidden />
             {program.duration}
           </span>

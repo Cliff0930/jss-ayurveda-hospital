@@ -1,4 +1,4 @@
-import { media, photo } from '@/lib/media';
+import { photo } from '@/lib/media';
 import type { IconName } from '@/components/ui/Icons';
 
 /**
@@ -221,31 +221,31 @@ export const programs = [
     title: 'Panchakarma',
     duration: '5–14 Days',
     body: 'Complete purification of body and mind — removing accumulated toxins, restoring dosha balance and renewing every cell. The cornerstone of Ayurvedic healing.',
-    image: media.panchakarma,
+    image: photo.programPanchakarma,
   },
   {
     title: 'Detoxification',
     duration: '5–14 Days',
     body: 'Targeted deep cleanse through Virechana, Basti and Abhyanga — eliminating deep-seated impurities from the digestive and lymphatic systems.',
-    image: media.oils,
+    image: photo.programDetoxification,
   },
   {
     title: 'Weight Loss',
     duration: '7–14 Days',
     body: 'Natural, lasting weight management through Udwarthana, Ayurvedic diet discipline, yoga and Panchakarma therapies.',
-    image: media.yoga,
+    image: photo.programWeightLoss,
   },
   {
     title: 'Rejuvenation (Rasayana)',
     duration: '5–14 Days',
     body: 'Rebuild vitality and restore youthfulness through Rasayana therapies including Shirodhara, Snehapana and medicated oil treatments.',
-    image: media.shirodhara,
+    image: photo.programRasayana,
   },
   {
     title: 'Stress Management',
     duration: 'Minimum 3 Days',
     body: 'A carefully structured program using Shirodhara, Abhyanga, Talam and Yoga Nidra to calm the nervous system and restore inner peace.',
-    image: media.spaRelax,
+    image: photo.programStressManagement,
   },
 ] as const;
 

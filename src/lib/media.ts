@@ -161,6 +161,15 @@ export const photo = {
   clinicNeuro: photoFile('s-12-neuro-hd.webp'),
   clinicMaggotDebridement: photoFile('s-13-maggot-debridement-hd.webp'),
 
+  /** W-01 to W-07 — wellness programs, AI-generated (Dec 2026). */
+  programPanchakarma: photoFile('w-01-panchakarma.webp'),
+  programDetoxification: photoFile('w-02-detoxification.webp'),
+  programWeightLoss: photoFile('w-03-weight-loss.webp'),
+  programRasayana: photoFile('w-04-rasayana.webp'),
+  programStressManagement: photoFile('w-05-stress-management.webp'),
+  programVasanthaVamana: photoFile('w-06-vasantha-vamana.webp'),
+  programMigraineRelief: photoFile('w-07-migraine-relief.webp'),
+
   /** T-01 / T-04 — Treatments. */
   treatmentsBanner: photoFile('t-01-treatments-banner.webp'),
   panchakarmaBand: photoFile('t-04-panchakarma-band.webp'),

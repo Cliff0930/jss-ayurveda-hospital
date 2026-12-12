@@ -1,4 +1,4 @@
-import { media } from '@/lib/media';
+import { photo } from '@/lib/media';
 
 /**
  * Wellness programs and tariffs, transcribed from the WordPress
@@ -27,6 +27,7 @@ export type WellnessProgram = {
   tariffs?: Tariff[];
   idealFor?: string[];
   image: string;
+  imagePosition?: string;
   featured?: boolean;
 };
 
@@ -53,7 +54,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 26000, 7: 36400, 14: 72800 } },
       { ward: 'Ultra Deluxe', prices: { 5: 27000, 7: 37800, 14: 75600 } },
     ],
-    image: media.panchakarma,
+    image: photo.programPanchakarma,
+    imagePosition: '63% center',
     featured: true,
   },
   {
@@ -77,7 +79,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 23000, 7: 32200, 14: 64400 } },
       { ward: 'Ultra Deluxe', prices: { 5: 24500, 7: 34300, 14: 68600 } },
     ],
-    image: media.shirodhara,
+    image: photo.programRasayana,
+    imagePosition: '40% center',
     featured: true,
   },
   {
@@ -101,7 +104,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 27500, 7: 38500, 14: 77000 } },
       { ward: 'Ultra Deluxe', prices: { 5: 28500, 7: 39900, 14: 79800 } },
     ],
-    image: media.spaRelax,
+    image: photo.programStressManagement,
+    imagePosition: '88% center',
     featured: true,
   },
   {
@@ -118,7 +122,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       'Herbal medication',
     ],
     idealFor: ['Respiratory conditions', 'Chronic allergies', 'Skin diseases', 'Kapha body types'],
-    image: media.herbs,
+    image: photo.programVasanthaVamana,
+    imagePosition: '92% center',
   },
   {
     slug: 'migraine-relief',
@@ -128,7 +133,8 @@ export const wellnessPrograms: WellnessProgram[] = [
     description:
       'Addresses root causes of migraines using Nasya, Shirodhara and personalised herbal treatment.',
     includes: ['Nasya therapy', 'Shirodhara', 'Thalam', 'Personalised herbal medication', 'Diet and lifestyle plan'],
-    image: media.shirodharaVessel,
+    image: photo.programMigraineRelief,
+    imagePosition: '60% center',
   },
 ];
 

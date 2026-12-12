@@ -35,19 +35,23 @@ export function Programs() {
             >
               <Link
                 href="/wellness-packages"
-                className="group relative flex h-full min-h-[19rem] flex-col justify-end overflow-hidden rounded-card"
+                className="group relative flex h-full min-h-[27rem] flex-col justify-end overflow-hidden rounded-card bg-jade-950"
               >
-                <Image
-                  src={program.image}
-                  alt=""
-                  fill
-                  sizes={index === 0 ? '(min-width: 640px) 44rem, 90vw' : '(min-width: 1024px) 22rem, 45vw'}
-                  className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
-                />
-                <div
-                  aria-hidden
-                  className="absolute inset-0 bg-[linear-gradient(180deg,rgb(10_31_24/0.15)_25%,rgb(10_31_24/0.9)_100%)]"
-                />
+                <div className="absolute inset-x-0 top-0 h-[17rem] overflow-hidden">
+                  <Image
+                    src={program.image}
+                    alt=""
+                    fill
+                    sizes={index === 0 ? '(min-width: 640px) 56rem, 235vw' : '(min-width: 1024px) 26rem, (min-width: 640px) 50vw, 110vw'}
+                    quality={90}
+                    className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
+                    style={{ objectPosition: index === 0 ? '63% center' : undefined }}
+                  />
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 bg-[linear-gradient(180deg,rgb(10_31_24/0)_50%,var(--color-jade-950)_100%)]"
+                  />
+                </div>
 
                 <div className="relative p-6 md:p-7">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-turmeric-400/95 px-3 py-1 text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-jade-950">
