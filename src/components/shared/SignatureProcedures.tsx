@@ -1,12 +1,16 @@
 import { Icon } from '@/components/ui/Icons';
 import { Reveal } from '@/components/ui/Reveal';
 import { signatureProcedures } from '@/content/clinical';
+import { cn } from '@/lib/utils';
 
-export function SignatureProcedures({ className }: { className?: string }) {
+export type SignatureProcedureSlug = (typeof signatureProcedures)[number]['slug'];
+
+export function SignatureProcedures({ className, only }: { className?: string; only?: SignatureProcedureSlug }) {
+  const shown = signatureProcedures.filter((procedure) => !only || procedure.slug === only);
   return (
     <div className={className}>
-      <div className="grid gap-5 lg:grid-cols-2">
-        {signatureProcedures.map((procedure, index) => {
+      <div className={cn('grid gap-5', !only && 'lg:grid-cols-2')}>
+        {shown.map((procedure, index) => {
           const Glyph = Icon[procedure.icon];
           return (
             <Reveal key={procedure.slug} delay={index * 100}>
@@ -46,7 +50,7 @@ export function SignatureProcedures({ className }: { className?: string }) {
                 </dl>
 
                 {'calendar' in procedure ? (
-                  <details className="group mt-6 rounded-xl border border-sand-50/15">
+                  <details open={Boolean(only)} className="group mt-6 rounded-xl border border-sand-50/15">
                     <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-[0.875rem] font-semibold text-sand-50 [&::-webkit-details-marker]:hidden">
                       <span className="flex items-center gap-2">
                         <Icon.calendar className="h-4 w-4 text-turmeric-300" aria-hidden />

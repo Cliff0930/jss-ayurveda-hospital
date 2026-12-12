@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import { CtaBand } from '@/components/shared/CtaBand';
+import { SignatureProcedures } from '@/components/shared/SignatureProcedures';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icons';
 import { PageHero } from '@/components/ui/PageHero';
@@ -49,6 +50,9 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
 
   const contents = [
     { id: 'services', label: detail.groupsEyebrow },
+    detail.signatureProcedure
+      ? { id: detail.signatureProcedure.slug, label: detail.signatureProcedure.eyebrow }
+      : null,
     detail.procedures ? { id: 'procedures', label: detail.procedures.title } : null,
     detail.clinics ? { id: 'clinics', label: detail.clinics.title } : null,
   ].filter((entry): entry is { id: string; label: string } => entry !== null);
@@ -207,6 +211,20 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
           )}
         </div>
       </Section>
+
+      {/* Signature procedure */}
+      {detail.signatureProcedure ? (
+        <Section tone="cream">
+          <div className="container-page">
+            <SectionHeading
+              eyebrow={detail.signatureProcedure.eyebrow}
+              title={detail.signatureProcedure.title}
+              intro={detail.signatureProcedure.intro}
+            />
+            <SignatureProcedures className="mt-12" only={detail.signatureProcedure.slug} />
+          </div>
+        </Section>
+      ) : null}
 
       {/* Procedures */}
       {detail.procedures ? (

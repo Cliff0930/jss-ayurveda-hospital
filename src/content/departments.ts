@@ -1,3 +1,4 @@
+import type { SignatureProcedureSlug } from '@/components/shared/SignatureProcedures';
 import { photo } from '@/lib/media';
 
 /**
@@ -42,6 +43,7 @@ export type DepartmentDetail = {
     image?: { src: string; alt: string };
     items: { name: string; body?: string }[];
   };
+  signatureProcedure?: { slug: SignatureProcedureSlug; eyebrow: string; title: string; intro: string };
   clinics?: { title: string; intro?: string; items: DepartmentClinic[] };
   closing?: { quote: string; translation?: string; body?: string };
 };
@@ -548,6 +550,12 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
           body: "Disease-specific procedures tailored to each child's age, health and clinical needs, after medical assessment.",
         },
       ],
+    },
+    signatureProcedure: {
+      slug: 'swarnaprashana',
+      eyebrow: 'Swarnaprashana',
+      title: 'Monthly Swarnaprashana for children',
+      intro: 'Given at the hospital every month on Pushya Nakshatra day, with a paediatric health check and guidance for parents.',
     },
     clinics: {
       title: 'AYURVANI — satellite OPD',
