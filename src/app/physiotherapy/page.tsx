@@ -24,6 +24,7 @@ export default function PhysiotherapyPage() {
         title="Modern rehabilitation, classical healing"
         crumbs={[{ label: 'About', href: '/about' }, { label: 'Physiotherapy' }]}
         image={photo.physiotherapyBanner}
+        imagePosition="73% 25%"
         intro={physiotherapy.intro}
       >
         <ButtonLink href="/contact" variant="secondary" arrow>

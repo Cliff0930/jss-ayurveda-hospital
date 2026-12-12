@@ -30,7 +30,8 @@ export default async function OpdPage() {
         eyebrow="OPD & Departments"
         title="Expert Ayurvedic care across every speciality"
         crumbs={[{ label: 'OPD & Departments' }]}
-        image={photo.opdBanner}
+        image={photo.opdWelcome}
+        imagePosition="62% top"
         intro="Every OPD department is led by qualified specialists who combine the depth of classical Ayurveda with the precision of modern diagnostic methods."
       >
         <div className="flex flex-wrap gap-3">

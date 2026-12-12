@@ -114,6 +114,8 @@ export const photo = {
   campusPortrait: photoFile('a-02-campus-portrait.webp'),
   hospitalEntrance: photoFile('a-02-hospital-entrance-graded.webp'),
   campusAerial: photoFile('a-03-campus-aerial.webp'),
+  /** Yoga & Naturopathy hero — AI-generated. */
+  pranayamaHero: photoFile('y-02-pranayama-hero.webp'),
 
   /** A-06 / A-07 — JSS Mahavidyapeetha. */
   legacyBanner: photoFile('a-06-legacy-banner.webp'),
@@ -133,7 +135,7 @@ export const photo = {
   ingredients3: photoFile('a-12-ingredients-3.webp'),
 
   /** A-14 / A-15 — Physiotherapy. */
-  physiotherapyBanner: photoFile('a-14-physiotherapy-banner.webp'),
+  physiotherapyBanner: photoFile('a-14-physiotherapy-walking.webp'),
   physiotherapyBand: photoFile('a-15-physiotherapy-band.webp'),
 
   /** Facilities — clinical care units, supplied by the hospital Nov 2026 (WhatsApp, 1280×960). */
@@ -142,6 +144,9 @@ export const photo = {
   unitNewbornCare: photoFile('f-12-newborn-care.webp'),
   /** O-01 / O-02 — OPD & Departments. */
   opdBanner: photoFile('o-01-opd-banner.webp'),
+  /** AI-generated heroes, wall extended on the left for the copy. opdBanner and heroHospitalFront are the real photos they replaced. */
+  opdWelcome: photoFile('o-04-opd-welcome.webp'),
+  contactReception: photoFile('c-01-contact-reception.webp'),
   opdPortrait: photoFile('o-02-consultation-portrait.webp'),
 
   /** D-01 — Shalyatantra operation theatre, from the hospital's About document (Nov 2026, 940×627). */
@@ -168,6 +173,8 @@ export const photo = {
 
   /** W-01 to W-07 — wellness programs, AI-generated (Dec 2026). */
   programPanchakarma: photoFile('w-01-panchakarma.webp'),
+  /** Enlarged crop of w-01 for the tall card on /wellness-packages. */
+  programPanchakarmaPortrait: photoFile('w-01-panchakarma-portrait.webp'),
   programDetoxification: photoFile('w-02-detoxification.webp'),
   programWeightLoss: photoFile('w-03-weight-loss.webp'),
   programRasayana: photoFile('w-04-rasayana.webp'),

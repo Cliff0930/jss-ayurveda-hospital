@@ -22,7 +22,8 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="We are here for you"
         crumbs={[{ label: 'Contact Us' }]}
-        image={photo.heroHospitalFront}
+        image={photo.contactReception}
+        imagePosition="59% top"
         intro="Consult us directly at the OPD, online from home, or by email. Our team answers calls during OPD hours."
       />
 

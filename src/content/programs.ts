@@ -54,8 +54,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 26000, 7: 36400, 14: 72800 } },
       { ward: 'Ultra Deluxe', prices: { 5: 27000, 7: 37800, 14: 75600 } },
     ],
-    image: photo.programPanchakarma,
-    imagePosition: '63% center',
+    image: photo.programPanchakarmaPortrait,
+    imagePosition: '50% top',
     featured: true,
   },
   {
