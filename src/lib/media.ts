@@ -12,8 +12,8 @@ const upload = (path: string) => `${WP_URL}/wp-content/uploads/${path}`;
 
 export const media = {
   // Identity
-  logo: '/photos/jss-ayurveda-hospital-logo.png',
-  logoWhite: upload('2026/03/JSS_Ayurveda_hospital_Mysuru_logo3-white.webp'),
+  logo: '/photos/jss-ayurveda-hospital-logo-dec26.png',
+  logoWhite: '/photos/jss-ayurveda-hospital-logo-white-dec26.png',
   nabh: upload('2026/07/nabh-accredited-logo.webp'),
   hospitalMark: upload('2026/07/jssah-logo.webp'),
   favicon: upload('2026/03/cropped-site-icon.webp'),
