@@ -1,34 +1,41 @@
 import type { IconName } from '@/components/ui/Icons';
 import { photo } from '@/lib/media';
 
-/** Accommodation options, from the WordPress "Facilities & Rooms" page. */
+/** Accommodation options, as described by the hospital. */
 export const rooms = [
   {
     slug: 'general-ward',
     name: 'General Ward',
-    body: 'Spacious, naturally lit rooms with suction connection, bedside locker and shared washroom. Comfortable and affordable.',
-    features: ['Natural light', 'Bedside locker', 'Suction connection', 'Shared washroom'],
+    body: 'Fifteen beds in one spacious, naturally lit ward. Comfortable and affordable.',
+    features: ['15 beds', 'Natural light', 'Bedside locker', 'Suction connection', 'Shared washroom'],
     imageSlot: 'room-general',
   },
   {
+    slug: 'standard-ward',
+    name: 'Standard Ward',
+    body: 'Single-occupancy accommodation with a common washroom shared between seven beds.',
+    features: ['Single occupancy', 'Common washroom'],
+    imageSlot: 'room-standard',
+  },
+  {
     slug: 'semi-special-ward',
-    name: 'Semi-Special Ward',
-    body: '2+2 bed rooms with attached washroom, natural light, bedside locker and space for one attendant.',
-    features: ['Attached Washroom', 'Natural light', 'Bedside locker', 'Space for one attendant'],
+    name: 'Semi Special Ward',
+    body: 'Twin-sharing room with attached washroom, natural light, bedside locker and space for one attendant.',
+    features: ['Twin sharing', 'Attached washroom', 'Natural light', 'Bedside locker', 'Space for one attendant'],
     imageSlot: 'room-semi-special',
   },
   {
-    slug: 'special-ward',
-    name: 'Special Ward',
-    body: 'Single-occupancy private room, conveniently located close to the treatment area.',
-    features: ['Single occupancy', 'Private washroom', 'Close to therapy wing', 'Attendant seating'],
+    slug: 'special-room',
+    name: 'Special Room',
+    body: 'Single-occupancy room with TV and AC, adjacent to the therapy section.',
+    features: ['Single occupancy', 'TV', 'AC', 'Private washroom', 'Next to the therapy section'],
     imageSlot: 'room-special',
   },
   {
     slug: 'ultra-deluxe',
-    name: 'Ultra Deluxe',
-    body: 'Wide single-occupancy room with TV, AC, natural light and a view of the Chamundi Hills. Adjacent to the treatment area.',
-    features: ['Maximum privacy', 'Premium furnishing', 'Sitting area', 'Garden outlook'],
+    name: 'Deluxe / Ultra Deluxe Room',
+    body: 'Spacious single-occupancy room with good interiors, TV, AC and a view of the Chamundi Hills. Adjacent to the therapy section.',
+    features: ['Chamundi Hills view', 'Spacious interiors', 'TV', 'AC', 'Next to the therapy section'],
     imageSlot: 'room-ultra-deluxe',
   },
 ] as const;
