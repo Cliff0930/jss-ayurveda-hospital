@@ -17,7 +17,7 @@ import { getDoctors } from '@/lib/wp/queries';
 export const metadata: Metadata = {
   title: 'OPD & Departments',
   description:
-    'Seven Ayurvedic OPD departments at JSS Ayurveda Hospital, Mysuru, from Kayachikitsa and Panchakarma to Shalyatantra. Monday to Saturday, 8:00 AM to 4:30 PM.',
+    'Eight Ayurvedic OPD departments at JSS Ayurveda Hospital, Mysuru, from Kayachikitsa and Panchakarma to Shalyatantra. Monday to Saturday, 8:00 AM to 4:30 PM.',
 };
 
 export default async function OpdPage() {
@@ -109,7 +109,7 @@ export default async function OpdPage() {
         <div className="container-page">
           <SectionHeading
             eyebrow="OPD Departments"
-            title="Seven departments, one campus"
+            title="Eight departments, one campus"
             intro={opdInfo.summary}
             align="center"
           />

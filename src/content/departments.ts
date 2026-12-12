@@ -1,4 +1,5 @@
 import type { SignatureProcedureSlug } from '@/components/shared/SignatureProcedures';
+import { consultantOpdDays } from '@/content/clinical';
 import { photo } from '@/lib/media';
 
 /**
@@ -686,6 +687,71 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
       translation: 'The first aim of Ayurveda',
     },
   },
+  // From the department's scope of service and its OPD notice (December 2026).
+  // The notice's "treated successfully" claim, its mention of cancer (not in the
+  // scope of service) and the doctors' personal numbers are left out.
+  'visha-chikitsa': {
+    formalName: 'Department of Agadatantra evum Vidhi Vaidyaka',
+    headline: 'Ayurvedic care for the effects of everyday toxins',
+    image: photo.vishaChikitsaConsultation,
+    imageAlt: 'A doctor examining the skin on a patient’s forearm',
+    imagePosition: '62% 15%',
+    intro: [
+      'Visha Chikitsa, also known as Agadatantra, is one of the eight branches of Ayurveda. It focuses on diseases caused by poisons and toxins of every kind.',
+      'These may come from an unhealthy environment, adulterated food, or the bites and stings of creatures, and may be linked to hormonal imbalance. Household chemicals, pesticides, processed food and polluted air and water are everyday examples.',
+      'In this newly opened OPD, qualified and experienced physicians assess how these exposures may be contributing to your condition and plan Ayurvedic care to suit you. If you already take medicines or are under another doctor’s care, tell the physician and carry on with that treatment.',
+    ],
+    groupsEyebrow: 'Scope of service',
+    groupsTitle: 'Health problems that may be linked to toxins',
+    groups: [
+      {
+        title: 'Bites & stings',
+        items: ['Insect bites and stings', 'Complications after bites and stings', 'Complications after snake bite'],
+        note: 'A fresh snake bite or suspected poisoning is an emergency. Go to the nearest emergency hospital at once; do not wait for an OPD visit.',
+      },
+      { title: 'Skin', items: ['Skin diseases', 'Contact dermatitis'] },
+      { title: 'Allergies', items: ['Skin allergies', 'Respiratory allergies'] },
+      {
+        title: 'Drug-induced toxicity',
+        items: ['Unwanted effects of medicines'],
+        note: 'Do not stop a prescribed medicine on your own. Bring your prescriptions to the consultation.',
+      },
+      {
+        title: 'Cumulative & combined toxins',
+        classical: 'Dushi Visha, Gara Visha',
+        items: ['Disorders from toxins that build up over time', 'Disorders from harmful combinations'],
+      },
+      { title: 'Work-related', items: ['Occupational health problems'] },
+      { title: 'Autoimmune', items: ['Autoimmune diseases'] },
+      { title: 'Hormonal', items: ['Thyroid disorders', 'PCOD', 'Other endocrine disorders'] },
+    ],
+    procedures: {
+      eyebrow: 'Everyday exposure',
+      title: 'Where toxins come from',
+      intro: 'Tell the doctor about any of these that are part of your daily life or work.',
+      items: [
+        { name: 'Household products', body: 'Cosmetics, detergents and bathroom cleaners.' },
+        { name: 'Pesticides', body: 'Contact at home, on the farm or through food.' },
+        { name: 'Food', body: 'Adulterated food, and too much junk or processed food.' },
+        { name: 'Air and water', body: 'Polluted air and polluted water.' },
+      ],
+    },
+    clinics: {
+      eyebrow: 'Consultants',
+      title: 'Who to see, and when',
+      items: [
+        {
+          name: 'Visha Chikitsa OPD, Room 8',
+          body: 'Call the hospital to confirm your consultant’s day before you visit.',
+          facts: [
+            { label: 'Dr. Pallavi Y.C.', value: consultantOpdDays['dr-pallavi-y-c'] },
+            { label: 'Dr. Shashi Bindu', value: consultantOpdDays['dr-shashi-bindu'] },
+            { label: 'Dr. Rinchu R.S.', value: consultantOpdDays['dr-rinchu-r-s'] },
+          ],
+        },
+      ],
+    },
+  },
 };
 
 /** WordPress doctor-department slugs that differ from the OPD department slugs. */
@@ -693,11 +759,13 @@ const doctorDepartmentAliases: Record<string, string> = {
   'shalakya-tantra': 'shalakyatantra',
   'shalya-tantra': 'shalyatantra',
   swasthavritha: 'swasthavritta',
+  'agada-tantra': 'visha-chikitsa',
 };
 
 /**
  * Where a doctor's "View department" link goes: the department page, the
- * Yoga & Naturopathy page, or nowhere for non-OPD departments (Agada Tantra, Dravyaguna, Roganidana, Hospital Administration).
+ * Yoga & Naturopathy page, or nowhere for non-OPD departments
+ * (Dravyaguna, Roganidana, Hospital Administration).
  */
 export function departmentHref(doctorDepartmentSlug: string): string | null {
   const slug = doctorDepartmentAliases[doctorDepartmentSlug] ?? doctorDepartmentSlug;

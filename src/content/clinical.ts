@@ -114,6 +114,23 @@ export const departments = [
       'Neonatal care',
     ],
   },
+  {
+    slug: 'visha-chikitsa',
+    name: 'Visha Chikitsa',
+    english: 'Toxicology',
+    icon: 'shield' as IconName,
+    body: 'Also known as Agadatantra, one of the eight branches of Ayurveda. It focuses on diseases caused by poisons and toxins, from the environment and adulterated food to bites and stings.',
+    listTitle: 'Scope of service',
+    list: [
+      'Bites, stings and their complications',
+      'Skin diseases and contact dermatitis',
+      'Allergies, including respiratory allergies',
+      'Drug-induced toxicity',
+      'Dushi Visha and Gara Visha — disorders from cumulative and combined toxins',
+      'Occupational health problems',
+      'Autoimmune diseases',
+    ],
+  },
 ] as const;
 
 export const opdInfo = {

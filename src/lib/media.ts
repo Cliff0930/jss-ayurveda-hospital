@@ -115,7 +115,7 @@ export const photo = {
   hospitalEntrance: photoFile('a-02-hospital-entrance-graded.webp'),
   campusAerial: photoFile('a-03-campus-aerial.webp'),
   /** Yoga & Naturopathy hero — AI-generated. */
-  pranayamaHero: photoFile('y-02-pranayama-hero.webp'),
+  meditationHero: photoFile('y-03-meditation-hero.webp'),
 
   /** A-06 / A-07 — JSS Mahavidyapeetha. */
   legacyBanner: photoFile('a-06-legacy-banner.webp'),
@@ -130,6 +130,8 @@ export const photo = {
   swasthavrittaConsultation: photoFile('d-13-swasthavritta-consultation.webp'),
   /** Shalakyatantra hero — AI-generated. */
   shalakyaEyeExamination: photoFile('d-14-shalakya-eye-examination.webp'),
+  /** Visha Chikitsa hero — AI-generated. */
+  vishaChikitsaConsultation: photoFile('d-15-visha-chikitsa-examination.webp'),
 
   /** A-10 / A-11 / A-12 — JSS Ayur Pharma. */
   ayurPharmaBanner: photoFile('a-10-ayur-pharma-herbs.webp'),

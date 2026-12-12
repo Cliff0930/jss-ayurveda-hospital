@@ -32,6 +32,8 @@ const departmentMeta: Record<string, string> = {
     'Kaumarabhritya (Paediatrics) at JSS Ayurveda Hospital, Mysuru: Ayurvedic care for children, including development, immunity and monthly Swarnaprashana.',
   swasthavritta:
     'Swasthavritta and Yoga at JSS Ayurveda Hospital, Mysuru: preventive Ayurvedic care with naturopathy, hydrotherapy, yoga, diet guidance and acupuncture.',
+  'visha-chikitsa':
+    'Visha Chikitsa (Toxicology) OPD at JSS Ayurveda Hospital, Mysuru: Ayurvedic care for allergies, skin, hormonal and other problems linked to everyday toxins.',
 };
 
 const withPages = departments.filter((department) => department.slug in departmentDetails);
@@ -281,7 +283,9 @@ export default async function DepartmentPage({ params }: { params: Promise<Param
                     ? 'grid gap-4 sm:grid-cols-2'
                     : detail.procedures.items.some((item) => item.points)
                       ? 'mt-12 grid gap-4 sm:grid-cols-2'
-                      : 'mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
+                      : detail.procedures.items.length === 4
+                        ? 'mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4'
+                        : 'mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
                 }
               >
                 {detail.procedures.items.map((item, index) => (
