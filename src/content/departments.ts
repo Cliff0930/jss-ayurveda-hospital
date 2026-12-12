@@ -593,8 +593,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   swasthavritta: {
     formalName: 'Department of Swasthavritta & Yoga',
     headline: 'Staying well, the Ayurvedic way',
-    image: photo.pranayamaHero,
-    imagePosition: '71% 15%',
+    image: photo.swasthavrittaConsultation,
+    imageAlt: 'A doctor explaining healthy food choices to a couple at a table of fresh fruit and grains',
+    imagePosition: '54% 20%',
     intro: [
       'The first aim of Ayurveda is to protect the health of healthy people and to prevent disease. Swasthavritta is the branch devoted to it.',
       'Ayurveda regards health as the foundation for the four goals of life: right conduct (Dharma), prosperity (Artha), fulfilment (Kama) and liberation (Moksha). Swasthavritta sets out the rules and routines that maintain that health. Modern medicine knows the same field as preventive and social medicine, or community medicine.',

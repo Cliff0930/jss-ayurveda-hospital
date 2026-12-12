@@ -126,6 +126,8 @@ export const photo = {
   prasootiConsultation: photoFile('d-12-prasooti-consultation.webp'),
   shalyaConsultation: photoFile('d-10-shalya-consultation.webp'),
   kaumarabhrityaConsultation: photoFile('d-11-kaumarabhritya-consultation.webp'),
+  /** Swasthavritta hero — AI-generated. */
+  swasthavrittaConsultation: photoFile('d-13-swasthavritta-consultation.webp'),
 
   /** A-10 / A-11 / A-12 — JSS Ayur Pharma. */
   ayurPharmaBanner: photoFile('a-10-ayur-pharma-herbs.webp'),
