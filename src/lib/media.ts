@@ -105,7 +105,7 @@ export const photo = {
 
   /** H-08 — "Why Choose Us" panel, right column. */
   whyChooseUs: photoFile('h-08-why-choose-us.webp'),
-  /** H-11 — consultation, used by the homepage process steps and the FAQs banner. */
+  /** H-11 — consultation, used by the FAQs banner. */
   consultation: photoFile('h-11-consultation.webp'),
   onlineConsultationBanner: photoFile('o-03-online-consultation-banner.webp'),
 

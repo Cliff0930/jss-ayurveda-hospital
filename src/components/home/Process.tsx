@@ -1,4 +1,3 @@
-import { AiImage } from '@/components/ui/AiImage';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icons';
 import { Reveal } from '@/components/ui/Reveal';
@@ -6,7 +5,7 @@ import { Section, SectionHeading } from '@/components/ui/Section';
 import { process } from '@/content/home';
 import { contact } from '@/lib/site';
 
-export function Process({ showImage = true }: { showImage?: boolean }) {
+export function Process() {
   return (
     <Section tone="white">
       <div className="container-page">
@@ -17,19 +16,6 @@ export function Process({ showImage = true }: { showImage?: boolean }) {
               title="Treat Your Body with the Care of Nature"
               intro="Every patient at JSS Ayurveda Hospital receives daily personal attention from their assigned doctor — from the first consultation to the last session. You are never alone in this process."
             />
-
-            {showImage ? (
-              <Reveal delay={200}>
-                <div className="mt-10 overflow-hidden rounded-card border border-sand-200">
-                  <AiImage
-                    slot="consultation-room"
-                    className="aspect-4/3 w-full"
-                    sizes="(min-width: 1024px) 28rem, 90vw"
-                    showPrompt={false}
-                  />
-                </div>
-              </Reveal>
-            ) : null}
 
             <Reveal delay={280}>
               <div className="mt-6 flex flex-wrap items-center gap-4 rounded-card border border-jade-100 bg-jade-50 p-5">

@@ -109,7 +109,7 @@ export const imageSlots: ImageSlot[] = [
     id: 'consultation-room',
     label: 'Doctor consultation / Prakruti assessment',
     alt: 'Doctors in white coats talking with a patient at the bedside during a ward round',
-    usedOn: 'OPD, How it works',
+    usedOn: 'FAQs banner',
     width: 1400,
     height: 1000,
     prompt: `An Ayurvedic doctor performing Nadi Pariksha (pulse diagnosis) — three fingers gently on a seated patient's wrist across a wooden desk in a bright consultation room. Notebook, brass bell, small potted plant, framed anatomy chart on the wall. Focus on the hands, patient softly blurred. ${SHARED_STYLE}`,
