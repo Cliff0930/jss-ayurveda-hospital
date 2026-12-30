@@ -171,7 +171,6 @@ export const photo = {
   clinicCancerSupportive: photoFile('s-03-cancer-supportive-hd.webp'),
   clinicHeadacheMigraine: photoFile('s-04-headache-migraine-hd.webp'),
   clinicLiver: photoFile('s-05-liver-hd.webp'),
-  clinicMaleInfertility: photoFile('s-06-male-infertility-hd.webp'),
   clinicFemaleInfertility: photoFile('s-07-female-infertility-hd.webp'),
   clinicPrakruthiWellness: photoFile('s-08-prakruthi-wellness-hd.webp'),
   clinicPilesFistula: photoFile('s-09-piles-fistula-hd.webp'),
@@ -199,6 +198,8 @@ export const photo = {
   cardVasanthaVamana: photoFile('w-12-vasantha-vamana-card.webp'),
   cardMigraineRelief: photoFile('w-13-migraine-relief-card.webp'),
   medicineHerbs: photoFile('w-14-medicine-herbs.webp'),
+  /** Herbal powder massage — the home page Weight Loss card. */
+  weightLossUdwarthana: photoFile('w-15-udwarthana.webp'),
   /** Packages & Treatments hero — three-photo collage on cream, supplied Dec 2026. */
   wellnessHero: photoFile('w-08-wellness-hero.webp'),
 

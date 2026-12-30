@@ -42,10 +42,10 @@ export function Programs() {
                     src={program.image}
                     alt=""
                     fill
-                    sizes={index === 0 ? '(min-width: 640px) 56rem, 235vw' : '(min-width: 1024px) 26rem, (min-width: 640px) 50vw, 110vw'}
+                    sizes={index === 0 ? '(min-width: 640px) 56rem, 100vw' : '(min-width: 1024px) 35rem, (min-width: 640px) 60vw, 150vw'}
                     quality={90}
                     className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
-                    style={{ objectPosition: index === 0 ? '63% center' : undefined }}
+                    style={{ objectPosition: program.imagePosition }}
                   />
                   <div
                     aria-hidden

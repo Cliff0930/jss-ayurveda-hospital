@@ -242,19 +242,6 @@ export const specialities: Speciality[] = [
     treated: { count: '10,000+', label: 'patients recovered' },
   },
   {
-    slug: 'male-infertility',
-    name: 'Male Infertility Clinic',
-    summary:
-      'Confidential, personalised care for male-factor infertility — improving sperm health, hormonal balance and vitality through classical Vajikarana and Rasayana therapies.',
-    icon: 'dna' as IconName,
-    image: photo.clinicMaleInfertility,
-    heading: 'Restoring Male Fertility — Naturally',
-    detail: [
-      'Male-factor infertility contributes to nearly half of all infertility cases — low sperm count, poor motility, hormonal imbalance, stress and lifestyle factors are the most common causes. At JSS Ayurveda Hospital, treatment is rooted in Vajikarana — the classical Ayurvedic science of reproductive health.',
-      'Our protocol begins with a confidential consultation and a complete Panchakarma detoxification to clear reproductive toxins, followed by personalised Vajikarana and Rasayana formulations to improve sperm quality, count and vitality — supported by a tailored diet, yoga and lifestyle plan. Every case is handled with complete privacy, sensitivity and care.',
-    ],
-  },
-  {
     slug: 'female-infertility',
     name: 'Female Infertility Clinic',
     department: 'Department of Prasoothi & Streeroga',
