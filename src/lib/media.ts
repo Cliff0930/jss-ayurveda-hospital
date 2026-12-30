@@ -101,7 +101,7 @@ export const photo = {
   heroShirodhara: photoFile('h-01-7-shirodhara.webp'),
   /** Slides 3 and 4 of the home hero, supplied Dec 2026. */
   heroAbhyangaTherapists: photoFile('h-01-9-abhyanga-therapists.webp'),
-  heroShirodharaPouring: photoFile('h-01-10-shirodhara-pouring.webp'),
+  heroShirodharaPouring: photoFile('h-01-11-shirodhara-raised.webp'),
 
   /** Face massage — the WordPress photo with the therapist's necklaces and shirt buttons removed (Nov 2026). */
   faceMassage: photoFile('h-02-face-massage.webp'),

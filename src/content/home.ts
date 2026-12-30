@@ -46,7 +46,7 @@ export const heroSlides = [
   },
   {
     image: photo.heroShirodharaPouring,
-    position: '74% center',
+    position: '58% center',
     title: '26 dedicated therapy rooms',
     caption: 'Classical Panchakarma under direct medical supervision',
   },
