@@ -192,6 +192,13 @@ export const photo = {
   programStressManagement: photoFile('w-05-stress-management.webp'),
   programVasanthaVamana: photoFile('w-06-vasantha-vamana.webp'),
   programMigraineRelief: photoFile('w-07-migraine-relief.webp'),
+  /** W-09 to W-14 — /wellness-packages program cards and medicines section, supplied Dec 2026. */
+  cardPanchakarma: photoFile('w-09-panchakarma-card.webp'),
+  cardRasayana: photoFile('w-10-rasayana-card.webp'),
+  cardStressManagement: photoFile('w-11-stress-management-card.webp'),
+  cardVasanthaVamana: photoFile('w-12-vasantha-vamana-card.webp'),
+  cardMigraineRelief: photoFile('w-13-migraine-relief-card.webp'),
+  medicineHerbs: photoFile('w-14-medicine-herbs.webp'),
   /** Packages & Treatments hero — three-photo collage on cream, supplied Dec 2026. */
   wellnessHero: photoFile('w-08-wellness-hero.webp'),
 

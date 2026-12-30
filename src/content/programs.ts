@@ -54,8 +54,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 26000, 7: 36400, 14: 72800 } },
       { ward: 'Ultra Deluxe', prices: { 5: 27000, 7: 37800, 14: 75600 } },
     ],
-    image: photo.programPanchakarmaPortrait,
-    imagePosition: '50% top',
+    image: photo.cardPanchakarma,
+    imagePosition: '62% top',
     featured: true,
   },
   {
@@ -79,8 +79,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 23000, 7: 32200, 14: 64400 } },
       { ward: 'Ultra Deluxe', prices: { 5: 24500, 7: 34300, 14: 68600 } },
     ],
-    image: photo.programRasayana,
-    imagePosition: '40% center',
+    image: photo.cardRasayana,
+    imagePosition: '48% top',
     featured: true,
   },
   {
@@ -104,8 +104,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       { ward: 'Deluxe Ward', prices: { 5: 27500, 7: 38500, 14: 77000 } },
       { ward: 'Ultra Deluxe', prices: { 5: 28500, 7: 39900, 14: 79800 } },
     ],
-    image: photo.programStressManagement,
-    imagePosition: '88% center',
+    image: photo.cardStressManagement,
+    imagePosition: '67% top',
     featured: true,
   },
   {
@@ -122,8 +122,8 @@ export const wellnessPrograms: WellnessProgram[] = [
       'Herbal medication',
     ],
     idealFor: ['Respiratory conditions', 'Chronic allergies', 'Skin diseases', 'Kapha body types'],
-    image: photo.programVasanthaVamana,
-    imagePosition: '92% center',
+    image: photo.cardVasanthaVamana,
+    imagePosition: '55% center',
   },
   {
     slug: 'migraine-relief',
@@ -133,8 +133,8 @@ export const wellnessPrograms: WellnessProgram[] = [
     description:
       'Addresses root causes of migraines using Nasya, Shirodhara and personalised herbal treatment.',
     includes: ['Nasya therapy', 'Shirodhara', 'Thalam', 'Personalised herbal medication', 'Diet and lifestyle plan'],
-    image: photo.programMigraineRelief,
-    imagePosition: '60% center',
+    image: photo.cardMigraineRelief,
+    imagePosition: '70% center',
   },
 ];
 

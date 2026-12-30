@@ -107,8 +107,8 @@ export default function WellnessPackagesPage() {
               <div className="relative">
                 <div className="relative aspect-4/5 w-[78%] overflow-hidden rounded-[2rem] shadow-lift">
                   <Image
-                    src={media.fenugreek}
-                    alt="Dried medicinal herbs used in JSS Ayurveda Hospital formulations"
+                    src={photo.medicineHerbs}
+                    alt="Neem leaves, herbal oil and dried herbs used in Ayurvedic medicines"
                     fill
                     sizes="(min-width: 1024px) 26rem, 70vw"
                     className="object-cover"
