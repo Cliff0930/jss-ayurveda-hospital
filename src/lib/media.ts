@@ -133,6 +133,14 @@ export const photo = {
   swasthavrittaConsultation: photoFile('d-13-swasthavritta-consultation.webp'),
   /** Shalakyatantra hero — AI-generated. */
   shalakyaEyeExamination: photoFile('d-14-shalakya-eye-examination.webp'),
+  /** D-17 to D-24 — department page heroes, supplied Dec 2026; each photo sits on the right of a dark canvas. */
+  kayachikitsaHero: photoFile('d-17-kayachikitsa-hero.webp'),
+  panchakarmaHero: photoFile('d-18-panchakarma-hero.webp'),
+  shalakyatantraHero: photoFile('d-19-shalakyatantra-hero.webp'),
+  prasootiHero: photoFile('d-20-prasooti-hero.webp'),
+  shalyatantraHero: photoFile('d-21-shalyatantra-hero.webp'),
+  kaumarabhrityaHero: photoFile('d-22-kaumarabhritya-hero.webp'),
+  swasthavrittaHero: photoFile('d-24-swasthavritta-hero.webp'),
   /** Facilities hero — AI-generated; not one of the hospital's actual rooms. */
   facilitiesRoomHero: photoFile('f-13-private-room-hero.webp'),
   /** Visha Chikitsa hero — AI-generated. */

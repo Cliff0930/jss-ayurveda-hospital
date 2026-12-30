@@ -56,9 +56,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   kayachikitsa: {
     formalName: 'Department of Kayachikitsa',
     headline: 'Internal medicine for body and mind',
-    image: photo.kayachikitsaConsultation,
-    imageAlt: 'A doctor listening to a patient’s chest with a stethoscope',
-    imagePosition: '66% top',
+    image: photo.kayachikitsaHero,
+    imageAlt: 'A Kayachikitsa doctor talking with an elderly patient',
+    imagePosition: '90% center',
     intro: [
       'Kayachikitsa, the foremost branch of Ashtanga Ayurveda, is the Ayurvedic counterpart of General and Internal Medicine. It covers the complete management of disorders affecting the body and mind through a holistic, individualised approach.',
       'Kaya refers to the body and its metabolic functions, particularly Agni (the digestive fire); Chikitsa means treatment. Ayurveda holds the balance of Vata, Pitta and Kapha, and the proper functioning of Agni, to be fundamental to health. Disturbances in these are important contributors to how disease appears and progresses.',
@@ -120,8 +120,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   panchakarma: {
     formalName: 'Department of Panchakarma',
     headline: 'Detoxification and restorative therapies, prescribed for you',
-    image: photo.panchakarmaBand,
-    imageAlt: 'A Panchakarma therapy in progress at JSS Ayurveda Hospital',
+    image: photo.panchakarmaHero,
+    imageAlt: 'A Panchakarma consultant examining a patient’s arm while junior doctors look on',
+    imagePosition: '80% center',
     intro: [
       'Panchakarma is a specialised branch of Ayurveda dealing with detoxification and restorative therapies, with an emphasis on maintaining health and treating illness.',
       "The five principal procedures, together with a wide range of supporting therapies (Upakarma), are selected and given according to each person's Prakriti (body constitution), strength, age, digestive capacity and clinical condition.",
@@ -164,9 +165,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   shalakyatantra: {
     formalName: 'Department of PG Studies in Shalakya Tantra',
     headline: 'Ayurvedic care for the eye, ear, nose, throat and mouth',
-    image: photo.shalakyaEyeExamination,
-    imageAlt: 'A doctor examining a patient’s eye with an ophthalmoscope',
-    imagePosition: '72% 20%',
+    image: photo.shalakyatantraHero,
+    imageAlt: 'A doctor examining a patient’s eyes with a slit lamp',
+    imagePosition: '87% center',
     intro: [
       'Shalakya Tantra provides preventive, promotive and curative care for diseases of the eyes, ears, nose, throat, oral cavity and related structures of the head and neck.',
       'The department combines classical Ayurvedic principles with appropriate modern clinical examination and diagnostics, for accurate assessment and individualised care — with particular emphasis on eye disorders and visual health, ear and hearing problems, nasal and sinus disorders, throat diseases and oral healthcare.',
@@ -301,9 +302,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   'prasooti-streeroga': {
     formalName: 'Department of PG Studies in Prasuti Tantra & Stree Roga',
     headline: "Women's health at every stage of life",
-    image: photo.prasootiConsultation,
-    imageAlt: 'A pregnant woman with her mother having her blood pressure checked by a doctor',
-    imagePosition: '67% top',
+    image: photo.prasootiHero,
+    imageAlt: 'A doctor reading a report with a patient in the OPD',
+    imagePosition: '93% center',
     intro: [
       'Prasuti Tantra is the Ayurvedic science of pregnancy, childbirth and maternal care; Stree Roga covers diseases of the female reproductive system.',
       "The department offers comprehensive Ayurvedic and evidence-based care for women from adolescence through the reproductive years, pregnancy, childbirth and menopause — integrating classical principles with modern diagnostics and treatment to support reproductive health, well-being and quality of life.",
@@ -394,8 +395,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   shalyatantra: {
     formalName: 'Department of Shalyatantra',
     headline: 'Ayurvedic surgery and para-surgery, with a modern OT',
-    image: photo.shalyaConsultation,
-    imageAlt: "A Shalyatantra consultant taking an elderly patient's history in the OPD",
+    image: photo.shalyatantraHero,
+    imageAlt: 'A Shalyatantra consultant writing a prescription for an elderly patient',
+    imagePosition: 'right center',
     intro: [
       'Shalyatantra is a well-established surgical department offering comprehensive Ayurvedic surgical care integrated with contemporary surgical principles. It runs dedicated in-patient and out-patient units, supported by a fully equipped Major Operation Theatre where a wide range of major and minor procedures are performed routinely.',
       'The department has extensive expertise in anorectal disorders through Ksharasutra therapy and other classical para-surgical procedures. Major surgery — haemorrhoidectomy, hernia repair, amputations, disarticulations, excisions, fasciotomies and wound debridement — is regularly undertaken, and chronic and complex wounds are managed with Maggot Debridement Therapy as part of routine practice.',
@@ -481,9 +483,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   kaumarabhritya: {
     formalName: 'Department of PG Studies in Kaumarabhritya (Bala Roga)',
     headline: 'Comprehensive Ayurvedic healthcare for children',
-    image: photo.kaumarabhrityaConsultation,
-    imageAlt: 'A consultant with a patient and her attendant in the OPD',
-    imagePosition: '69% 25%',
+    image: photo.kaumarabhrityaHero,
+    imageAlt: 'A Kaumarabhritya consultant speaking with a family in the OPD',
+    imagePosition: '92% center',
     intro: [
       'Kaumarabhritya is the Ayurvedic speciality dedicated to child health, providing preventive, promotive and curative care for infants, children and adolescents.',
       'The department combines classical Ayurvedic principles with evidence-based paediatric assessment and diagnostics, with particular emphasis on nutrition, immunity, growth and development, neurodevelopmental disorders and childhood illness.',
@@ -595,9 +597,9 @@ export const departmentDetails: Record<string, DepartmentDetail> = {
   swasthavritta: {
     formalName: 'Department of Swasthavritta & Yoga',
     headline: 'Staying well, the Ayurvedic way',
-    image: photo.swasthavrittaConsultation,
-    imageAlt: 'A doctor explaining healthy food choices to a couple at a table of fresh fruit and grains',
-    imagePosition: '54% 20%',
+    image: photo.swasthavrittaHero,
+    imageAlt: 'A Swasthavritta consultant talking with two patients across a desk',
+    imagePosition: '90% center',
     intro: [
       'The first aim of Ayurveda is to protect the health of healthy people and to prevent disease. Swasthavritta is the branch devoted to it.',
       'Ayurveda regards health as the foundation for the four goals of life: right conduct (Dharma), prosperity (Artha), fulfilment (Kama) and liberation (Moksha). Swasthavritta sets out the rules and routines that maintain that health. Modern medicine knows the same field as preventive and social medicine, or community medicine.',
