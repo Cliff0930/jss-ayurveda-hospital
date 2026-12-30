@@ -283,6 +283,7 @@ export const specialities: Speciality[] = [
   {
     slug: 'arthritis',
     name: 'Arthritis Clinic',
+    department: 'Department of Kayachikitsa',
     summary:
       'Panchakarma therapies, herbal medicines and dietary guidance to relieve joint pain, reduce inflammation and restore function for Osteoarthritis, Rheumatoid Arthritis and other inflammatory joint conditions.',
     icon: 'bone' as IconName,
@@ -300,6 +301,8 @@ export const specialities: Speciality[] = [
     name: 'Manasa Roga Clinic',
     // OPD roster: "Kayachikitsa 2 (Skin & Manasa Roga)", room 6.
     department: 'Department of Kayachikitsa',
+    summary:
+      'Comprehensive Ayurvedic care for mental and emotional well-being, addressing stress, anxiety, depression, sleep disorders, obsessive-compulsive symptoms, psychosomatic conditions, memory disturbances, cognitive and behavioural disorders, and other psychological concerns through individualized treatment approaches.',
     icon: 'lotus' as IconName,
     image: photo.clinicManasaRoga,
   },

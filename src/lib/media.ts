@@ -185,8 +185,8 @@ export const photo = {
   clinicArthritis: photoFile('s-21-arthritis-clinic.webp'),
   clinicManasaRoga: photoFile('s-22-manasa-roga-clinic.webp'),
   clinicNeuro: photoFile('s-25-neuro-clinic.webp'),
-  /** The Manasa Roga clinic photo on a dark canvas. */
-  specialitiesHero: photoFile('s-23-specialities-hero.webp'),
+  /** The whole Arthritis clinic photo on a dark canvas, low enough to clear the menu. */
+  specialitiesHero: photoFile('s-27-specialities-hero.webp'),
 
   /** W-01 to W-07 — wellness programs, AI-generated (Dec 2026). */
   programPanchakarma: photoFile('w-01-panchakarma.webp'),
