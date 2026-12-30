@@ -119,6 +119,8 @@ export const photo = {
   campusAerial: photoFile('a-03-campus-aerial.webp'),
   /** Yoga & Naturopathy hero — AI-generated. */
   meditationHero: photoFile('y-03-meditation-hero.webp'),
+  /** Yoga & Naturopathy hero: real stock photo from Unsplash, free for commercial use. */
+  yogaSunriseHero: photoFile('y-04-yoga-sunrise-hero.webp'),
 
   /** A-06 / A-07 — JSS Mahavidyapeetha. */
   legacyBanner: photoFile('a-06-legacy-banner.webp'),

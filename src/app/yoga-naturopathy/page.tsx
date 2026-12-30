@@ -30,8 +30,8 @@ export default async function YogaNaturopathyPage() {
         eyebrow="Yoga & Naturopathy"
         title="Breath, movement and nature — part of every cure"
         crumbs={[{ label: 'Yoga & Naturopathy' }]}
-        image={photo.meditationHero}
-        imagePosition="71% 15%"
+        image={photo.yogaSunriseHero}
+        imagePosition="70% 35%"
         intro={yogaNaturopathy.intro}
       >
         <ButtonLink href="/contact" variant="secondary" arrow>
