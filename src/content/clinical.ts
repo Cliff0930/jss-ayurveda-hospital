@@ -160,6 +160,8 @@ export type Speciality = {
   summary?: string;
   icon: IconName;
   image: string;
+  /** Crop for the large photo on /specialities. */
+  imagePosition?: string;
   /** Present only on clinics that get a long-form deep-dive section. */
   heading?: string;
   detail?: string[];
@@ -249,6 +251,7 @@ export const specialities: Speciality[] = [
       'A gentle, personalised path to natural conception — addressing hormonal imbalance, uterine health and reproductive wellness. We have helped many women conceive naturally after failed conventional treatments.',
     icon: 'baby' as IconName,
     image: photo.clinicFemaleInfertility,
+    imagePosition: 'left center',
     treated: { count: '1 Lakh+', label: 'patients recovered' },
     heading: 'A Natural, Compassionate Path to Conception',
     detail: [
@@ -322,7 +325,7 @@ export const specialities: Speciality[] = [
     summary:
       'A safe, natural way to clean chronic and non-healing wounds — diabetic foot ulcers, pressure sores and other wounds where routine wound care has not been enough.',
     icon: 'leaf' as IconName,
-    image: photo.clinicMaggotDebridement,
+    image: photo.unitCasualty,
     heading: 'Helping Non-Healing Wounds Heal',
     detail: [
       'Maggot Debridement Therapy (MDT) is a safe and natural method for cleaning difficult or non-healing wounds. Specially grown, medically sterilised maggots are placed on the wound, where they remove dead or infected tissue while leaving healthy tissue largely untouched.',

@@ -174,20 +174,19 @@ export const photo = {
   /** S-01 — Speciality Clinics (also the Our Doctors banner). */
   specialitiesBanner: photoFile('s-01-specialities-banner.webp'),
 
-  /** S-02 to S-13 — one per speciality clinic, AI-generated (Dec 2026). */
-  clinicParkinsons: photoFile('s-02-parkinsons-hd.webp'),
-  clinicCancerSupportive: photoFile('s-03-cancer-supportive-hd.webp'),
-  clinicHeadacheMigraine: photoFile('s-04-headache-migraine-hd.webp'),
-  clinicLiver: photoFile('s-05-liver-hd.webp'),
-  clinicFemaleInfertility: photoFile('s-07-female-infertility-hd.webp'),
-  clinicPrakruthiWellness: photoFile('s-08-prakruthi-wellness-hd.webp'),
-  clinicPilesFistula: photoFile('s-09-piles-fistula-hd.webp'),
-  clinicArthritis: photoFile('s-10-arthritis-hd.webp'),
-  clinicManasaRoga: photoFile('s-11-manasa-roga-hd.webp'),
-  clinicNeuro: photoFile('s-12-neuro-hd.webp'),
-  clinicMaggotDebridement: photoFile('s-13-maggot-debridement-hd.webp'),
-  /** Left side darkened in the file: a white coat sits behind the heading. */
-  specialitiesHero: photoFile('s-14-specialities-hero.webp'),
+  /** One per speciality clinic, from the hospital's own photos. Piles and Neuro repeat the Shalyatantra and Panchakarma OPD photos; Maggot Debridement uses unitCasualty until a wound-care photo is supplied. */
+  clinicParkinsons: photoFile('s-15-parkinsons-clinic.webp'),
+  clinicCancerSupportive: photoFile('s-16-cancer-supportive-clinic.webp'),
+  clinicHeadacheMigraine: photoFile('s-17-headache-migraine-clinic.webp'),
+  clinicLiver: photoFile('s-18-liver-clinic.webp'),
+  clinicFemaleInfertility: photoFile('s-19-female-infertility-clinic.webp'),
+  clinicPrakruthiWellness: photoFile('s-20-prakruthi-wellness-clinic.webp'),
+  clinicPilesFistula: photoFile('s-24-piles-fistula-clinic.webp'),
+  clinicArthritis: photoFile('s-21-arthritis-clinic.webp'),
+  clinicManasaRoga: photoFile('s-22-manasa-roga-clinic.webp'),
+  clinicNeuro: photoFile('s-25-neuro-clinic.webp'),
+  /** The Manasa Roga clinic photo on a dark canvas. */
+  specialitiesHero: photoFile('s-23-specialities-hero.webp'),
 
   /** W-01 to W-07 — wellness programs, AI-generated (Dec 2026). */
   programPanchakarma: photoFile('w-01-panchakarma.webp'),
