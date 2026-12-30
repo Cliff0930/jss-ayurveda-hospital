@@ -29,7 +29,7 @@ export default function SpecialitiesPage() {
         title="Focused Ayurvedic care for specific health concerns"
         crumbs={[{ label: 'Speciality Clinics' }]}
         image={photo.specialitiesHero}
-        imagePosition="right bottom"
+        imagePosition="90% center"
         intro="From Parkinson's and migraine to liver health, infertility, arthritis and piles, each speciality clinic at JSS Ayurveda Hospital is run by experienced Ayurvedic doctors, offering classical treatment planned around each patient."
       />
 
