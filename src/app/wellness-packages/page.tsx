@@ -27,8 +27,8 @@ export default function WellnessPackagesPage() {
         eyebrow="Packages & Treatments"
         title="Your personalised healing program"
         crumbs={[{ label: 'Packages & Treatments' }]}
-        image={photo.heroAbhyangaDroni}
-        imagePosition="82% 36%"
+        image={photo.wellnessHero}
+        imagePosition="22% center"
         intro="Each program at JSS Ayurveda Hospital is individually designed by our doctors based on your health condition, body constitution and goals. Every tariff includes accommodation, meals, therapies, medicines and daily doctor consultations."
       >
         <div className="flex flex-wrap gap-3">

@@ -108,8 +108,16 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: calc(var(--header-sticky) + 1.5rem);
     -webkit-text-size-adjust: 100%;
+  }
+
+  /*
+    Keeps anchor targets and focused controls clear of the sticky header. Not
+    scroll-padding on html: Next then treats the hero as off-screen and opens
+    pages at their second section.
+  */
+  :where([id], a, button, input, select, textarea) {
+    scroll-margin-top: calc(var(--header-sticky) + 1.5rem);
   }
 
   body {

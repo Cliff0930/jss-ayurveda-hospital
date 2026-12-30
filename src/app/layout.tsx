@@ -110,7 +110,9 @@ const structuredData = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" className={`${fraunces.variable} ${jakarta.variable}`}>
+    // Next scrolls through each section on navigation; without data-scroll-behavior the CSS smooth
+    // scroll interrupts it and pages open at their second section.
+    <html lang="en-IN" data-scroll-behavior="smooth" className={`${fraunces.variable} ${jakarta.variable}`}>
       <body className="min-h-dvh antialiased">
         <a
           href="#main"

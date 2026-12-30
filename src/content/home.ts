@@ -39,13 +39,14 @@ export const heroSlides = [
     caption: 'NABH-accredited infrastructure across the hospital',
   },
   {
-    image: photo.heroAbhyangaDroni,
-    position: '82% center',
+    image: photo.heroAbhyangaTherapists,
+    position: '52% center',
     title: 'Abhyanga, performed the classical way',
     caption: 'Warm herbal oil massage on a traditional wooden Droni',
   },
   {
-    image: photo.heroShirodhara,
+    image: photo.heroShirodharaPouring,
+    position: '74% center',
     title: '26 dedicated therapy rooms',
     caption: 'Classical Panchakarma under direct medical supervision',
   },

@@ -99,6 +99,9 @@ export const photo = {
   heroAbhyangaDroni: photoFile('h-01-8-abhyanga-droni-hd.webp'),
   heroEyeClinic: photoFile('h-01-6-eye-clinic.webp'),
   heroShirodhara: photoFile('h-01-7-shirodhara.webp'),
+  /** Slides 3 and 4 of the home hero, supplied Dec 2026. */
+  heroAbhyangaTherapists: photoFile('h-01-9-abhyanga-therapists.webp'),
+  heroShirodharaPouring: photoFile('h-01-10-shirodhara-pouring.webp'),
 
   /** Face massage — the WordPress photo with the therapist's necklaces and shirt buttons removed (Nov 2026). */
   faceMassage: photoFile('h-02-face-massage.webp'),
@@ -143,7 +146,7 @@ export const photo = {
   ingredients3: photoFile('a-12-ingredients-3.webp'),
 
   /** A-14 / A-15 — Physiotherapy. */
-  physiotherapyBanner: photoFile('a-14-physiotherapy-walking.webp'),
+  physiotherapyBanner: photoFile('a-16-physiotherapy-treadmill.webp'),
   physiotherapyBand: photoFile('a-15-physiotherapy-band.webp'),
 
   /** Facilities — clinical care units, supplied by the hospital Nov 2026 (WhatsApp, 1280×960). */
@@ -154,7 +157,7 @@ export const photo = {
   opdBanner: photoFile('o-01-opd-banner.webp'),
   /** AI-generated heroes, wall extended on the left for the copy. opdBanner and heroHospitalFront are the real photos they replaced. */
   opdWelcome: photoFile('o-04-opd-welcome.webp'),
-  contactReception: photoFile('c-01-contact-reception.webp'),
+  contactReception: photoFile('c-02-contact-reception-counter.webp'),
   opdPortrait: photoFile('o-02-consultation-portrait.webp'),
 
   /** D-01 — Shalyatantra operation theatre, from the hospital's About document (Nov 2026, 940×627). */
@@ -189,9 +192,11 @@ export const photo = {
   programStressManagement: photoFile('w-05-stress-management.webp'),
   programVasanthaVamana: photoFile('w-06-vasantha-vamana.webp'),
   programMigraineRelief: photoFile('w-07-migraine-relief.webp'),
+  /** Packages & Treatments hero — three-photo collage on cream, supplied Dec 2026. */
+  wellnessHero: photoFile('w-08-wellness-hero.webp'),
 
-  /** Staff page hero — AI-generated; shown from behind so nobody is mistaken for real staff. */
-  staffCorridor: photoFile('d-08-staff-corridor-v2.webp'),
+  /** Staff page hero — the hospital team at the entrance, supplied Dec 2026. */
+  staffGroup: photoFile('d-16-staff-group.webp'),
 
   /** T-01 / T-04 — Treatments. */
   treatmentsBanner: photoFile('t-01-treatments-banner.webp'),

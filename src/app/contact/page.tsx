@@ -23,7 +23,7 @@ export default function ContactPage() {
         title="We are here for you"
         crumbs={[{ label: 'Contact Us' }]}
         image={photo.contactReception}
-        imagePosition="59% top"
+        imagePosition="84% top"
         intro="Consult us directly at the OPD, online from home, or by email. Our team answers calls during OPD hours."
       />
 

@@ -25,8 +25,8 @@ export default async function StaffPage() {
         eyebrow="Transparency"
         title="Our Staff"
         crumbs={[{ label: 'Our Staff' }]}
-        image={photo.staffCorridor}
-        imagePosition="89% center"
+        image={photo.staffGroup}
+        imagePosition="72% bottom"
         intro="Every person who makes JSS Ayurveda Hospital work — from our Medical Superintendent to our therapists, nurses, pharmacists and support staff. Published in full, and kept current."
       />
 
